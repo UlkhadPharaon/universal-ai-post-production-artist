@@ -8,14 +8,14 @@ Version 0.1.0 — status: **validation in progress** (see `documentation/validat
 
 ## See it in action
 
-Selected work produced with these pipelines ([full showcase → `examples/showcase/`](examples/showcase/README.md)):
+Real work produced with these pipelines — watch the before/after videos
+([full showcase → `examples/showcase/`](examples/showcase/README.md)):
 
-| | |
-|---|---|
-| ![Eclipse — raw to graded](examples/showcase/composites/eclipse_raw_vs_graded.jpg) | ![LightBox — raw to graded](examples/showcase/composites/lightbox_raw_vs_graded.jpg) |
-| ![REA reverse-engineering: reference vs produced pilot](examples/showcase/composites/rea_reference_vs_pilot.jpg) | ![Poster — portrait to finished key visual](examples/showcase/composites/poster_source_vs_final.jpg) |
+- ▶ **[Eclipse — raw take → graded 9:16 poster cut](examples/showcase/before-after/eclipse_raw_vs_graded.mp4)**
+- ▶ **[LightBox — raw take → matte-cut, word-locked, graded](examples/showcase/before-after/lightbox_raw_vs_graded.mp4)**
+- ▶ **[REA reverse-engineering — studied reference vs original pilot from its Style DNA](examples/showcase/before-after/rea_reference_vs_pilot.mp4)**
 
-Short version: raw talking-head → graded 9:16 poster cut · reference video → measured Style DNA → original pilot · one portrait → layered artist poster · animated data-viz systems, carousels and key visuals — all QC-gated, all reproducible.
+Plus: [17 motion-graphics drafts](examples/showcase/motion-drafts/), [rendered infographic style system](examples/showcase/infographics-v2/), [Papercut podcast clip](examples/showcase/papercut/), [Huashu art-motion stills](examples/showcase/huashu-art-motion/), [Lemo Opuscar code-directed film](examples/showcase/lemo-opuscar/), [posters & key visuals](examples/showcase/posters/) — all QC-gated, all reproducible.
 
 ## What it is
 

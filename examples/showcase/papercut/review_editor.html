@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>SVO · Review Editor</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --bg:#07070c; --panel:rgba(255,255,255,.045); --panel2:rgba(255,255,255,.075);
+  --line:rgba(255,255,255,.10); --line2:rgba(255,255,255,.17);
+  --txt:#f2f2f7; --mut:#9a9ab0; --red:#D22836; --cyan:#38e1ff; --violet:#8b5cf6;
+  --glow:0 0 40px rgba(56,225,255,.10), 0 0 90px rgba(139,92,246,.07);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  background:
+    radial-gradient(1200px 700px at 10% -10%, rgba(139,92,246,.10), transparent 60%),
+    radial-gradient(1000px 600px at 100% 0%, rgba(56,225,255,.07), transparent 55%),
+    radial-gradient(900px 700px at 50% 120%, rgba(210,40,54,.06), transparent 60%), var(--bg);
+  color:var(--txt); font-family:'Space Grotesk',system-ui,sans-serif; min-height:100vh; -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:1520px;margin:0 auto;padding:22px 26px 60px}
+header{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-bottom:20px}
+.brand{display:flex;align-items:center;gap:14px}
+.mark{width:46px;height:46px;border-radius:13px;position:relative;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--red),var(--violet) 55%,var(--cyan));box-shadow:0 8px 30px rgba(210,40,54,.35),var(--glow)}
+.mark::after{content:"";position:absolute;inset:6px;border-radius:8px;background:var(--bg);
+  background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:7px 7px}
+h1{font-family:'Chakra Petch',sans-serif;font-size:23px;font-weight:700;letter-spacing:.02em}
+h1 span{color:var(--cyan)}
+.sub{color:var(--mut);font-size:12px;margin-top:3px;letter-spacing:.05em}
+.videosel{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.vbtn{font-family:'Chakra Petch';font-size:12.5px;font-weight:600;letter-spacing:.05em;padding:9px 15px;border-radius:11px;
+  border:1px solid var(--line);background:var(--panel);color:var(--txt);cursor:pointer;transition:.18s;backdrop-filter:blur(12px)}
+.vbtn:hover{border-color:var(--line2);background:var(--panel2);transform:translateY(-1px)}
+.vbtn.on{border-color:var(--cyan);color:var(--cyan);box-shadow:0 0 0 1px rgba(56,225,255,.25),0 6px 22px rgba(56,225,255,.12)}
+.filelbl{font-size:12px;color:var(--mut);border:1px dashed var(--line2);padding:9px 14px;border-radius:11px;cursor:pointer;transition:.18s}
+.filelbl:hover{color:var(--cyan);border-color:var(--cyan)}
+input[type=file]{display:none}
+.grid{display:grid;grid-template-columns:1fr 368px;gap:20px;align-items:start}
+@media(max-width:1080px){.grid{grid-template-columns:1fr}}
+.stagecard{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:16px;backdrop-filter:blur(18px);box-shadow:var(--glow)}
+.stage{position:relative;border-radius:14px;overflow:hidden;background:#000;line-height:0;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+video{width:100%;height:auto;display:block;background:#000}
+#draw{position:absolute;inset:0;width:100%;height:100%;cursor:crosshair;touch-action:none}
+.hud{position:absolute;left:12px;top:12px;pointer-events:none}
+.badge{font-family:'Chakra Petch';font-size:11px;font-weight:600;letter-spacing:.08em;padding:5px 10px;border-radius:8px;
+  background:rgba(0,0,0,.55);border:1px solid var(--line);color:var(--txt);backdrop-filter:blur(8px)}
+.controls{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:14px}
+.cbtn{width:42px;height:42px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:var(--txt);
+  cursor:pointer;display:grid;place-items:center;transition:.16s;font-size:16px}
+.cbtn:hover{border-color:var(--line2);background:var(--panel2);transform:translateY(-1px)}
+.cbtn.on{border-color:var(--cyan);color:var(--cyan)}
+.cbtn.play{width:52px;height:52px;background:linear-gradient(135deg,var(--red),var(--violet));border:none;box-shadow:0 8px 26px rgba(210,40,54,.35);font-size:18px}
+.cbtn.play:hover{transform:translateY(-2px) scale(1.03)}
+.scrub{flex:1;min-width:150px;height:42px;display:flex;align-items:center}
+input[type=range]{width:100%;height:5px;-webkit-appearance:none;appearance:none;background:linear-gradient(90deg,var(--cyan),var(--violet));border-radius:3px;outline:none}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:17px;height:17px;border-radius:50%;background:#fff;cursor:pointer;box-shadow:0 0 0 4px rgba(56,225,255,.25)}
+.time{font-family:'Chakra Petch';font-size:13px;font-weight:600;color:var(--cyan);min-width:120px;text-align:right;letter-spacing:.03em}
+.toolSep{width:1px;height:24px;background:var(--line);margin:0 3px}
+.tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:14px;padding-top:14px;border-top:1px solid var(--line)}
+.tool{font-family:'Chakra Petch';font-size:12px;font-weight:600;letter-spacing:.04em;padding:8px 13px;border-radius:10px;
+  border:1px solid var(--line);background:var(--panel);color:var(--txt);cursor:pointer;transition:.16s}
+.tool:hover{border-color:var(--line2);background:var(--panel2)}
+.tool.on{border-color:var(--red);color:#fff;background:rgba(210,40,54,.18);box-shadow:0 0 0 1px rgba(210,40,54,.3)}
+.swatch{width:26px;height:26px;border-radius:8px;cursor:pointer;border:2px solid transparent;transition:.15s}
+.swatch.on{border-color:#fff;transform:scale(1.12)}
+.side{display:flex;flex-direction:column;gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:16px;backdrop-filter:blur(18px)}
+.card h3{font-family:'Chakra Petch';font-size:12.5px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--mut);margin-bottom:12px;display:flex;align-items:center;gap:8px}
+.card h3 .dot{width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 10px var(--cyan)}
+textarea{width:100%;min-height:72px;resize:vertical;background:rgba(0,0,0,.30);border:1px solid var(--line);border-radius:12px;
+  color:var(--txt);font-family:'Space Grotesk';font-size:14px;padding:11px 13px;outline:none;transition:.16s}
+textarea:focus{border-color:var(--cyan);box-shadow:0 0 0 3px rgba(56,225,255,.12)}
+.row{display:flex;gap:9px;margin-top:11px}
+.btn{flex:1;font-family:'Chakra Petch';font-size:12.5px;font-weight:600;letter-spacing:.05em;padding:11px;border-radius:11px;border:1px solid var(--line);
+  background:var(--panel);color:var(--txt);cursor:pointer;transition:.16s}
+.btn:hover{border-color:var(--line2);background:var(--panel2);transform:translateY(-1px)}
+.btn.primary{background:linear-gradient(135deg,var(--red),var(--violet));border:none;color:#fff;box-shadow:0 8px 24px rgba(210,40,54,.3)}
+.btn.primary:hover{transform:translateY(-2px)}
+.btn.ghost{background:transparent}
+.annoList{display:flex;flex-direction:column;gap:9px;max-height:330px;overflow-y:auto}
+.anno{border:1px solid var(--line);border-radius:13px;padding:11px 12px;background:rgba(0,0,0,.22);cursor:pointer;transition:.16s;position:relative}
+.anno:hover{border-color:var(--line2);background:rgba(0,0,0,.34);transform:translateX(2px)}
+.anno .t{font-family:'Chakra Petch';font-size:12px;font-weight:700;color:var(--cyan);letter-spacing:.04em}
+.anno .c{font-size:13.5px;color:var(--txt);margin-top:4px;line-height:1.4}
+.anno .shapes{font-size:11px;color:var(--mut);margin-top:5px;letter-spacing:.03em}
+.anno .del{position:absolute;right:9px;top:9px;width:22px;height:22px;border-radius:7px;border:1px solid var(--line);
+  background:transparent;color:var(--mut);cursor:pointer;font-size:13px;line-height:1;display:grid;place-items:center}
+.anno .del:hover{color:var(--red);border-color:var(--red)}
+.empty{color:var(--mut);font-size:13px;text-align:center;padding:22px 10px;line-height:1.5}
+.exportbar{display:flex;gap:9px;margin-top:4px}
+.toast{position:fixed;bottom:26px;left:50%;transform:translateX(-50%) translateY(20px);background:rgba(12,13,22,.94);
+  border:1px solid var(--line2);border-radius:13px;padding:12px 20px;font-size:13.5px;color:var(--txt);backdrop-filter:blur(14px);
+  opacity:0;pointer-events:none;transition:.28s;box-shadow:0 12px 40px rgba(0,0,0,.5);z-index:50}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+.hint{font-size:12px;color:var(--mut);margin-top:11px;line-height:1.55}
+.hint b{color:var(--txt)}
+.kbd{font-family:'Chakra Petch';font-size:11px;color:var(--txt);border:1px solid var(--line);border-radius:6px;padding:1px 6px;background:rgba(0,0,0,.3)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <div class="mark"></div>
+      <div>
+        <h1>SVO <span>Review Editor</span></h1>
+        <div class="sub">PAPERCUT · ENTOURE AU FRAME EXACT · EXPORTE LE FEEDBACK</div>
+      </div>
+    </div>
+    <div class="videosel">
+      <button class="vbtn on" data-src="out/EP01_intro_Papercut_v3_16x9.mp4">16:9 v3</button>
+      <button class="vbtn" data-src="out/EP01_intro_Papercut_v3_9x16.mp4">9:16 v3</button>
+      <button class="vbtn" data-src="out/EP01_intro_Papercut_v2_16x9.mp4">16:9 v2 (old)</button>
+      <button class="vbtn" data-src="out/EP01_intro_Papercut_v2_9x16.mp4">9:16 v2 (old)</button>
+      <label class="filelbl" for="filein">+ charger un fichier…</label>
+      <input type="file" id="filein" accept="video/*" />
+    </div>
+  </header>
+
+  <div class="grid">
+    <div class="stagecard">
+      <div class="stage">
+        <video id="vid" preload="auto" playsinline></video>
+        <canvas id="draw"></canvas>
+        <div class="hud"><span class="badge" id="vidname">—</span></div>
+      </div>
+      <div class="controls">
+        <button class="cbtn play" id="play" title="Lecture / Pause (Espace)">▶</button>
+        <button class="cbtn" id="back" title="Image précédente (←)">⏮</button>
+        <button class="cbtn" id="fwd" title="Image suivante (→)">⏭</button>
+        <button class="cbtn" id="zero" title="Retour à 0">⏹</button>
+        <div class="scrub"><input type="range" id="scrub" min="0" max="1000" value="0" step="1" /></div>
+        <div class="time" id="time">00:00.0 / 00:00.0</div>
+        <div class="toolSep"></div>
+        <button class="cbtn on" id="showanno" title="Afficher / masquer les annotations">👁</button>
+      </div>
+      <div class="tools">
+        <button class="tool on" data-tool="pen">✏ Stylo</button>
+        <button class="tool" data-tool="circle">◯ Cercle</button>
+        <button class="tool" data-tool="arrow">→ Flèche</button>
+        <button class="tool" data-tool="text">T Texte</button>
+        <div class="toolSep"></div>
+        <div class="swatch on" data-c="#D22836" style="background:#D22836"></div>
+        <div class="swatch" data-c="#38e1ff" style="background:#38e1ff"></div>
+        <div class="swatch" data-c="#ffffff" style="background:#ffffff"></div>
+        <div class="swatch" data-c="#E8A33D" style="background:#E8A33D"></div>
+        <div class="swatch" data-c="#8b5cf6" style="background:#8b5cf6"></div>
+        <div class="toolSep"></div>
+        <button class="tool" id="undo">↩ Annuler</button>
+        <button class="tool" id="clear">✕ Effacer</button>
+      </div>
+      <div class="hint">Pause sur l'instant (<span class="kbd">Espace</span>), image par image (<span class="kbd">←</span>/<span class="kbd">→</span>), entoure le problème, écris ton commentaire, enregistre. L'annotation est horodatée — clique dessus pour rejouer l'instant.</div>
+    </div>
+
+    <div class="side">
+      <div class="card">
+        <h3><span class="dot"></span> Commentaire à l'instant T</h3>
+        <textarea id="comment" placeholder="Décris le problème à l'instant exact… (ex: le texte chevauche le speaker)"></textarea>
+        <div class="row">
+          <button class="btn primary" id="save">💾 Enregistrer</button>
+          <button class="btn ghost" id="saveq">＋ Suivant</button>
+        </div>
+      </div>
+      <div class="card">
+        <h3><span class="dot"></span> Annotations (<span id="annoCount">0</span>)</h3>
+        <div class="annoList" id="annoList"></div>
+      </div>
+      <div class="card">
+        <h3><span class="dot"></span> Exporter</h3>
+        <div class="exportbar" style="flex-direction:column">
+          <button class="btn primary" id="exportmd">⬇ Markdown</button>
+          <button class="btn" id="exportcopy">📋 Copier le feedback</button>
+        </div>
+        <div class="hint">Colle-moi le feedback exporté — chaque annotation vient avec son horodatage et ses formes.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+</div>
+
+<script>
+const $=s=>document.querySelector(s), $$=s=>Array.from(document.querySelectorAll(s));
+let videoSrc='out/EP01_intro_Papercut_v3_16x9.mp4';
+let annotations=[], strokes=[], activeAnno=null;
+let tool='pen', color='#D22836', drawing=false, cur=null, showAnno=true;
+const vid=$('#vid'), cv=$('#draw'), ctx=cv.getContext('2d');
+
+function fmt(t){ if(!isFinite(t))t=0; const m=Math.floor(t/60),s=Math.floor(t%60),d=Math.floor((t%60)*10); return String(m).padStart(2,'0')+':'+String(s).padStart(2,'0')+'.'+d; }
+function esc(s){ return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
+
+function loadVideo(src){
+  videoSrc=src; vid.src=src;
+  $$('.vbtn').forEach(b=>b.classList.toggle('on',b.dataset.src===src));
+  $('#vidname').textContent=src.split('/').pop();
+  annotations=[]; strokes=[]; activeAnno=null; renderList(); render();
+}
+function sizeCanvas(){ const r=vid.getBoundingClientRect(); if(r.width){ cv.width=Math.round(r.width); cv.height=Math.round(r.height); } }
+function ptr(e){ const r=cv.getBoundingClientRect(); return {x:(e.clientX-r.left)*(cv.width/r.width), y:(e.clientY-r.top)*(cv.height/r.height)}; }
+
+function drawStroke(s){
+  ctx.strokeStyle=s.color; ctx.fillStyle=s.color; ctx.lineWidth=Math.max(3,cv.width/340); ctx.lineCap='round'; ctx.lineJoin='round';
+  if(s.tool==='pen'){ ctx.beginPath(); s.pts.forEach((p,i)=>i?ctx.lineTo(p.x,p.y):ctx.moveTo(p.x,p.y)); ctx.stroke(); }
+  else if(s.tool==='circle'&&s.pts.length>=2){ const a=s.pts[0],b=s.pts[1]; ctx.beginPath(); ctx.ellipse((a.x+b.x)/2,(a.y+b.y)/2,Math.abs(b.x-a.x)/2||2,Math.abs(b.y-a.y)/2||2,0,0,Math.PI*2); ctx.stroke(); }
+  else if(s.tool==='arrow'&&s.pts.length>=2){ const a=s.pts[0],b=s.pts[1]; ctx.beginPath(); ctx.moveTo(a.x,a.y); ctx.lineTo(b.x,b.y); ctx.stroke();
+    const ang=Math.atan2(b.y-a.y,b.x-a.x),h=cv.width/38; ctx.beginPath(); ctx.moveTo(b.x,b.y);
+    ctx.lineTo(b.x-h*Math.cos(ang-0.4),b.y-h*Math.sin(ang-0.4)); ctx.lineTo(b.x-h*Math.cos(ang+0.4),b.y-h*Math.sin(ang+0.4)); ctx.closePath(); ctx.fill(); }
+  else if(s.tool==='text'){ ctx.font='600 '+Math.round(cv.width/36)+"px 'Chakra Petch',sans-serif"; ctx.fillText(s.text||'',s.pts[0].x,s.pts[0].y); }
+}
+function render(){
+  ctx.clearRect(0,0,cv.width,cv.height);
+  if(showAnno&&activeAnno) activeAnno.strokes.forEach(drawStroke);
+  strokes.forEach(drawStroke);
+}
+
+cv.addEventListener('pointerdown',e=>{
+  if(e.button) return; e.preventDefault(); cv.setPointerCapture(e.pointerId); const p=ptr(e);
+  if(tool==='text'){ const t=prompt("Texte de l'annotation :"); if(t){ strokes.push({tool,color,pts:[p],text:t}); render(); } return; }
+  drawing=true; cur={tool,color,pts:[p]}; strokes.push(cur);
+});
+cv.addEventListener('pointermove',e=>{
+  if(!drawing||!cur) return; const p=ptr(e);
+  if(tool==='pen') cur.pts.push(p);
+  else if(tool==='circle'){ if(cur.pts.length===1) cur.pts.push(p); else cur.pts[1]=p; }
+  else if(tool==='arrow'){ cur.pts=[cur.pts[0],p]; }
+  render();
+});
+cv.addEventListener('pointerup',()=>{ drawing=false; cur=null; render(); });
+cv.addEventListener('pointerleave',()=>{ drawing=false; cur=null; render(); });
+
+$('#play').onclick=()=>{ vid.paused?vid.play():vid.pause(); };
+vid.onplay=()=>$('#play').textContent='❚❚';
+vid.onpause=()=>$('#play').textContent='▶';
+$('#back').onclick=()=>{ vid.pause(); vid.currentTime=Math.max(0,vid.currentTime-1/30); };
+$('#fwd').onclick=()=>{ vid.pause(); vid.currentTime=Math.min(vid.duration||0,vid.currentTime+1/30); };
+$('#zero').onclick=()=>{ vid.pause(); vid.currentTime=0; };
+$('#scrub').oninput=e=>{ if(vid.duration) vid.currentTime=(e.target.value/1000)*vid.duration; };
+vid.onloadedmetadata=()=>{ sizeCanvas(); render(); };
+vid.ontimeupdate=()=>{
+  $('#scrub').value=vid.duration?(vid.currentTime/vid.duration)*1000:0;
+  $('#time').textContent=fmt(vid.currentTime)+' / '+fmt(vid.duration);
+  const near=annotations.find(a=>Math.abs(a.time-vid.currentTime)<0.45)||null;
+  if(near!==activeAnno){ activeAnno=near; render(); }
+};
+
+$$('.tool[data-tool]').forEach(b=>b.onclick=()=>{ tool=b.dataset.tool; $$('.tool[data-tool]').forEach(x=>x.classList.toggle('on',x===b)); });
+$$('.swatch').forEach(s=>s.onclick=()=>{ color=s.dataset.c; $$('.swatch').forEach(x=>x.classList.toggle('on',x===s)); });
+$('#undo').onclick=()=>{ strokes.pop(); render(); };
+$('#clear').onclick=()=>{ strokes=[]; render(); };
+$('#showanno').onclick=()=>{ showAnno=!showAnno; $('#showanno').classList.toggle('on',showAnno); render(); toast(showAnno?'Annotations affichées':'Annotations masquées'); };
+
+function saveAnno(){
+  const c=$('#comment').value.trim();
+  if(!strokes.length&&!c){ toast('Dessine quelque chose ou écris un commentaire.'); return; }
+  annotations.push({id:Date.now(),time:vid.currentTime,fmt:fmt(vid.currentTime),comment:c||'(annotation visuelle)',strokes:JSON.parse(JSON.stringify(strokes))});
+  strokes=[]; $('#comment').value=''; activeAnno=null; renderList(); render();
+  toast('Annotation enregistrée à '+fmt(vid.currentTime));
+}
+$('#save').onclick=saveAnno; $('#saveq').onclick=saveAnno;
+
+function renderList(){
+  $('#annoCount').textContent=annotations.length;
+  const L=$('#annoList');
+  if(!annotations.length){ L.innerHTML='<div class="empty">Aucune annotation.<br/>Pause → entoure le problème → commentaire → Enregistrer.</div>'; return; }
+  L.innerHTML=annotations.map((a,i)=>'<div class="anno" data-i="'+i+'"><button class="del" data-del="'+i+'">×</button><div class="t">'+a.fmt+'</div><div class="c">'+esc(a.comment)+'</div><div class="shapes">'+a.strokes.length+' trace(s)'+(a.strokes.length?' · '+a.strokes.map(s=>s.tool).join(', '):'')+'</div></div>').join('');
+  L.querySelectorAll('.anno').forEach(el=>el.onclick=e=>{ if(e.target.classList.contains('del'))return; const a=annotations[+el.dataset.i]; vid.currentTime=a.time; activeAnno=a; render(); });
+  L.querySelectorAll('.del').forEach(el=>el.onclick=e=>{ e.stopPropagation(); annotations.splice(+el.dataset.del,1); renderList(); render(); });
+}
+
+function buildMd(){
+  let md='# Feedback review — '+videoSrc.split('/').pop()+'\n\n'+annotations.length+' annotation(s).\n\n';
+  annotations.forEach((a,i)=>{ md+='## '+(i+1)+'. @ '+a.fmt+' ('+a.time.toFixed(2)+'s)\n'+a.comment+'\n';
+    a.strokes.forEach(s=>{ md+='- ['+s.tool+'] '+s.color+(s.text?' \u00ab '+s.text+' \u00bb':'')+'\n'; }); md+='\n'; });
+  return md;
+}
+$('#exportmd').onclick=()=>{ const b=new Blob([buildMd()],{type:'text/markdown'}); const a=document.createElement('a'); a.href=URL.createObjectURL(b); a.download='review_feedback.md'; a.click(); toast('Feedback exporté (review_feedback.md).'); };
+$('#exportcopy').onclick=()=>{ navigator.clipboard.writeText(buildMd()).then(()=>toast('Feedback copié — colle-le-moi.'),()=>toast('Copie impossible — utilise Export Markdown.')); };
+
+function toast(m){ const t=$('#toast'); t.textContent=m; t.classList.add('show'); clearTimeout(t._x); t._x=setTimeout(()=>t.classList.remove('show'),2200); }
+
+$$('.vbtn').forEach(b=>b.onclick=()=>loadVideo(b.dataset.src));
+$('#filein').onchange=e=>{ const f=e.target.files[0]; if(f) loadVideo(URL.createObjectURL(f)); };
+window.addEventListener('resize',()=>{ sizeCanvas(); render(); });
+document.addEventListener('keydown',e=>{
+  if(e.target.tagName==='TEXTAREA'||e.target.tagName==='INPUT')return;
+  if(e.code==='Space'){ e.preventDefault(); vid.paused?vid.play():vid.pause(); }
+  else if(e.code==='ArrowLeft'){ vid.pause(); vid.currentTime=Math.max(0,vid.currentTime-1/30); }
+  else if(e.code==='ArrowRight'){ vid.pause(); vid.currentTime=Math.min(vid.duration||0,vid.currentTime+1/30); }
+});
+loadVideo(videoSrc);
+renderList();
+</script>
+</body>
+</html>

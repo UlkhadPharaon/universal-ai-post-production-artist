@@ -34,4 +34,5 @@ Format based on Keep a Changelog; versions follow SemVer.
   decision loop in `core/capability-orchestrator` does not depend on it.
 
 ## [Unreleased]
+- Showcase upgrade (2026-12-11): before/after now real side-by-side VIDEOS (Eclipse, LightBox, REA) replacing still composites; poster-pipeline composite removed per owner request; added motion-drafts library (17 studies), infographics-v2 style renders, Papercut EP01 preview, Huashu art-motion stills, Lemo Opuscar (Cellab) film package; root README reworked around video proof.
 - Target: Linux VPS validation run; promote 0.1.x → 0.2.0 after installer + audit script executed on target.

@@ -1,26 +1,26 @@
 # Showcase — what this produces in practice
 
-Real output from the studio (validated 2026-12), included here so you can judge
-quality directly. Every piece below was built with the engines documented in this
-repository (HyperFrames, ffmpeg, PhotoCraft/Blender-class 3D pipelines, the REA
-style-reverse-engineering lab, and the motion-doctrine system).
+Real output from the studio (validated 2026-12), so you can judge quality directly.
+Every piece was built with the engines documented in this repository (HyperFrames,
+ffmpeg, the REA style-reverse-engineering lab, and the motion-doctrine system).
 
 > All assets © their respective clients/studio; shared for capability demonstration.
 > Keep this repository private unless the owners clear public display.
 
-## 1 · Before → After (source → directed result)
+## 1 · Before → After (watch the videos)
 
-| | |
-|---|---|
-| ![Eclipse — raw to graded](composites/eclipse_raw_vs_graded.jpg) | **Eclipse style** — talking head → 9:16 graded, poster-grade frame with typography and accent motifs. |
-| ![LightBox — raw to graded](composites/lightbox_raw_vs_graded.jpg) | **LightBox** — raw take → matte-cut head, word-locked type, film-grade finish. Built with the `lightbox` skill. |
-| ![REA — reference to produced](composites/rea_reference_vs_pilot.jpg) | **REA reverse-engineering** — a reference video's Style DNA (rhythm, type, palette, motion) measured from the source, then an *original* pilot produced from it. Left: studied reference. Right: our frame from the pilot. |
-| ![Poster — portrait to poster](composites/poster_source_vs_final.jpg) | **Poster pipeline** — single portrait → layered, art-directed event poster (type hierarchy, texture, grid). |
+Side-by-side clips — raw source on the left, finished result on the right:
+
+| Piece | Video | What it demonstrates |
+|---|---|---|
+| Eclipse style | [`before-after/eclipse_raw_vs_graded.mp4`](before-after/eclipse_raw_vs_graded.mp4) | Raw upright talking-head take → 9:16 graded poster cut with typography and accent motifs |
+| LightBox | [`before-after/lightbox_raw_vs_graded.mp4`](before-after/lightbox_raw_vs_graded.mp4) | Raw take → matte-cut head, word-locked type, film-grade finish (the `lightbox` skill) |
+| REA reverse-engineering | [`before-after/rea_reference_vs_pilot.mp4`](before-after/rea_reference_vs_pilot.mp4) | Studied reference (left) vs the *original* pilot produced from its measured Style DNA (right) — same visual language, new content |
 
 ## 2 · Reverse engineering — the Style DNA pipeline
 
-Reference studying is not "copying a video" — it is measuring it, then authoring new
-work that speaks the same visual language. Artifacts from the REA Video lab:
+Reference studying is measuring, then authoring new work that speaks the same visual
+language. Artifacts from the REA Video lab:
 
 - **Breakdown report** — shots, cuts, palette, motion, type: `reverse-engineering/rea-breakdown-report.md`
 - **Storyboard of the analyzed reference** — `reverse-engineering/rea-breakdown-storyboard.jpg`
@@ -29,7 +29,43 @@ work that speaks the same visual language. Artifacts from the REA Video lab:
 - **Approval contact sheet** (per-shot stills for sign-off) — `reverse-engineering/approval-contact-sheet.jpg`
 - **The produced pilot** (silent, 9:16, HyperFrames): `reverse-engineering/pilot_produced_from_style_dna.mp4`
 
-## 3 · Posters & key visuals
+## 3 · Motion graphics drafts — the chart & data-viz library
+
+17 motion studies from the premium-infographics system (HyperFrames compositions,
+each a reusable template): counters, bars, lines, timers, maps, gauges, icons,
+race charts, donuts, pies, ratios, stairs, app mockups, cadres, blocs, type.
+
+Folder: [`motion-drafts/`](motion-drafts/) — `p1-counter` … `l3-type`.
+Rendered full-quality system board: `infographics/chart-library-board.png`.
+
+## 4 · Infographics — rendered style system (v2)
+
+Six style variants of the same data story (bar + gauge), each a distinct editorial
+voice, rendered at 10s: [`infographics-v2/`](infographics-v2/) — editorial,
+monumental, signature × bar/gauge. Plus delivered v1 cuts:
+`infographics/01-bar-social.mp4`, `infographics/09-gauge-internet.mp4`.
+
+## 5 · Papercut — podcast → social clip
+
+Full pipeline on a real podcast episode: transcription → word-locked cut → SFX band
+→ 9:16 + 16:9 masters. Preview of the delivered EP01 intro:
+[`papercut/EP01_intro_papercut_9x16_preview.mp4`](papercut/EP01_intro_papercut_9x16_preview.mp4)
+(editor review page: `papercut/review_editor.html`).
+
+## 6 · Huashu art-motion — paintings brought to life
+
+Art-style motion recipes (53 styles in the skill; samples here): cave, greek,
+gothic, renaissance, cubism, pop — stills from the style-lab renders plus the QC
+contact sheet. Folder: [`huashu-art-motion/`](huashu-art-motion/).
+
+## 7 · Lemo Opuscar — code-directed short film
+
+The Cellab explainer: a film directed entirely in code (ipad-sketch style,
+word-locked to VO), with treatment, storyboard and 720p master:
+[`lemo-opuscar/`](lemo-opuscar/) — `cellab-explainer-720p.mp4`, `storyboard.jpg`,
+`TREATMENT.md`.
+
+## 8 · Posters & key visuals
 
 | File | What it shows |
 |---|---|
@@ -38,37 +74,35 @@ work that speaks the same visual language. Artifacts from the REA Video lab:
 | `posters/la_faille_pilot.png` | Layered illustration build (paper → lettering → portrait → cracks → fibers) |
 | `posters/poloxi_social_1080x1350.png` | Product/social key visual, 4:5 crop for feed |
 
-## 4 · Motion graphics & infographics
+## 9 · Carousels
 
-- `infographics/chart-library-board.png` — the full animated chart system (bar, race, donut, line, gauge, KPI cards)
-- `infographics/01-bar-social.mp4` — animated bar chart, social cut
-- `infographics/09-gauge-internet.mp4` — animated gauge, data-viz motion
-- `carousels/idrissa-carousel-contact-sheet.png` — 5-frame carousel, fully lettered & rendered
+`carousels/idrissa-carousel-contact-sheet.png` — 5-frame carousel, fully lettered & rendered.
 
-## 5 · Capability menu — what we can build next
+## 10 · Capability menu — what we can build next
 
 Named, battle-tested pipelines in this framework (each is a skill, not a vibe):
 
 | Lane | What you get | Style refs already in-house |
 |---|---|---|
-| Talking-head systems | word-locked type, mattes, matte-cut compositing | **LightBox**, **LightBox full-frame**, **Eclipse** (black/white/red poster cuts) |
-| Podcast → social | 9:16 clips, bold type, SFX hits, J/L-cuts | **Papercut** (EP01 delivered), **Skylight** (PODCAST→9:16) |
+| Talking-head systems | word-locked type, mattes, matte-cut compositing | **LightBox**, **Eclipse** (black/white/red poster cuts) |
+| Podcast → social | 9:16 clips, bold type, SFX hits, J/L-cuts | **Papercut** (EP01 delivered), **Skylight** |
 | Style reproduction | measure any reference → Style DNA → new original work | **REA** pipeline (any genre: faceless, talking-head, kinetic type) |
 | Documentary collage | paper/film collage, archival textures, narrated essays | SVO documentary package |
-| Data storytelling | animated charts, KPI cards, gauges, map stories | infographics lab (10+ templates) |
-| Carousels & social kits | 4:5/1:1 multi-frame kits from one design system | **Idrissa Ouedraogo** carousel, Carousel Kit |
-| Posters & key visuals | layered, type-led posters from one portrait | Gareth Lafia series, Poloxi, Faille |
-| Motion carousels | 3D/2D animated carousels | motion-carousels (world2d/world3d) |
-| Music-driven video | beat-synced edits from a track | **music-to-video** (ACE-Step cloud) |
-| Caption-native shorts | burned word-by-word captions, karaoke timing | **embedded-captions**, whisper/faster-whisper route |
+| Data storytelling | animated charts, KPI cards, gauges, map stories | infographics lab (17 templates + v2 style system) |
+| Carousels & social kits | multi-frame kits from one design system | Idrissa Ouedraogo carousel, Carousel Kit |
+| Posters & key visuals | layered, type-led posters from one portrait | Gareth Lafia series, Poloxi, La Faille |
+| Code-directed films | whole films authored in code, word-locked | **Lemo Opuscar** (Cellab delivered) |
+| Art-motion | paintings animated in 53 art styles | **Huashu art-motion** |
+| Music-driven video | beat-synced edits from a track | **music-to-video** (ACE-Step) |
+| Caption-native shorts | burned word-by-word captions, karaoke timing | **embedded-captions**, faster-whisper route |
 | 3D / data-maps | broadcast-grade 3D map films | **carte-3D-broadcast** |
 | Word-locked VO motion | type locked to voiceover frames | **word-locked-motion** |
-| Huashu-style promo films | premium Chinese-market motion language | **huashu-motion** |
 
 If a direction is not listed, the honest answer is: it can be *built* — the framework
-exists so new styles are installed as skills after one pilot, not rewritten from zero.
+installs new styles as skills after one pilot, not rewritten from zero.
 
-## 6 · Evidence standards
-Every artifact above was gated by the studio QC loop: contact sheets before approval,
-ffprobe-spec verification, loudness/peak measurement on audio, and human sign-off.
-Validation data for the pipeline itself lives in `../../documentation/validation-report.md`.
+## 11 · Evidence standards
+
+Every artifact above passed the studio QC loop: contact sheets before approval,
+ffprobe-spec verification, loudness/peak measurement on audio, human sign-off.
+Pipeline validation data: `../../documentation/validation-report.md`.
