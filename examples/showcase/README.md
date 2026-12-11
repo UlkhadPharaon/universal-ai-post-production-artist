@@ -1,5 +1,9 @@
 # Showcase — what this produces in practice
 
+> 🌐 **Presentation site:** [`site/index.html`](../../site/index.html) — a self-contained
+> presentation of this gallery (looping previews, hover-to-play videos, capability menu).
+> Serve the repo root over HTTP and open `/site/` to view it.
+
 Real output from the studio (validated 2026-12), so you can judge quality directly.
 Every piece was built with the engines documented in this repository (HyperFrames,
 ffmpeg, the REA style-reverse-engineering lab, and the motion-doctrine system).

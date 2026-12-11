@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Universal AI Post-Production Artist — Studio Voix d'Or</title>
+<meta name="description" content="A portable post-production intelligence framework — real work, looping previews, and the capability menu behind it.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0B0E14; --bg2:#10141d;
+  --panel:rgba(255,255,255,.045); --panel2:rgba(255,255,255,.07);
+  --border:rgba(255,255,255,.10); --border-hi:rgba(232,163,61,.45);
+  --text:#F2EFE9; --muted:#98A2B3;
+  --amber:#E8A33D; --terra:#C1440E; --navy:#1B2A41;
+  --r:18px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg); color:var(--text);
+  font-family:"Space Grotesk",system-ui,sans-serif;
+  line-height:1.55; overflow-x:hidden;
+}
+body::before{ /* ambient glow orbs */
+  content:""; position:fixed; inset:0; z-index:-1; pointer-events:none;
+  background:
+    radial-gradient(600px 400px at 15% -5%, rgba(27,42,65,.55), transparent 60%),
+    radial-gradient(700px 500px at 90% 10%, rgba(193,68,14,.18), transparent 60%),
+    radial-gradient(800px 600px at 50% 110%, rgba(232,163,61,.10), transparent 60%);
+}
+body::after{ /* fine grid */
+  content:""; position:fixed; inset:0; z-index:-1; pointer-events:none; opacity:.35;
+  background-image:linear-gradient(rgba(255,255,255,.03) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(255,255,255,.03) 1px,transparent 1px);
+  background-size:56px 56px;
+  mask-image:radial-gradient(ellipse at 50% 0%,black 30%,transparent 75%);
+}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+h1,h2,h3,.display{font-family:"Syne",system-ui,sans-serif}
+a{color:var(--amber);text-decoration:none}
+a:hover{text-decoration:underline}
+
+/* ---------- hero ---------- */
+header{padding:96px 0 64px;text-align:left;position:relative}
+.kicker{
+  display:inline-flex;align-items:center;gap:10px;
+  font-size:13px;letter-spacing:.32em;text-transform:uppercase;color:var(--amber);
+  border:1px solid var(--border);border-radius:999px;padding:8px 18px;
+  background:var(--panel);backdrop-filter:blur(12px);
+}
+.kicker::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--terra);box-shadow:0 0 12px var(--terra)}
+h1{
+  font-size:clamp(44px,7.2vw,92px);font-weight:800;line-height:1.02;
+  margin:28px 0 10px;letter-spacing:-.01em;
+}
+h1 .solid{
+  background:linear-gradient(100deg,#fff 20%,var(--amber) 65%,var(--terra));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+h1 .hollow{
+  color:transparent;-webkit-text-stroke:2px rgba(242,239,233,.85);
+}
+.sub{max-width:640px;color:var(--muted);font-size:19px;margin-top:14px}
+.cta{display:flex;gap:14px;margin-top:34px;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:14px 26px;border-radius:14px;font-weight:700;font-size:15px;
+  border:1px solid var(--border);background:var(--panel);color:var(--text);
+  backdrop-filter:blur(12px);transition:.25s;cursor:pointer;
+}
+.btn:hover{border-color:var(--border-hi);background:var(--panel2);transform:translateY(-2px);text-decoration:none}
+.btn.primary{
+  background:linear-gradient(120deg,var(--terra),#e05a1a);border-color:transparent;
+  box-shadow:0 8px 32px rgba(193,68,14,.35);
+}
+.btn.primary:hover{box-shadow:0 12px 40px rgba(193,68,14,.5)}
+.stats{display:flex;gap:12px;margin-top:44px;flex-wrap:wrap}
+.stat{
+  border:1px solid var(--border);border-radius:var(--r);padding:16px 22px;background:var(--panel);
+  backdrop-filter:blur(12px);min-width:130px;
+}
+.stat b{display:block;font-family:"Syne";font-size:26px;color:var(--amber)}
+.stat span{font-size:12.5px;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+
+/* ---------- sections ---------- */
+section{padding:64px 0}
+.sec-head{margin-bottom:30px}
+.sec-head .tag{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--terra);font-weight:700}
+.sec-head h2{font-size:clamp(28px,4vw,44px);font-weight:800;margin-top:8px}
+.sec-head p{color:var(--muted);max-width:680px;margin-top:8px}
+
+.grid{display:grid;gap:18px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(340px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.g4{grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+
+.card{
+  border:1px solid var(--border);border-radius:var(--r);background:var(--panel);
+  backdrop-filter:blur(14px);overflow:hidden;transition:.3s;position:relative;
+}
+.card:hover{border-color:var(--border-hi);transform:translateY(-3px);box-shadow:0 16px 48px rgba(0,0,0,.45)}
+.card video,.card img{width:100%;display:block;background:#000}
+.card video{aspect-ratio:auto}
+.card .cap{padding:14px 16px}
+.card .cap b{display:block;font-size:15px}
+.card .cap span{font-size:13px;color:var(--muted)}
+.card .cap a{font-size:13px}
+.badge{
+  position:absolute;top:12px;left:12px;z-index:2;font-size:11px;font-weight:700;letter-spacing:.12em;
+  text-transform:uppercase;padding:5px 12px;border-radius:999px;
+  background:rgba(11,14,20,.75);border:1px solid var(--border-hi);color:var(--amber);backdrop-filter:blur(8px);
+}
+.tall video{max-height:560px;object-fit:contain}
+.portrait video{max-height:640px;object-fit:contain}
+
+/* reveal on scroll */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* capability menu */
+.lanes{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.lane{
+  border:1px solid var(--border);border-radius:16px;padding:18px;background:var(--panel);
+  backdrop-filter:blur(12px);transition:.25s;
+}
+.lane:hover{border-color:var(--border-hi);background:var(--panel2)}
+.lane b{display:block;font-family:"Syne";font-size:16px;margin-bottom:6px;color:var(--text)}
+.lane span{font-size:13px;color:var(--muted)}
+.lane em{display:block;margin-top:8px;font-style:normal;font-size:12px;color:var(--amber)}
+
+/* layers diagram */
+.layers{display:grid;gap:12px;max-width:760px}
+.layer{
+  border:1px solid var(--border);border-left:4px solid var(--terra);border-radius:14px;
+  padding:18px 22px;background:var(--panel);backdrop-filter:blur(12px);
+}
+.layer:nth-child(2){border-left-color:var(--amber)}
+.layer:nth-child(3){border-left-color:#5eead4}
+.layer b{font-family:"Syne";font-size:17px}
+.layer p{color:var(--muted);font-size:14px;margin-top:4px}
+
+footer{padding:56px 0 72px;border-top:1px solid var(--border);margin-top:40px}
+footer .note{color:var(--muted);font-size:13.5px;max-width:720px}
+footer .links{margin-top:16px;display:flex;gap:18px;flex-wrap:wrap;font-size:14px}
+.divider{height:1px;background:linear-gradient(90deg,transparent,var(--border-hi),transparent);margin:8px 0 0}
+@media (max-width:640px){ header{padding:64px 0 40px} .stats{gap:8px} }
+</style>
+</head>
+<body>
+
+<header class="wrap">
+  <div class="kicker">Studio Voix d'Or · framework showcase</div>
+  <h1><span class="solid">Universal AI</span><br><span class="hollow">Post-Production</span> Artist</h1>
+  <p class="sub">A portable creative operating system that turns any capable AI agent into an
+  autonomous post-production artist — brief in, finished deliverable out, QC-gated at every step.
+  Everything below is real studio work, produced with these pipelines.</p>
+  <div class="cta">
+    <a class="btn primary" href="#before-after">▶ Watch the loops</a>
+    <a class="btn" href="https://github.com/UlkhadPharaon/universal-ai-post-production-artist" target="_blank" rel="noopener">GitHub repository</a>
+    <a class="btn" href="#capability">Capability menu</a>
+  </div>
+  <div class="stats">
+    <div class="stat"><b>417</b><span>skills audited</span></div>
+    <div class="stat"><b>98</b><span>ported to framework</span></div>
+    <div class="stat"><b>17</b><span>motion templates</span></div>
+    <div class="stat"><b>13</b><span>capability lanes</span></div>
+    <div class="stat"><b>3</b><span>evidence classes in QC</span></div>
+  </div>
+</header>
+
+<!-- ================= BEFORE / AFTER ================= -->
+<section id="before-after" class="wrap">
+  <div class="sec-head reveal">
+    <div class="tag">01 · Proof</div>
+    <h2>Before → After</h2>
+    <p>Raw source on the left, finished result on the right. These loops play automatically —
+    hover any card for motion, click the MP4 links for full quality with audio.</p>
+  </div>
+  <div class="grid g3">
+    <div class="card reveal">
+      <div class="badge">Eclipse style</div>
+      <img src="../examples/showcase/previews/eclipse_raw_vs_graded.gif" alt="Eclipse raw to graded loop" loading="lazy">
+      <div class="cap"><b>Raw take → graded 9:16 poster cut</b>
+        <span>Typography, accent motifs, color grade.</span><br>
+        <a href="../examples/showcase/before-after/eclipse_raw_vs_graded.mp4" target="_blank">▶ full video (with audio)</a></div>
+    </div>
+    <div class="card reveal">
+      <div class="badge">LightBox</div>
+      <img src="../examples/showcase/previews/lightbox_raw_vs_graded.gif" alt="LightBox raw to graded loop" loading="lazy">
+      <div class="cap"><b>Raw take → matte-cut, word-locked, graded</b>
+        <span>The LightBox skill: head isolation + kinetic type.</span><br>
+        <a href="../examples/showcase/before-after/lightbox_raw_vs_graded.mp4" target="_blank">▶ full video (with audio)</a></div>
+    </div>
+    <div class="card reveal">
+      <div class="badge">REA · reverse engineering</div>
+      <img src="../examples/showcase/previews/rea_reference_vs_pilot.gif" alt="REA reference versus pilot loop" loading="lazy">
+      <div class="cap"><b>Studied reference → original pilot</b>
+        <span>Style DNA measured from a reference; the right side is new content in that language.</span><br>
+        <a href="../examples/showcase/before-after/rea_reference_vs_pilot.mp4" target="_blank">▶ full video</a></div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap"><div class="divider"></div></div>
+
+<!-- ================= STYLE DNA ================= -->
+<section id="style-dna" class="wrap">
+  <div class="sec-head reveal">
+    <div class="tag">02 · Style Engine</div>
+    <h2>Reverse engineering — the Style DNA pipeline</h2>
+    <p>Measuring a reference's rhythm, type, palette and motion — then authoring original work
+    that speaks the same visual language. Never copying: the IP boundary is a hard rule.</p>
+  </div>
+  <div class="grid g2">
+    <div class="card reveal tall">
+      <img src="../examples/showcase/reverse-engineering/rea-breakdown-storyboard.jpg" alt="Breakdown storyboard" loading="lazy">
+      <div class="cap"><b>Reference breakdown storyboard</b><span>Shots, cuts and beats extracted frame-accurately.</span></div>
+    </div>
+    <div class="card reveal tall">
+      <img src="../examples/showcase/reverse-engineering/approval-contact-sheet.jpg" alt="Approval contact sheet" loading="lazy">
+      <div class="cap"><b>Per-shot approval contact sheet</b><span>Every shot still-gated before full render — the studio's hard rule.</span></div>
+    </div>
+    <div class="card reveal tall">
+      <img src="../examples/showcase/reverse-engineering/direction-study-comparison.jpg" alt="Direction study comparison" loading="lazy">
+      <div class="cap"><b>Direction study — routes presented as a fork</b><span>Clients choose; direction is never decided for them.</span></div>
+    </div>
+    <div class="card reveal tall">
+      <video src="../examples/showcase/reverse-engineering/pilot_produced_from_style_dna.mp4" controls muted loop playsinline preload="none"></video>
+      <div class="cap"><b>The produced pilot (silent, 9:16, HyperFrames)</b><span>Original content built from measured Style DNA.</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap"><div class="divider"></div></div>
+
+<!-- ================= MOTION DRAFTS ================= -->
+<section id="motion" class="wrap">
+  <div class="sec-head reveal">
+    <div class="tag">03 · Motion library</div>
+    <h2>17 motion-graphics studies</h2>
+    <p>The premium-infographics template system — counters, bars, lines, timers, maps, gauges,
+    icons, race charts, donuts, pies, ratios, stairs, app mockups. Hover to preview; click for controls.</p>
+  </div>
+  <div class="grid g4" id="drafts"></div>
+</section>
+
+<div class="wrap"><div class="divider"></div></div>
+
+<!-- ================= INFOGRAPHICS V2 ================= -->
+<section id="infographics" class="wrap">
+  <div class="sec-head reveal">
+    <div class="tag">04 · Data storytelling</div>
+    <h2>Infographic style system — 6 editorial voices</h2>
+    <p>Same data story, six rendered style variants (bar + gauge × editorial / monumental / signature),
+    plus the delivered v1 cuts and the full system board.</p>
+  </div>
+  <div class="grid g3" id="v2grid"></div>
+  <div class="grid g2" style="margin-top:18px">
+    <div class="card reveal tall">
+      <img src="../examples/showcase/infographics/chart-library-board.png" alt="Chart library board" loading="lazy">
+      <div class="cap"><b>The full chart system board</b><span>Bar · race · donut · line · gauge · KPI cards.</span></div>
+    </div>
+    <div class="card reveal tall">
+      <video src="../examples/showcase/infographics/01-bar-social.mp4" controls muted loop playsinline preload="none"></video>
+      <div class="cap"><b>Delivered v1 cut — animated bar chart</b><span>Social-ready render.</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap"><div class="divider"></div></div>
+
+<!-- ================= PAPERCUT + LEMO ================= -->
+<section id="films" class="wrap">
+  <div class="sec-head reveal">
+    <div class="tag">05 · Films & clips</div>
+    <h2>Papercut podcast clip · Lemo Opuscar code-directed film</h2>
+    <p>A real podcast episode run through the full Papercut pipeline (transcription → word-locked cut →
+    SFX band → 9:16 master), and a feature film directed entirely in code.</p>
+  </div>
+  <div class="grid g2">
+    <div class="card reveal portrait">
+      <div class="badge">Papercut</div>
+      <video src="../examples/showcase/papercut/EP01_intro_papercut_9x16_preview.mp4" controls muted loop playsinline preload="none"></video>
+      <div class="cap"><b>EP01 intro — podcast → 9:16 social clip</b>
+        <span>36s preview; 9:16 + 16:9 masters delivered.</span></div>
+    </div>
+    <div class="card reveal">
+      <div class="badge">Lemo Opuscar</div>
+      <video src="../examples/showcase/lemo-opuscar/cellab-explainer-720p.mp4" controls muted loop playsinline preload="none"></video>
+      <div class="cap"><b>Cellab explainer — a film authored in code</b>
+        <span>112s, ipad-sketch style, word-locked to VO. Treatment + storyboard included.</span></div>
+    </div>
+  </div>
+  <div class="grid g3" style="margin-top:18px">
+    <div class="card reveal"><img src="../examples/showcase/lemo-opuscar/storyboard.jpg" alt="Cellab storyboard" loading="lazy">
+      <div class="cap"><b>Storyboard</b><span>Shot plan approved before build.</span></div></div>
+    <div class="card reveal"><img src="../examples/showcase/lemo-opuscar/cellab-thumbnail-1280x720.jpg" alt="Cellab thumbnail" loading="lazy">
+      <div class="cap"><b>Delivery thumbnail</b><span>1280×720 key frame.</span></div></div>
+    <div class="card reveal"><img src="../examples/showcase/carousels/idrissa-carousel-contact-sheet.png" alt="Carousel contact sheet" loading="lazy">
+      <div class="cap"><b>5-frame carousel</b><span>Fully lettered, rendered, contact-sheet gated.</span></div></div>
+  </div>
+</section>
+
+<div class="wrap"><div class="divider"></div></div>
+
+<!-- ================= HUASHU ================= -->
+<section id="huashu" class="wrap">
+  <div class="sec-head reveal">
+    <div class="tag">06 · Art-motion</div>
+    <h2>Huashu — paintings brought to life</h2>
+    <p>53 art-style motion recipes in the skill; six samples from the style-lab renders plus the QC sheet.</p>
+  </div>
+  <div class="grid g3">
+    <div class="card reveal"><img src="../examples/showcase/huashu-art-motion/01_cave.jpg" alt="Cave style" loading="lazy"><div class="cap"><b>Cave</b></div></div>
+    <div class="card reveal"><img src="../examples/showcase/huashu-art-motion/03_greek.jpg" alt="Greek style" loading="lazy"><div class="cap"><b>Greek</b></div></div>
+    <div class="card reveal"><img src="../examples/showcase/huashu-art-motion/05_gothic.jpg" alt="Gothic style" loading="lazy"><div class="cap"><b>Gothic</b></div></div>
+    <div class="card reveal"><img src="../examples/showcase/huashu-art-motion/06_renaissance.jpg" alt="Renaissance style" loading="lazy"><div class="cap"><b>Renaissance</b></div></div>
+    <div class="card reveal"><img src="../examples/showcase/huashu-art-motion/11_cubism.jpg" alt="Cubism style" loading="lazy"><div class="cap"><b>Cubism</b></div></div>
+    <div class="card reveal"><img src="../examples/showcase/huashu-art-motion/13_pop.jpg" alt="Pop style" loading="lazy"><div class="cap"><b>Pop</b></div></div>
+  </div>
+</section>
+
+<div class="wrap"><div class="divider"></div></div>
+
+<!-- ================= POSTERS ================= -->
+<section id="posters" class="wrap">
+  <div class="sec-head reveal">
+    <div class="tag">07 · Key visuals</div>
+    <h2>Posters & key visuals</h2>
+    <p>Layered, type-led poster work — from a single portrait to a full art-directed key visual.</p>
+  </div>
+  <div class="grid g4">
+    <div class="card reveal"><img src="../examples/showcase/posters/gareth_lafia_poster.png" alt="Gareth Lafia poster" loading="lazy"><div class="cap"><b>Artist poster</b><span>Custom lettering, textured ground.</span></div></div>
+    <div class="card reveal"><img src="../examples/showcase/posters/concert_direction_fork_AB.png" alt="Direction fork A/B" loading="lazy"><div class="cap"><b>Direction fork A/B</b><span>Two routes, client picks.</span></div></div>
+    <div class="card reveal"><img src="../examples/showcase/posters/la_faille_pilot.png" alt="La Faille pilot" loading="lazy"><div class="cap"><b>La Faille — layered build</b><span>Paper → lettering → portrait → cracks → fibers.</span></div></div>
+    <div class="card reveal"><img src="../examples/showcase/posters/poloxi_social_1080x1350.png" alt="Poloxi key visual" loading="lazy"><div class="cap"><b>Poloxi key visual</b><span>4:5 social crop.</span></div></div>
+  </div>
+</section>
+
+<div class="wrap"><div class="divider"></div></div>
+
+<!-- ================= CAPABILITY ================= -->
+<section id="capability" class="wrap">
+  <div class="sec-head reveal">
+    <div class="tag">08 · Range</div>
+    <h2>Capability menu — what we can build next</h2>
+    <p>Named, battle-tested pipelines. Each lane is a skill, not a vibe. Not listed? It can be built —
+    new styles are installed as skills after one pilot.</p>
+  </div>
+  <div class="lanes">
+    <div class="lane reveal"><b>Talking-head systems</b><span>Word-locked type, mattes, matte-cut compositing</span><em>LightBox · Eclipse</em></div>
+    <div class="lane reveal"><b>Podcast → social</b><span>9:16 clips, bold type, SFX hits, J/L-cuts</span><em>Papercut · Skylight</em></div>
+    <div class="lane reveal"><b>Style reproduction</b><span>Any reference → Style DNA → original work</span><em>REA pipeline</em></div>
+    <div class="lane reveal"><b>Documentary collage</b><span>Paper/film collage, archival textures, essays</span><em>SVO documentary package</em></div>
+    <div class="lane reveal"><b>Data storytelling</b><span>Charts, KPI cards, gauges, map stories</span><em>Infographics lab · 17 templates</em></div>
+    <div class="lane reveal"><b>Carousels & kits</b><span>Multi-frame social kits from one design system</span><em>Carousel Kit</em></div>
+    <div class="lane reveal"><b>Posters & key visuals</b><span>Layered, type-led posters from one portrait</span><em>Gareth Lafia series</em></div>
+    <div class="lane reveal"><b>Code-directed films</b><span>Whole films authored in code, word-locked</span><em>Lemo Opuscar</em></div>
+    <div class="lane reveal"><b>Art-motion</b><span>Paintings animated in 53 art styles</span><em>Huashu art-motion</em></div>
+    <div class="lane reveal"><b>Music-driven video</b><span>Beat-synced edits from a track</span><em>music-to-video · ACE-Step</em></div>
+    <div class="lane reveal"><b>Caption-native shorts</b><span>Burned word-by-word captions, karaoke timing</span><em>embedded-captions · faster-whisper</em></div>
+    <div class="lane reveal"><b>3D / data-maps</b><span>Broadcast-grade 3D map films</span><em>carte-3D-broadcast</em></div>
+    <div class="lane reveal"><b>Word-locked VO motion</b><span>Type locked to voiceover frames</span><em>word-locked-motion</em></div>
+  </div>
+</section>
+
+<div class="wrap"><div class="divider"></div></div>
+
+<!-- ================= HOW IT WORKS ================= -->
+<section id="how" class="wrap">
+  <div class="sec-head reveal">
+    <div class="tag">09 · Architecture</div>
+    <h2>How the framework works</h2>
+    <p>Three layers keep creative judgment independent of software — the same intent executes on
+    whatever engines the target environment has.</p>
+  </div>
+  <div class="layers">
+    <div class="layer reveal"><b>Layer 1 — Creative Intelligence</b><p>Software-independent judgment: audience psychology, rhythm, composition, color, typography, cinematic language, taste.</p></div>
+    <div class="layer reveal"><b>Layer 2 — Specialized Production</b><p>Methodology per content category: short-form, explainers, ads, documentaries, podcast clips, posters — each with workflows, failure modes and quality standards.</p></div>
+    <div class="layer reveal"><b>Layer 3 — Production Execution</b><p>The orchestrator maps creative intent → available engines: HyperFrames, ffmpeg, Blender headless, faster-whisper, remote APIs. Evidence before every claim.</p></div>
+  </div>
+</section>
+
+<footer class="wrap">
+  <p class="note"><b>Evidence standards.</b> Every artifact passed the studio QC loop: contact sheets before
+  approval, ffprobe-spec verification, loudness/peak measurement on audio, human sign-off. Pipeline validation:
+  6/7 production tests PASS + smoke 6/6 on the authoring host; Linux-VPS run pending (documented, not hidden).</p>
+  <p class="note" style="margin-top:10px">All assets © their respective clients/studio — repository is private;
+  public display requires owner clearance. Framework code: MIT.</p>
+  <div class="links">
+    <a href="https://github.com/UlkhadPharaon/universal-ai-post-production-artist" target="_blank" rel="noopener">GitHub repository</a>
+    <a href="../examples/showcase/README.md">Showcase index</a>
+    <a href="../documentation/validation-report.md">Validation report</a>
+    <a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth});return false;">↑ Back to top</a>
+  </div>
+</footer>
+
+<script>
+/* ---------- lazy galleries ---------- */
+const DRAFTS = [
+  ["p1-counter-draft.mp4","Counter"],["p2-bars-draft.mp4","Bars"],["p2-line-draft.mp4","Line"],
+  ["p3-timers-draft.mp4","Timers"],["p4-map-draft.mp4","Map"],["p5-gauges-draft.mp4","Gauges"],
+  ["p5-icons-draft.mp4","Icons"],["p6-race-draft.mp4","Race chart"],["p7-donut-draft.mp4","Donut"],
+  ["p7-pie-draft.mp4","Pie"],["p8-icons-draft.mp4","Icons II"],["p8-ratio-draft.mp4","Ratio"],
+  ["t3-stairs-v2.mp4","Stairs"],["w4-app-draft.mp4","App mockup"],["l1-cadre-draft.mp4","Cadre"],
+  ["l2-bloc-draft.mp4","Bloc"],["l3-type-draft.mp4","Type"]
+];
+const V2 = [
+  ["editorial-bar.mp4","Editorial · Bar"],["editorial-gauge.mp4","Editorial · Gauge"],
+  ["monumental-bar.mp4","Monumental · Bar"],["monumental-gauge.mp4","Monumental · Gauge"],
+  ["signature-bar.mp4","Signature · Bar"],["signature-gauge.mp4","Signature · Gauge"]
+];
+function videoCard(file, label, base, cls=""){
+  const d = document.createElement("div");
+  d.className = "card reveal " + cls;
+  d.innerHTML = `<video src="${base}${file}" controls muted loop playsinline preload="none"></video>
+    <div class="cap"><b>${label}</b></div>`;
+  return d;
+}
+const draftsEl = document.getElementById("drafts");
+DRAFTS.forEach(([f,l]) => draftsEl.appendChild(videoCard(f,l,"../examples/showcase/motion-drafts/")));
+const v2El = document.getElementById("v2grid");
+V2.forEach(([f,l]) => v2El.appendChild(videoCard(f,l,"../examples/showcase/infographics-v2/")));
+
+/* ---------- hover-to-preview videos ---------- */
+document.addEventListener("mouseover", e => {
+  const v = e.target.closest("video");
+  if (v && v.paused) { v.play().catch(()=>{}); }
+});
+document.addEventListener("mouseout", e => {
+  const v = e.target.closest("video");
+  if (v && !v.paused && !v.controls) { v.pause(); }
+});
+
+/* ---------- reveal on scroll ---------- */
+const io = new IntersectionObserver(entries => {
+  entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); } });
+}, { threshold: 0.08 });
+document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+</script>
+</body>
+</html>
