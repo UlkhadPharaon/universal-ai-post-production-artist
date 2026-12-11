@@ -1,0 +1,28 @@
+{
+ "brief_id": "RESUME-TEST",
+ "updated_at": "2026-12-11T13:31:04Z",
+ "current_stage": "3",
+ "stages": [
+  {
+   "id": "1",
+   "status": "done",
+   "artifacts": [
+    "a.txt"
+   ]
+  },
+  {
+   "id": "2",
+   "status": "done",
+   "artifacts": [
+    "stage2.txt"
+   ]
+  },
+  {
+   "id": "3",
+   "status": "done",
+   "artifacts": [
+    "stage3.txt"
+   ]
+  }
+ ]
+}

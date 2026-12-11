@@ -1,0 +1,29 @@
+{
+  "$schema": "../schemas/production-status.schema.json",
+  "brief_id": "UAPAA-EXAMPLE-0001",
+  "updated_at": "2026-12-11T12:00:00Z",
+  "current_stage": "7",
+  "project_dir": "projects/UAPAA-EXAMPLE-0001",
+  "stages": [
+    {"id": "1-brief-ingestion", "status": "done", "engine": "orchestrator", "artifacts": ["brief.json"], "attempts": 1},
+    {"id": "2-business-context", "status": "done", "engine": "orchestrator", "artifacts": ["context/business-profile.yaml"], "attempts": 1},
+    {"id": "3-reference-analysis", "status": "done", "engine": "style-engine", "artifacts": ["context/style-dna.md"], "attempts": 1},
+    {"id": "4-concept", "status": "done", "engine": "L1", "artifacts": [], "attempts": 1},
+    {"id": "5-script", "status": "done", "engine": "L2", "artifacts": ["script/script.md"], "attempts": 1},
+    {"id": "6-direction", "status": "done", "engine": "L2", "artifacts": [], "attempts": 1},
+    {"id": "7-storyboard", "status": "done", "engine": "L2", "artifacts": ["shot-plan.md"], "attempts": 1},
+    {"id": "7.5-approval-gate", "status": "awaiting-approval", "engine": "human", "artifacts": ["build/frames/contact-sheet.jpg"], "attempts": 0},
+    {"id": "8-orchestration", "status": "pending"},
+    {"id": "9-assets", "status": "pending"},
+    {"id": "10-vo-transcription", "status": "pending"},
+    {"id": "11-edit-animation", "status": "pending"},
+    {"id": "12-sound-design", "status": "skipped", "engine": "policy:silent-by-default"},
+    {"id": "13-finishing", "status": "pending"},
+    {"id": "14-qa", "status": "pending"},
+    {"id": "15-revision", "status": "pending"},
+    {"id": "16-delivery", "status": "pending"},
+    {"id": "17-archive", "status": "pending"}
+  ],
+  "versions": [],
+  "approvals": []
+}

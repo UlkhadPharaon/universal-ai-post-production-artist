@@ -1,0 +1,54 @@
+<!doctype html>
+<!-- DOM probe harness (see hyperframes-production-patterns §23). Verifies comp state
+     at exact seek times WITHOUT vision: iframe loads the comp, seeks its paused
+     timeline, dumps asserted values via document.title.
+     USAGE:
+       1. Copy to the HyperFrames PROJECT ROOT as _probe.html (delete before delivery;
+          a root-level file with no data-composition-id is lint-clean but clutters).
+       2. Extend the per-comp probe block below (textContent, counts, attrs, transforms).
+       3. Run per probe (Windows git-bash):
+          "C:/Program Files/Google/Chrome/Application/chrome.exe" --headless=new \
+            --no-sandbox --disable-gpu --allow-file-access-from-files \
+            --virtual-time-budget=7000 --dump-dom \
+            "file:///C:/path/to/project/_probe.html#<cid>@<seconds>" \
+            | grep -o "PROBE=.*</title>"
+          (MSYS: use file:///C:/... native-style URLs; --virtual-time-budget lets
+          CDN scripts + GSAP init settle before the dump.)
+     DEBUG VARIANT (timeline missing => script crashed before registration): copy the
+     comp to _dbg.html with this one-liner injected before </head>:
+       <script>window.__errs=[];window.addEventListener("error",function(e){window.__errs.push(String(e.message).slice(0,120)+" || "+String(e.error&&e.error.stack).slice(0,400));});</script>
+     then read contentWindow.__errs (+ window.BFA-style globals) in the harness —
+     the stack column pinpoints the crashing line (caught a `var top` global trap
+     and a d3 `.text().text()` crash this way, 2026-09-05). -->
+<html><head><meta charset="utf-8"></head>
+<body><iframe id="f" width="1920" height="1080" style="border:0"></iframe>
+<script>
+var parts = location.hash.slice(1).split("@");
+var comp = parts[0], ts = parseFloat(parts[1]);
+var fr = document.getElementById("f");
+fr.src = "compositions/" + comp + ".html";
+fr.onload = function(){
+  setTimeout(function(){
+    var out = { comp: comp, t: ts };
+    try {
+      var cw = fr.contentWindow;
+      var tl = cw.__timelines[comp];
+      out.timelineFound = !!tl;
+      if (!tl) throw new Error("no timeline registered (script crashed? use DEBUG VARIANT)");
+      tl.seek(ts); // values + sets render; callbacks suppressed — same as capture engine
+      var q = function(s){ return cw.document.querySelector(s); };
+      var qa = function(s){ return cw.document.querySelectorAll(s); };
+      function txt(s){ var e = q(s); return e ? e.textContent.slice(0, 28) : "MISSING"; }
+      // ---- PER-COMP PROBES (adapt to the composition under test) ----
+      out.heroText = txt("#num");                 // count-up / countdown readout
+      out.centerNum = txt("#radnum");              // radial / gauge center number
+      out.routeDash = q("#route") ? q("#route").getAttribute("stroke-dashoffset") : "n/a";
+      out.plane = q("#planeG") ? q("#planeG").getAttribute("transform") : "n/a";
+      out.landCount = qa("path.land").length;      // map features actually drawn
+      out.cardCount = qa(".fcard").length;         // grid cards mounted
+      // ---- end per-comp probes ----
+    } catch(e){ out.error = String(e).slice(0, 160); }
+    document.title = "PROBE=" + JSON.stringify(out);
+  }, 900);
+};
+</script></body></html>

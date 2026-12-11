@@ -1,0 +1,8 @@
+# Limits and open decisions
+
+- Search is lexical + curated expansions; it misses implicit context. Enriched ranking is more costly than shallow metadata and is not guaranteed to outperform human or active-model routing.
+- Registry scope is profile-local, path-bounded, and not exhaustive. Native schemas are extracted where statically discoverable. Some plugin/project/runtime-only capabilities require live discovery, and cached MCP tools are not a live inventory. Domain and contracts are partial; missing metadata is not incompatibility. `related` and format inference are not proof of a working chain.
+- CLI delegates permissions, actual user approvals, and cost interpretation to Hermes. No autonomous execution, concurrency across projects, dependency install, sandbox, spending or external publication. Format checks are syntactic; QC must inspect actual artifact contents. GPU/VRAM/service health and quota require live targeted probes. Do not elevate resource status from historical evidence.
+- The practical production test is a static visual proof. The multi-engine AV test validated only the plan; no final film or full storyboard render was attempted. Voice, runtime app bridges and alpha output were not exercised in this benchmark. Live model switching was not performed.
+- Live instruction-based activation passed a two-case check through gateway CLI on the same model/provider as Desktop. Desktop UI and complete per-turn workflow adherence remain unverified; the specialized test did not call registry search. No live cross-model comparison was made.
+- No implementation of `/reverse-engineer-video-style` was added.

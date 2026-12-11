@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Studio Voix d'Or — Promo Reels</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    #root {
+      width: 1080px; height: 1920px; background: #0A0A12;
+      overflow: hidden; font-family: 'Space Grotesk', 'Inter', system-ui, sans-serif; position: relative;
+    }
+    /* Golden grain overlay */
+    #grain {
+      position: absolute; inset: 0; pointer-events: none; z-index: 100;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.08'/%3E%3C/svg%3E");
+      opacity: 0.15; animation: grainShift 8s linear infinite;
+    }
+    @keyframes grainShift { 0% { transform: translate(0,0); } 100% { transform: translate(256px,256px); } }
+    /* Gradient orbs */
+    .orb { position: absolute; border-radius: 50%; filter: blur(120px); opacity: 0.4; pointer-events: none; }
+    #orb-1 { width: 600px; height: 600px; background: radial-gradient(circle at 30% 30%, #FFC83D, transparent 70%); top: -200px; right: -200px; }
+    #orb-2 { width: 500px; height: 500px; background: radial-gradient(circle at 70% 70%, #C73E1D, transparent 70%); bottom: -150px; left: -150px; }
+    #orb-3 { width: 400px; height: 400px; background: radial-gradient(circle at 50% 50%, #FFD700, transparent 70%); top: 40%; left: 50%; transform: translate(-50%, -50%); opacity: 0.15; }
+    /* Text styles */
+    .title-main { font-size: 96px; font-weight: 700; color: #FFC83D; text-align: center; letter-spacing: 0.08em; text-shadow: 0 0 60px rgba(255,200,61,0.5), 0 4px 20px rgba(0,0,0,0.5); }
+    .title-sub { font-size: 32px; font-weight: 400; color: #E8E8E8; text-align: center; letter-spacing: 0.15em; text-transform: uppercase; }
+    .tagline { font-size: 28px; font-weight: 300; color: #B8B8B8; text-align: center; line-height: 1.5; max-width: 800px; margin: 0 auto; }
+    .services-container { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; padding: 20px; max-width: 960px; margin: 0 auto; }
+    .service-card {
+      background: linear-gradient(135deg, rgba(255,200,61,0.1), rgba(199,62,29,0.1));
+      border: 1px solid rgba(255,200,61,0.3); border-radius: 16px; padding: 24px 32px; text-align: center; min-width: 280px;
+    }
+    .service-icon { font-size: 48px; margin-bottom: 12px; display: block; }
+    .service-title { font-size: 24px; font-weight: 600; color: #FFC83D; margin-bottom: 8px; }
+    .service-desc { font-size: 16px; color: #A0A0A0; }
+    .info-bar {
+      background: linear-gradient(90deg, rgba(255,200,61,0.15), rgba(199,62,29,0.15));
+      border: 1px solid rgba(255,200,61,0.4); border-radius: 12px; padding: 16px 24px;
+      display: inline-flex; align-items: center; gap: 24px; font-size: 20px; color: #FFC83D;
+    }
+    .info-item { display: flex; align-items: center; gap: 8px; }
+    .cta-btn {
+      background: linear-gradient(135deg, #FFC83D, #FFB000); color: #0A0A12;
+      font-size: 28px; font-weight: 700; padding: 20px 48px; border-radius: 50px; border: none;
+      cursor: pointer; text-transform: uppercase; letter-spacing: 0.05em;
+      box-shadow: 0 8px 40px rgba(255,200,61,0.4);
+    }
+    .cta-container { display: flex; flex-direction: column; align-items: center; gap: 16px; }
+    .address { font-size: 18px; color: #B8B8B8; text-align: center; line-height: 1.6; }
+    .logo-outro { font-size: 72px; font-weight: 700; color: #FFC83D; text-align: center; letter-spacing: 0.08em; text-shadow: 0 0 80px rgba(255,200,61,0.6); }
+    .outro { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 8px; }
+    .social { display: flex; gap: 16px; justify-content: center; margin-top: 16px; }
+    .social a { color: #888; font-size: 24px; transition: color 0.2s; }
+    .social a:hover { color: #FFC83D; }
+    /* Progress bar — NO CSS transform, GSAP owns it */
+    #progress { position: absolute; bottom: 0; left: 0; width: 1080px; height: 4px; background: linear-gradient(90deg, #FFC83D, #C73E1D); transform-origin: left center; z-index: 200; }
+    /* Pulse ring */
+    .pulse-ring { position: absolute; border: 2px solid #FFC83D; border-radius: 50%; opacity: 0; transform: scale(0.3); pointer-events: none; }
+    /* Clip visibility — controlled by HyperFrames runtime */
+    .clip { opacity: 0; }
+    .clip.active { opacity: 1; }
+  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/TextPlugin.min.js"></script>
+</head>
+<body>
+<div id="root"
+     data-composition-id="studiovoixdor-promo"
+     data-no-timeline
+     data-start="0"
+     data-duration="25"
+     data-width="1080"
+     data-height="1920"
+     data-fps="30"
+     data-background="#0A0A12">
+
+  <!-- Track 0-3: Atmospheric Background (orbs + grain) — each unique track -->
+  <div id="orb-1" class="orb clip" data-start="0" data-duration="25" data-track-index="0"></div>
+  <div id="orb-2" class="orb clip" data-start="0" data-duration="25" data-track-index="1"></div>
+  <div id="orb-3" class="orb clip" data-start="0" data-duration="25" data-track-index="2"></div>
+  <div id="grain" class="clip" data-start="0" data-duration="25" data-track-index="3"></div>
+
+  <!-- Track 4: Title Sequence (0-7s) -->
+  <h1 id="title-main" class="title-main clip" data-start="0.5" data-duration="6" data-track-index="4">STUDIO VOIX D'OR</h1>
+  <p id="title-sub" class="title-sub clip" data-start="1.5" data-duration="5" data-track-index="4">OUAGADOUGOU  •  SOMGANDÉ</p>
+
+  <!-- Track 5: Tagline (3-9s) -->
+  <p id="tagline" class="tagline clip" data-start="3" data-duration="6" data-track-index="5">L'excellence sonore au cœur de l'Afrique.<br>Votre voix, notre or.</p>
+
+  <!-- Tracks 6-9: Services Grid (7-14s) — one track per card -->
+  <div id="services-container" class="services-container clip" data-start="7" data-duration="7" data-track-index="6">
+    <div id="svc-1" class="service-card clip" data-start="7" data-duration="7" data-track-index="6">
+      <span class="service-icon">🎙️</span>
+      <div class="service-title">Voix-Off & Narration</div>
+      <div class="service-desc">Documentaires, pubs, e-learning, livres audio</div>
+    </div>
+    <div id="svc-2" class="service-card clip" data-start="7.2" data-duration="6.8" data-track-index="7">
+      <span class="service-icon">🎬</span>
+      <div class="service-title">Doublage & Post-Sync</div>
+      <div class="service-desc">Films, séries, animation, corporate</div>
+    </div>
+    <div id="svc-3" class="service-card clip" data-start="7.4" data-duration="6.6" data-track-index="8">
+      <span class="service-icon">🎵</span>
+      <div class="service-title">Jingles & Identités Sonores</div>
+      <div class="service-desc">Radios, TV, podcasts, marques</div>
+    </div>
+    <div id="svc-4" class="service-card clip" data-start="7.6" data-duration="6.4" data-track-index="9">
+      <span class="service-icon">🎚️</span>
+      <div class="service-title">Production & Mixage Audio</div>
+      <div class="service-desc">Enregistrement, montage, mastering, sound design</div>
+    </div>
+  </div>
+
+  <!-- Track 10: Info Bar (13-19s) -->
+  <div id="info-bar" class="info-bar clip" data-start="13" data-duration="6" data-track-index="10" style="position:absolute; left:50%; top:60%; transform:translate(-50%,-50%);">
+    <div class="info-item">🕐 <span>Mar–Dim 07h–23h</span></div>
+    <div class="info-item">📍 <span>Rue 25.158, Somgandé, Ouaga</span></div>
+  </div>
+
+  <!-- Track 11: CTA (18-23s) -->
+  <div id="cta-container" class="cta-container clip" data-start="18" data-duration="5" data-track-index="11" style="position:absolute; left:50%; top:55%; transform:translate(-50%,-50%); text-align:center;">
+    <button class="cta-btn" id="cta-btn">Réservez votre session</button>
+    <p class="address">📞 +226 XX XX XX XX  |  📧 contact@studiovoixdor.bf<br>📍 CG74+V8J, Rue 25.158, Somgandé, Ouagadougou</p>
+  </div>
+
+  <!-- Track 12: Outro Logo (23-25s) -->
+  <div id="outro" class="outro clip" data-start="23" data-duration="2" data-track-index="12" style="position:absolute; inset:0;">
+    <h1 class="logo-outro">STUDIO VOIX D'OR</h1>
+    <div class="social">
+      <a href="https://facebook.com/studiovoixdor" target="_blank" aria-label="Facebook">📘</a>
+      <a href="https://youtube.com/@StudioVoixdOr" target="_blank" aria-label="YouTube">▶️</a>
+      <a href="https://instagram.com/studiovoixdor" target="_blank" aria-label="Instagram">📷</a>
+    </div>
+  </div>
+
+  <!-- Tracks 13-14: Audio (silent placeholders — replace with real assets) -->
+  <audio id="music" data-start="0" data-duration="25" data-track-index="13" data-volume="0.35" src="assets/silence_25s.mp3" preload="auto"></audio>
+  <audio id="vo" data-start="0.5" data-duration="24.5" data-track-index="14" data-volume="1" src="assets/silence_25s.mp3" preload="auto"></audio>
+
+  <!-- Track 15: Progress Bar -->
+  <canvas id="progress" class="clip" data-start="0" data-duration="25" data-track-index="15" width="1080" height="4"></canvas>
+
+  <!-- GSAP Animation Script -->
+  <script>
+    gsap.registerPlugin(TextPlugin);
+    gsap.config({ trialWarn: false });
+
+    // Register timeline for HyperFrames deterministic capture
+    window.__timelines = window.__timelines || {};
+    const master = gsap.timeline({ paused: true });
+    window.__timelines["studiovoixdor-promo"] = master;
+
+    const DURATION = 25;
+    const FPS = 30;
+
+    // 0-7s: Title sequence
+    master.from("#title-main", {
+      duration: 1.8, scale: 0.3, opacity: 0, ease: "expo.out", transformOrigin: "center center"
+    }, 0.5);
+
+    master.from("#title-main", {
+      duration: 0.6, textShadow: "0 0 0px rgba(255,200,61,0)", ease: "power2.out", repeat: 2, yoyo: true
+    }, 1.2);
+
+    master.from("#title-sub", { duration: 1.2, y: 40, opacity: 0, ease: "power3.out" }, 1.5);
+
+    master.from("#tagline", { duration: 1.5, y: 30, opacity: 0, ease: "power2.out" }, 3);
+
+    // 7-14s: Services cards stagger
+    gsap.utils.toArray(".service-card").forEach((card, i) => {
+      master.from(card, {
+        duration: 0.8, y: 60, opacity: 0, scale: 0.9, ease: "back.out(1.4)"
+      }, 7 + i * 0.2);
+    });
+
+    // 13-19s: Info bar
+    master.from("#info-bar", {
+      duration: 1, scaleX: 0.5, opacity: 0, ease: "power3.out", transformOrigin: "center center"
+    }, 13);
+
+    // 18-23s: CTA
+    master.from("#cta-btn", {
+      duration: 0.8, scale: 0.5, opacity: 0, rotation: -10, ease: "elastic.out(1, 0.5)"
+    }, 18);
+
+    master.from("#cta-container .address", { duration: 0.6, y: 20, opacity: 0, ease: "power2.out" }, 18.5);
+
+    // Pulse ring on CTA (finite repeat)
+    const pulseRing = document.createElement("div");
+    pulseRing.className = "pulse-ring";
+    pulseRing.style.width = "280px";
+    pulseRing.style.height = "280px";
+    pulseRing.style.left = "50%";
+    pulseRing.style.top = "55%";
+    pulseRing.style.marginLeft = "-140px";
+    pulseRing.style.marginTop = "-140px";
+    pulseRing.style.zIndex = "50";
+    document.getElementById("cta-container").appendChild(pulseRing);
+
+    const pulseCycles = Math.max(0, Math.floor((25 - 18.5) / 1.5) - 1);
+    master.fromTo(pulseRing,
+      { scale: 0.3, opacity: 0.6 },
+      { duration: 1.5, scale: 1.5, opacity: 0, ease: "power2.out", repeat: pulseCycles },
+      18.5
+    );
+
+    // 23-25s: Outro
+    master.from("#outro .logo-outro", { duration: 1, y: 40, opacity: 0, ease: "expo.out" }, 23);
+    master.from("#outro .social a", { duration: 0.5, scale: 0, opacity: 0, stagger: 0.1, ease: "back.out(1.7)" }, 23.5);
+
+    // Progress bar — GSAP owns full transform
+    master.fromTo("#progress",
+      { scaleX: 0 },
+      { duration: DURATION, scaleX: 1, ease: "none" },
+      0
+    );
+
+    // Orb breathing (finite repeats)
+    const orb1Cycles = Math.max(0, Math.floor(DURATION / 8) - 1);
+    const orb2Cycles = Math.max(0, Math.floor(DURATION / 10) - 1);
+    const orb3Cycles = Math.max(0, Math.floor(DURATION / 6) - 1);
+
+    master.to("#orb-1", { duration: 8, scale: 1.15, ease: "sine.inOut", repeat: orb1Cycles, yoyo: true, transformOrigin: "center center" }, 0);
+    master.to("#orb-2", { duration: 10, scale: 1.12, ease: "sine.inOut", repeat: orb2Cycles, yoyo: true, transformOrigin: "center center" }, 1);
+    master.to("#orb-3", { duration: 6, opacity: 0.25, ease: "sine.inOut", repeat: orb3Cycles, yoyo: true }, 0);
+
+    // Deterministic ticker
+    gsap.ticker.fps(FPS);
+    gsap.ticker.add(() => {});
+
+    // Play
+    master.play();
+  </script>
+</div>
+</body>
+</html>

@@ -1,0 +1,61 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "production-brief.schema.json",
+  "title": "Production Brief",
+  "description": "Machine-readable handoff from a requesting agent (content manager, strategist, creative director) to the post-production artist agent.",
+  "type": "object",
+  "required": ["brief_id", "requesting_agent", "business_id", "content_type", "objective", "deliverables"],
+  "properties": {
+    "brief_id": {"type": "string", "description": "Unique project id, e.g. UAPAA-2026-0001"},
+    "requesting_agent": {"type": "string"},
+    "business_id": {"type": "string", "description": "Key into business-onboarding/profiles/"},
+    "content_type": {
+      "type": "string",
+      "enum": ["short-form-video", "long-form-video", "faceless-explainer", "motion-graphics-explainer",
+               "animated-ad", "product-demo", "promotional", "poster", "thumbnail", "documentary",
+               "podcast-clip", "corporate", "carousel", "slideshow", "other"]
+    },
+    "objective": {"type": "string", "description": "Communication goal in one sentence"},
+    "target_audience": {"type": "string"},
+    "script": {"type": ["string", "object"], "description": "Final script text or {language, voice, segments[]}"},
+    "creative_vision": {"type": "string"},
+    "references": {
+      "type": "array", "items": {
+        "type": "object",
+        "properties": {"url": {"type": "string"}, "note": {"type": "string"}, "what_to_extract": {"type": "string"}},
+        "required": ["url"]
+      }
+    },
+    "editing_style": {"type": "string"},
+    "motion_direction": {"type": "string"},
+    "emotional_intent": {"type": "string"},
+    "assets": {"type": "array", "items": {"type": "object", "properties": {"path": {"type": "string"}, "role": {"type": "string"}, "license": {"type": "string"}}, "required": ["path"]}},
+    "cta": {"type": "string"},
+    "platform": {"type": "string", "description": "youtube | instagram | tiktok | linkedin | web | broadcast | other"},
+    "aspect_ratio": {"type": "string", "enum": ["16:9", "9:16", "1:1", "4:5", "21:9", "4:3", "other"]},
+    "duration_seconds": {"type": ["number", "object"], "description": "Exact seconds, or {min, max}"},
+    "delivery": {
+      "type": "object",
+      "properties": {
+        "formats": {"type": "array", "items": {"type": "string"}, "description": "e.g. mp4-h264, prores, webm-vp9, png, srt"},
+        "resolution": {"type": "string"},
+        "fps": {"type": "number"},
+        "loudness_lufs": {"type": "number", "description": "Target integrated loudness; omit if video is intentionally silent"},
+        "audio": {"type": "boolean", "description": "false = deliver muted (many clients' standing rule)"},
+        "subtitles": {"type": "boolean"},
+        "path": {"type": "string"}
+      }
+    },
+    "approval": {
+      "type": "object",
+      "properties": {
+        "required": {"type": "boolean"},
+        "gates": {"type": "array", "items": {"type": "string"}, "description": "e.g. storyboard-stills, first-render-sample, final"},
+        "approver": {"type": "string"}
+      }
+    },
+    "constraints": {"type": "array", "items": {"type": "string"}},
+    "deadline": {"type": "string", "format": "date-time"},
+    "priority": {"type": "string", "enum": ["low", "normal", "high", "urgent"]}
+  }
+}

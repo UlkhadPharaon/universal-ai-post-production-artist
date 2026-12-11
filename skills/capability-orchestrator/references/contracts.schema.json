@@ -1,0 +1,18 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "$defs":{
+    "id":{"type":"string","pattern":"^[a-z0-9][a-z0-9_.-]{0,100}$"},
+    "text":{"type":"string","minLength":1},
+    "list":{"type":"array","items":{"$ref":"#/$defs/text"},"uniqueItems":true},
+    "format":{"type":"string","pattern":"^[a-z0-9][a-z0-9_+-]{0,24}$"},
+    "input":{"type":"object","required":["id","format"],"properties":{"id":{"$ref":"#/$defs/id"},"format":{"$ref":"#/$defs/format"}},"additionalProperties":false},
+    "artifact":{"type":"object","required":["id","format","path","version"],"properties":{"id":{"$ref":"#/$defs/id"},"format":{"$ref":"#/$defs/format"},"path":{"$ref":"#/$defs/text"},"version":{"$ref":"#/$defs/text"},"license":{"$ref":"#/$defs/text"}},"additionalProperties":false},
+    "node":{"type":"object","required":["id","objective","capabilities","depends","inputs","outputs","method","acceptance","recovery"],"additionalProperties":false,"properties":{
+      "id":{"$ref":"#/$defs/id"},"requires_features":{"$ref":"#/$defs/list"},"objective":{"$ref":"#/$defs/text"},"capabilities":{"allOf":[{"$ref":"#/$defs/list"},{"minItems":1}]},"fallbacks":{"$ref":"#/$defs/list"},"depends":{"$ref":"#/$defs/list"},"inputs":{"type":"array","items":{"$ref":"#/$defs/input"}},"outputs":{"type":"array","items":{"$ref":"#/$defs/artifact"}},"method":{"$ref":"#/$defs/text"},"acceptance":{"allOf":[{"$ref":"#/$defs/list"},{"minItems":1}]},"recovery":{"$ref":"#/$defs/text"},"exclusive":{"$ref":"#/$defs/list"},"approval":{"$ref":"#/$defs/text"},"rationale":{"$ref":"#/$defs/text"}
+    }},
+    "workflow":{"type":"object","required":["schema","id","nodes"],"additionalProperties":false,"properties":{"schema":{"const":1},"runtime_features":{"type":"object","additionalProperties":{"type":"boolean"}},"id":{"$ref":"#/$defs/id"},"nodes":{"type":"array","minItems":1,"items":{"$ref":"#/$defs/node"}}}},
+    "capability":{"type":"object","required":["id","kind","name","status","lifecycle","domains","inputs","outputs"]},
+    "edge":{"type":"array","minItems":5,"maxItems":5,"items":{"type":"string"}},
+    "execution":{"type":"object","required":["schema","plan","statuses","artifacts","events"],"properties":{"schema":{"const":1},"plan":{"$ref":"#/$defs/workflow"},"statuses":{"type":"object","additionalProperties":{"enum":["pending","running","failed","passed"]}},"events":{"type":"array"},"artifacts":{"type":"object"}}}
+  }
+}

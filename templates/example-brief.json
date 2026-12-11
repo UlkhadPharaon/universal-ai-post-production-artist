@@ -1,0 +1,42 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Production Brief — example (faceless short-form)",
+  "brief_id": "UAPAA-EXAMPLE-0001",
+  "requesting_agent": "content-manager",
+  "business_id": "example-business",
+  "content_type": "short-form-video",
+  "objective": "Announce the launch of a new accounting AI feature to existing SMB customers.",
+  "target_audience": "SMB owners, 25-45, francophone, Instagram/TikTok",
+  "script": {
+    "language": "fr",
+    "voice": "female, warm, confident",
+    "segments": [
+      {"text": "Votre comptabilité vient de devenir autonome.", "max_s": 3},
+      {"text": "NeoCompta AI catégorise, relit et anticipe vos échéances.", "max_s": 5},
+      {"text": "Testez-le gratuitement cette semaine.", "max_s": 3}
+    ]
+  },
+  "creative_vision": "Futuristic vector-art look, glassmorphism panels, dark graded background, poster-scale type.",
+  "references": [
+    {"url": "https://example.com/reference-reel.mp4", "what_to_extract": "pacing, type treatment, transition language"}
+  ],
+  "editing_style": "fast cuts 1.5-3s, cuts on beat",
+  "motion_direction": "slow cubic easing, no linear moves, foreground parallax",
+  "emotional_intent": "relief + competence",
+  "assets": [],
+  "cta": "Lien en bio — essai gratuit",
+  "platform": "instagram",
+  "aspect_ratio": "9:16",
+  "duration_seconds": {"min": 12, "max": 15},
+  "delivery": {
+    "formats": ["mp4-h264"],
+    "resolution": "1080x1920",
+    "fps": 30,
+    "audio": false,
+    "subtitles": true,
+    "path": "deliverables/"
+  },
+  "approval": {"required": true, "gates": ["storyboard-stills", "final"], "approver": "operator"},
+  "constraints": ["no stock footage of faces", "brand palette only"],
+  "priority": "normal"
+}

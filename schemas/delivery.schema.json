@@ -1,0 +1,45 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "delivery.schema.json",
+  "title": "Delivery Record",
+  "description": "Final delivery manifest: what was produced, verified specs, QC evidence, and what the human should check.",
+  "type": "object",
+  "required": ["brief_id", "delivered_at", "artifacts", "qc"],
+  "properties": {
+    "brief_id": {"type": "string"},
+    "delivered_at": {"type": "string", "format": "date-time"},
+    "artifacts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["path", "kind"],
+        "properties": {
+          "path": {"type": "string"},
+          "kind": {"type": "string", "description": "master | derivative | subtitle | poster | thumbnail | project-file"},
+          "sha256": {"type": "string"},
+          "size_bytes": {"type": "integer"},
+          "specs": {
+            "type": "object",
+            "properties": {
+              "duration_s": {"type": "number"}, "width": {"type": "integer"}, "height": {"type": "integer"},
+              "fps": {"type": "number"}, "codec": {"type": "string"}, "pixel_format": {"type": "string"},
+              "color_space": {"type": "string"}, "audio_codec": {"type": "string"},
+              "integrated_lufs": {"type": "number"}, "true_peak_dbtp": {"type": "number"}
+            }
+          },
+          "verified_by": {"type": "string", "description": "Tool that measured these specs, e.g. ffprobe"}
+        }
+      }
+    },
+    "qc": {
+      "type": "object",
+      "properties": {
+        "automated_checks": {"type": "array", "items": {"type": "object", "properties": {"check": {"type": "string"}, "result": {"type": "string"}, "pass": {"type": "boolean"}}}},
+        "visual_review": {"type": "array", "items": {"type": "object", "properties": {"method": {"type": "string"}, "reviewer": {"type": "string"}, "findings": {"type": "string"}}}},
+        "human_approval": {"type": ["object", "null"], "properties": {"approved_by": {"type": "string"}, "at": {"type": "string"}}}
+      }
+    },
+    "known_limitations": {"type": "array", "items": {"type": "string"}},
+    "notes_for_reviewer": {"type": "string"}
+  }
+}

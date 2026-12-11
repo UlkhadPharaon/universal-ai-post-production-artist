@@ -1,0 +1,36 @@
+MIT License
+
+Copyright (c) 2026 Studio Voix d'Or
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+THIRD-PARTY COMPONENTS (not bundled; installed or referenced by this framework):
+
+- HyperFrames (npm: hyperframes) — upstream license applies; installed via npm per production-engines/hyperframes/README.md.
+- ffmpeg / ffprobe — LGPL/GPL build depending on configuration; installed via distro package manager.
+- Three.js — MIT; loaded from CDN or npm by compositions.
+- GSAP — standard GSAP license (free of charge for most uses; check current terms at gsap.com).
+- Blender — GPL-2.0; installed separately, used headless. Optional.
+- faster-whisper / Whisper — MIT; installed via pip. Optional.
+- ACE-Step — cloud API or separate open-source model; never bundled here.
+- ElevenLabs, FAL, ComfyUI — remote services; API keys supplied by the operator, never bundled.
+
+This framework's own skills, scripts, schemas and documentation are MIT.

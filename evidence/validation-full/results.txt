@@ -1,0 +1,18 @@
+[PASS] 01-faceless-short — 1080x1920, 12.000000s, ./validation-full/01-faceless-short/short.mp4
+[PASS] 02-motion-explainer — 21.000000s 1080p, ./validation-full/02-motion-explainer/explainer.mp4
+[PASS] 03-promo-ad — 1080x1080 15s h264+aac, ./validation-full/03-promo-ad/ad.mp4
+[PASS] 04-poster — 1080x1350 PNG, ./validation-full/04-poster/poster.png
+[PASS] 05-style-reproduction — DNA doc + 10.000000s reproduction, ./validation-full/05-style-reproduction/
+[SIMULATED] 06-audio-vo-subtitles — audio route SIMULATED (tone placeholder as VO); SRT subtitles muxed for real; loudness measured: {"loudnorm": {
+	"input_i" : "-14.05",
+	"input_tp" : "-5.56",
+	"input_lra" : "0.00",
+	"input_thresh" : "-24.05",
+	"output_i" : "-23.99",
+	"output_tp" : "-15.53",
+	"output_lra" : "0.10",
+	"output_thresh" : "-33.99",
+	"normalization_type" : "dynamic",
+	"target_offset" : "-0.01"
+}, "peak": "[Parsed_asta — live VO needs ELEVENLABS_API_KEY + --live-audio
+[PASS] 07-resume — interrupt at stage2, resumed to 3/3 done, artifacts verified

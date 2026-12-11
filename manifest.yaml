@@ -1,0 +1,44 @@
+name: universal-ai-post-production-artist
+version: 0.1.0
+description: Portable post-production intelligence framework that turns any capable AI agent into an autonomous audiovisual production artist.
+license: MIT
+authors:
+  - Studio Voix d'Or / Jordan (Hermes Agent profile)
+runtime:
+  primary: hermes-agent
+  validated: []          # populated only after real validation
+  candidates: [hermes-agent, claude-code, codex, openclaw]
+  note: Only runtimes listed under `validated` have been actually tested. Others are design targets.
+target_environment:
+  os: linux
+  arch: x86_64
+  gpu: optional          # CPU-first; GPU profiles are optional accelerators
+  min_ram_gb: 8
+  recommended_ram_gb: 16
+layers:
+  L1_creative_intelligence: core/creative-intelligence-layer1
+  L2_specialized_production: core/creative-intelligence-layer2 + skills/
+  L3_production_execution: core/layer3-production-studio + production-engines/ + tool-adapters/
+orchestration: core/capability-orchestrator
+engines:
+  required: [ffmpeg, node, chromium-headless]
+  optional: [blender, python3, whisper, hyperframes]
+  remote: [elevenlabs-tts, ace-step-cloud-music, fal-or-comfyui-images, openai-compatible-llm]
+secrets_policy: never-bundle
+  # API keys are referenced by NAME only; users supply them via .env at install time.
+components:
+  core: core/
+  skills: skills/
+  style_engine: style-engine/
+  motion_direction: motion-direction/
+  tool_adapters: tool-adapters/
+  production_engines: production-engines/
+  workflows: workflows/
+  business_onboarding: business-onboarding/
+  schemas: schemas/
+  quality_assurance: quality-assurance/
+  templates: templates/
+  resources: resources/
+  examples: examples/
+  tests: tests/
+  documentation: documentation/

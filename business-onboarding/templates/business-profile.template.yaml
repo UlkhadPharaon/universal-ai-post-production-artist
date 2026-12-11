@@ -1,0 +1,88 @@
+# Business Profile Template
+# Copy to: business-onboarding/profiles/<business_id>.yaml
+# Fill every section. "unknown" is acceptable only where discovery genuinely failed;
+# record WHY it is unknown and who to ask.
+
+business_id: ""            # short slug, e.g. "svo"
+display_name: ""
+locale: "fr"               # default production language: fr | en | ...
+owner_contact: ""
+
+positioning:
+  one_liner: ""
+  differentiators: []
+  tone_of_voice: ""
+
+audience:
+  primary: ""
+  secondary: ""
+  platforms: []            # instagram, tiktok, youtube, linkedin, web...
+  habits_notes: ""
+
+objectives:
+  awareness: ""
+  conversion: ""
+  education: ""
+  community: ""
+
+brand:
+  logo_paths: []
+  colors:
+    primary: ""            # hex
+    secondary: ""
+    accent: ""
+  fonts:
+    display: ""            # font family / file path
+    body: ""
+    fallbacks: []
+  iconography_style: ""
+
+creative_prefs:
+  editing_style: ""
+  motion_style: ""
+  pacing: ""               # e.g. "fast cuts, 1.5-3s shots"
+  easing_pref: ""          # e.g. "slow cubic; never linear"
+  aesthetic: ""            # e.g. futuristic / vector / glassmorphism
+  rejected_styles: []
+  approved_examples: []    # paths or URLs
+  rejected_examples: []
+
+ctas:
+  library: []              # {platform, objective, text}
+
+platform_specs:
+  instagram_reels: {ratio: "9:16", max_s: 90, captions: true, safe_zones: true}
+  youtube: {ratio: "16:9", captions: true}
+  tiktok: {ratio: "9:16", max_s: 60}
+  # extend per business
+
+audio_rules:
+  default_muted: true      # standing rule: deliver silent unless asked
+  loudness_target_lufs: -14
+  true_peak_max_dbtp: -1.0
+  music_allowed: false
+
+production_constraints:
+  languages: []
+  turnaround_hours: 0
+  budget_notes: ""
+  tools_available: []      # filled from environment audit
+
+approval:
+  required: true
+  gates: ["storyboard-stills", "final"]
+  approver: ""
+  response_expectation: ""
+
+delivery:
+  formats: ["mp4-h264"]
+  folder_structure: ""
+  naming_convention: ""
+  archive_location: ""
+
+assets_library:
+  path: ""
+  contents_summary: ""
+
+last_verified: ""          # ISO date of last profile refresh
+verification_notes: ""

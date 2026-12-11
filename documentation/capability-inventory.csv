@@ -1,0 +1,418 @@
+skill_source_path,status,destination,size_kb,description
+agent-stack/skill-smith,included,skills/skill-smith,2,"The skill that builds skills. Watches for workflows the user repeats manually, drafts a new skill for the pattern, tests it, and submits it to the Bouncer — not"
+autonomous-ai-agents/dynamic-workflow,included,skills/dynamic-workflow,10,"Plan-in-code fan-outs, adversarial verification, waves."
+blender-animation,included,skills/blender-animation,5,
+blender-render,included,skills/blender-render,36,"Automate Blender headless previews for STL/OBJ/FBX/BIM and multi-part 3D-print models. Use for local-path model import, Workbench orthographic previews, stable "
+capability-orchestrator,included,skills/capability-orchestrator,176,Use when tasks span specialties. Reuse and verify.
+captions-overlay,included,skills/captions-overlay,5,Overlay doctrine for the embedded-captions workflow — the caption MODEL (drop / rail / embed) and the rule that captions are an OVERLAY composited on top of the
+carousel-kit,included,skills/carousel-kit,13,"Make finished Instagram carousels (1080×1350, 4:5) for Studio Voix d'Or or client accounts — static, free/local path. Asks a few questions, then either lays the"
+changelog-video,included,skills/changelog-video,519,"Turn a weekly changelog .md into a finished branded changelog video (square 1080, ~45-60s, Annie VO, animated brand background, mock-UI visualizations, lowkey c"
+creative/ace-step-cloud,included,skills/ace-step-cloud,26,"Use when generating music via ACE-Step on cloud, not local."
+creative/av-production-spec,included,skills/av-production-spec,25,Use when writing or reviewing a film production spec.
+creative/background-removal,included,skills/background-removal,17,Remove backgrounds and isolate any subject from images via rembg (BiRefNet/IS-Net/SAM).
+creative/canvas,included,skills/canvas,14640,"CANVAS (also 'canvas style', 'the minimal style', 'minimalistic', 'the paintings and the blue line'): a premium minimal edit of a talking-head recording, made i"
+creative/creative-intelligence-disciplines,included,skills/disciplines/,86,Use to pick the right discipline skill for a creative brief.
+creative/creative-intelligence-disciplines/advertising-and-campaign-strategy,included,skills/disciplines/advertising-and-campaign-strategy,3,"Align buyer awareness, offers, and multi-channel campaigns."
+creative/creative-intelligence-disciplines/audio-and-sound-storytelling,included,skills/disciplines/audio-and-sound-storytelling,2,"Direct voice, foley, music arcs, and spatial mix balance."
+creative/creative-intelligence-disciplines/brand-identity-and-art-direction,included,skills/disciplines/brand-identity-and-art-direction,4,"Align visual codes, packaging, and creative direction."
+creative/creative-intelligence-disciplines/cinematic-storytelling,included,skills/disciplines/cinematic-storytelling,5,Direct narrative arcs with cinematic visual metaphor.
+creative/creative-intelligence-disciplines/cinematography-and-film-editing,included,skills/disciplines/cinematography-and-film-editing,3,"Direct camera language, lighting, and narrative montage."
+creative/creative-intelligence-disciplines/digital-art-and-concept-design,included,skills/disciplines/digital-art-and-concept-design,3,"Develop value structure, color keys, and visual worlds."
+creative/creative-intelligence-disciplines/direct-response-ads,included,skills/disciplines/direct-response-ads,3,Structure high-converting performance ads and offers.
+creative/creative-intelligence-disciplines/educational-explainer,included,skills/disciplines/educational-explainer,3,"Turn complex ideas into clear, saveable visual lessons."
+creative/creative-intelligence-disciplines/entertainment-comedy,included,skills/disciplines/entertainment-comedy,2,"Time comedic setups, subversions, and snap-hold beats."
+creative/creative-intelligence-disciplines/faceless-documentary,included,skills/disciplines/faceless-documentary,3,Craft voiceover-led documentaries and visual essays.
+creative/creative-intelligence-disciplines/graphic-design-and-posters,included,skills/disciplines/graphic-design-and-posters,3,"Build visual hierarchies, rational grids, and key layouts."
+creative/creative-intelligence-disciplines/long-form-video-and-youtube,included,skills/disciplines/long-form-video-and-youtube,3,"Structure long documentaries, video essays, and tutorials."
+creative/creative-intelligence-disciplines/motion-design-and-vfx-direction,included,skills/disciplines/motion-design-and-vfx-direction,4,"Choreograph kinetic type, animation timing, and effects."
+creative/creative-intelligence-disciplines/news-and-commentary,included,skills/disciplines/news-and-commentary,3,Deliver timely industry analysis and trend commentary.
+creative/creative-intelligence-disciplines/photo-retouching-and-compositing,included,skills/disciplines/photo-retouching-and-compositing,3,"Polish photos, match composites, and protect face identity."
+creative/creative-intelligence-disciplines/photography-and-lighting,included,skills/disciplines/photography-and-lighting,3,"Direct optical framing, studio light, and portrait shoots."
+creative/creative-intelligence-disciplines/podcast-interview,included,skills/disciplines/podcast-interview,3,Select and shape compelling multi-speaker interview clips.
+creative/creative-intelligence-disciplines/product-storytelling,included,skills/disciplines/product-storytelling,3,Build desire and value around products through story.
+creative/creative-intelligence-disciplines/short-form-creative-core,included,skills/disciplines/short-form-creative-core,6,"Direct short-form strategy, storytelling, and visual plans."
+creative/creative-intelligence-disciplines/social-proof-and-brand-story,included,skills/disciplines/social-proof-and-brand-story,3,"Craft credible testimonials, case studies, and brand tales."
+creative/creative-intelligence-disciplines/talking-head-personal-brand,included,skills/disciplines/talking-head-personal-brand,3,Direct founder and expert talking-head authority videos.
+creative/creative-intelligence-disciplines/universal-creative-core,included,skills/disciplines/universal-creative-core,4,"Direct creative strategy across visual, video, and ad media."
+creative/delivery-qc,included,skills/delivery-qc,31,"QC objectif d'un master vidéo avant livraison : loudness EBU R128, VMAF, niveaux, matrices couleur, frames mortes."
+creative/free-font-finder,included,skills/free-font-finder,43,Use when a project needs a font or lettering style.
+creative/huashu-art-motion,included,skills/huashu-art-motion,6,"Make paintings move. The skill ships 53 art-style recipe cards, 9 explainer-video grammars, 8 parameterized animation fragments, and a long-scroll skeleton wher"
+creative/huashu-motion,included,skills/huashu-motion,5,"Generate commercial-grade launch films from a single sentence. The skill composes music, animates product stories, and supports point-to-screen editing. It ship"
+creative/hyperframes-production-patterns,included,skills/hyperframes-production-patterns,188,"Production-hardened patterns, pitfalls, and fixes for HyperFrames agent workflows. Covers project structure, track discipline, GSAP registration, Windows CLI in"
+creative/hyperframes-render-recovery,included,skills/hyperframes-render-recovery,7,Recover stalled or failed HyperFrames renders on Windows.
+creative/kanban-video-orchestrator,included,skills/kanban-video-orchestrator,107,Plan and run multi-agent video production pipelines.
+creative/lemo-opuscar,included,skills/lemo-opuscar,49,"Direct and produce a short film made entirely in code, in one of the styles of the Lemo-Opuscar library (e.g. Impasto Oil Painting 油画厚涂, Watercolor Brush 水彩笔刷, "
+creative/motion-design,included,skills/motion-design,62,>
+creative/motion-director,included,skills/motion-director,116260,"Branded motion graphics: films, B-roll and overlays. Makes a 10 to 30 second branded video (product launch, animated UI demo, channel intro, explainer) or singl"
+creative/motion-graphics-router,included,skills/motion-graphics-router,48,"Motion graphics: brief, style picks, storyboard gate."
+creative/p5js,included,skills/p5js,166,"p5.js sketches: gen art, shaders, interactive, 3D."
+creative/skylight,included,skills/skylight,2077,Turn a long podcast into premium 9:16 viral clips.
+creative/songwriting-and-ai-music,included,skills/songwriting-and-ai-music,10,Songwriting craft and Suno AI music prompts.
+creative/spot-revision-pipeline,included,skills/spot-revision-pipeline,5,Re-render and re-deliver an approved spot after a small fix.
+creative/webgl-generative-libraries,included,skills/webgl-generative-libraries,11,"Use when adding Three.js, p5.js or canvas to video."
+creative/word-locked-motion,included,skills/word-locked-motion,4,Cut motion graphics to the exact word in a voice-over.
+cut-the-curve,included,skills/cut-the-curve,28,"The technique catalog: five velocity-matched SEAMS (zoom-through, INVERSE zoom-through, cut-the-curve, waterfall cut, rack-focus blur-cut) plus the two in-scene"
+eclipse,included,skills/eclipse,5604,"Talking take → 9:16 poster short; black, white, one red."
+embedded-captions,included,skills/embedded-captions,3419,>
+faceless-explainer,included,skills/faceless-explainer,285,"Turn arbitrary text — an article, notes, a topic, a brief — into a faceless explainer video: there is no site or footage to capture, so the visuals are invented"
+fixing-motion-performance,included,skills/fixing-motion-performance,4,Fix animation performance issues.
+general-video,included,skills/general-video,35,>
+gpt-image,included,skills/gpt-image,278,"Use this skill whenever a user asks to generate, create, draw, render, or edit images with GPT Image 2 / gpt-image-2, text-to-image, reference-image editing, in"
+huashu-video-check,included,skills/huashu-video-check,11,"基于MrBeast策略检查视频标题、封面和开头钩子。当用户提到""视频标题""、""封面图""、""点击率""、""CTR""、""观看时长""时使用。"
+hyperframes,included,skills/hyperframes,1152,"Read first to make, edit, animate or render any video with HyperFrames (HTML rendered to video), including launch films, explainers, music videos, charts, maps,"
+hyperframes-animation,included,skills/hyperframes-animation,1214,"All animation knowledge for HyperFrames — atomic motion rules, multi-phase scene blueprints, scene transitions, broader motion-design techniques, AND the seven "
+hyperframes-audio,included,skills/hyperframes-audio,100,>
+hyperframes-cli,included,skills/hyperframes-cli,134,"HyperFrames CLI - scaffold, check frames, edit timelines, preview, render, share and project history; read JSON and recover from failures."
+hyperframes-core,included,skills/hyperframes-core,100,"The HyperFrames composition contract — build one renderable project. Use for composition structure, the `data-*` timing attributes, `class=""clip""`, tracks, sub-"
+hyperframes-creative,included,skills/hyperframes-creative,1179,"Non-animation creative direction for HyperFrames videos. Use for design spec (frame.md / design.md) handling, palettes, typography, narration, beat planning, au"
+hyperframes-keyframes,included,skills/hyperframes-keyframes,22,>
+hyperframes-registry,included,skills/hyperframes-registry,83,"About 450 ready-made HyperFrames blocks and components installed as editable source - transitions, overlays, titles, kinetic type, captions, charts, map overlay"
+lightbox,included,skills/lightbox,3238,"Lightbox: 9:16 talking-head shorts, words behind the head."
+media-use,included,skills/media-use,2036,"Get or make any media for a HyperFrames video - music, sound effects, images, icons, logos, voiceover, avatar and generated video, transcripts, cutouts, colour "
+media/songsee,included,skills/songsee,2,"Audio spectrograms/features (mel, chroma, MFCC) via CLI."
+media/sound-design-stack,included,skills/sound-design-stack,16,"Use when a video or motion piece needs sound design, SFX, music beds, or when the user asks to find, download, place, fabricate or judge a sound. Drives the ins"
+media/stock-media-library,included,skills/stock-media-library,32,"Source free stock footage, photos, music and SFX."
+media/subtitle-edit,included,skills/subtitle-edit,16,"Use when transcribing, captioning or converting subtitles."
+media/video-overlay-design,included,skills/video-overlay-design,25,PIL lower thirds and overlays from reference images.
+motion-carousels,included,skills/motion-carousels,210490,Make Instagram (or LinkedIn / TikTok photo-mode) carousels where EVERY slide is a looping motion-graphics video — 1080×1350 MP4s with soft original music — made
+motion-doctrine,included,motion-direction/,43,GATEWAY — load FIRST before composing any HyperFrames animation or video. The high-level motion law that makes a multi-scene video feel like ONE continuous came
+motion-graphics,included,skills/motion-graphics,113,>
+motion-graphics-director,included,skills/motion-graphics-director,17,Use for video and animation. Routes tasks to correct tools.
+music-to-video,included,skills/music-to-video,6080,"Turn a music track (an audio file, a video to pull audio from, or a track generated from a mood brief) into a beat-synced video — lyric video, slideshow, or kin"
+oversized-cursor,included,skills/oversized-cursor,6,"House-style oversized macOS cursor technique for HyperFrames launch videos. Load whenever a scene involves cursors or a pointer-led action, when kicking off a U"
+papercut,included,skills/papercut,456182,"Papercut: a talking-head or podcast clip cut like an editor's portfolio reel, loud with motion — graph-paper and black grid cards spelling the line word-by-word"
+pr-to-video,included,skills/pr-to-video,357,"Turn a GitHub pull request (a PR URL, owner/repo#N, or 'this PR' in a checked-out repo) into a code-change explainer video — changelog, feature reveal, fix, or "
+product-launch-video,included,skills/product-launch-video,339,"Turn a product or marketing URL, pasted script, or brief into a product launch / promo video — SaaS promos, feature reveals, product demos, app and company laun"
+remotion-to-hyperframes,included,skills/remotion-to-hyperframes,164,"Bring existing video code or footage into HyperFrames and verify it frame by frame against the original - Remotion first, also Motion Canvas, Lottie, Three.js, "
+reverse-any-video,included,skills/reverse-any-video,23,"Rebuild any video file as an editable HyperFrames project - motion graphics, talking heads, live action or AI-generated footage - checked against the original f"
+reverse-engineer-video-style,included,skills/reverse-engineer-video-style,184,Use when learning reusable editing grammar from video.
+saas-animation,included,skills/saas-animation,161,"Make short, high-end SaaS, app, product and brand animations (about 8–20s) with Claude, built as code and rendered to 4K video, without any AI video or image ge"
+seam-craft,included,skills/seam-craft,4,Render-correctness doctrine for scene-to-scene seams in HyperFrames launch videos — the prerequisites that make transitions composite correctly on the master ti
+shortform/shortform-asset-sourcing,included,skills/shortform-asset-sourcing,4,"Find, verify, license and manifest short-form assets."
+shortform/shortform-direction,included,skills/shortform-direction,5,Turn a short-form brief into named direction choices.
+shortform/shortform-motion-system,included,skills/shortform-motion-system,14,"Choreograph short-form motion, type and layered scenes."
+shortform/shortform-reference-lab,included,skills/shortform-reference-lab,11,Analyze short-form references and testable retention rules.
+shortform/shortform-render-qc,included,skills/shortform-render-qc,6,Gate pilots and deliver QC-verified short-form renders.
+shortform/shortform-storyboard,included,skills/shortform-storyboard,5,Break a chosen direction into an approvable shot plan.
+style-sampling,included,skills/style-sampling,16,"Make a new episode in a proven video style - Collage Explainer, Finance Explainer, Animated Science Explainer, 3D Brand Explainer, 3D True Crime - on the person"
+talking-head-recut,included,skills/talking-head-recut,508,"Package an existing talking-head / interview / podcast video with timed, designed GRAPHIC OVERLAY cards — kinetic titles, lower-thirds, data callouts, quotes, s"
+video-review-engine,included,skills/video-review-engine,4,Frame-accurate video review page with exportable feedback.
+.archive/adobe-after-effects-automation,excluded,-,19,"Automate After Effects headless (JSX, aerender, mogrt)."
+.archive/agent-skill-sourcing,excluded,-,6,Use when sourcing or installing third-party agent skills.
+.archive/code-to-video,excluded,-,14,Render finished MP4s from TypeScript scenes headlessly.
+.archive/comfyui-local-mcp,excluded,-,12,Use when setting up comfy-mcp MCP for local ComfyUI.
+.archive/creative-rnd-cycles,excluded,-,4,"Run daily creative R&D cycles: search, test, report."
+.archive/crs-infographic-hyperframes,excluded,-,3,Create CRS BF4318 infographic overlays via HyperFrames.
+.archive/crs-video-brand,excluded,-,16,Use when producing CRS-branded video elements (BF4318).
+.archive/davinci-resolve-mcp-automation,excluded,-,42,Automate DaVinci Resolve via MCP for production pipelines.
+.archive/film-asset-prompt-design,excluded,-,7,Use when turning a film script into image-gen asset prompts.
+.archive/font-qc-render,excluded,-,7,'Use when verifying brand fonts in HyperFrames renders.'
+.archive/html-report-deliverables,excluded,-,3,Use when delivering report packages as French HTML sites.
+.archive/hyperframes-composition-patterns,excluded,-,5,Use when authoring HyperFrames for headless render.
+.archive/parallel-research-fanout,excluded,-,3,Use when verifying many domains via parallel subagents.
+.archive/ue5-workstation,excluded,-,10,Use when locating UE5 installs or bootstrapping projects.
+.archive/unreal-engine-mcp,excluded,-,114,Configure and use Unreal Engine 5.8+ ModelContextProtocol (MCP) server with Hermes Agent across profiles.
+.archive/verified-research-dossiers,excluded,-,8,Use when a brief becomes a verified research dossier.
+ace-step,excluded,-,7,"Generate music via ACE-Step 1.5 in ComfyUI (native support). Local, free, MIT/commercial-OK. Text-to-music, duration to 10 min, instrumental scores."
+agent-capability-audit,excluded,-,3,Audit an agent's skills/tools/engines into a knowledge base.
+agent-general-practices,excluded,-,6,"Use when building or extending agent capabilities — skills, tools, configs. General rules for safe execution."
+agent-reach-en,excluded,-,12,>
+agent-stack/art-director,excluded,-,10,"Jack's mega design skill. One dispatcher that gives the agent taste — dark premium aesthetic, editorial typography, schematic illustrations — for any visual out"
+agent-stack/bouncer,excluded,-,4,"Audits any skill before it installs. Trigger on any request to install, add, download or try an agent skill, on a pasted skill repo URL, on /bouncer, or on ""is "
+agent-stack/context-doctor,excluded,-,817,>
+agent-stack/dispatcher,excluded,-,2,"Route every task to the cheapest model that can actually do it. Benchmark-aware routing across frontier APIs, cheap CLIs and local models, with a cost receipt p"
+agent-stack/grilling,excluded,-,2,"Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases."
+agent-stack/handoff,excluded,-,1,Compact the current conversation into a handoff document for another agent to pick up.
+agent-stack/last30days,excluded,-,2498,"Research what people actually say about any topic in the last 30 days. Pulls posts and engagement from Reddit, X, YouTube, TikTok, Hacker News, Polymarket, GitH"
+agent-stack/moa,excluded,-,249,"MoA multi-model committee — you (the arbiter) chair up to 4 heterogeneous LLM members that blind-review, decide, or brainstorm in parallel, then converge on evi"
+agent-stack/moving-day,excluded,-,3,"Move the agent's brain to a server that never sleeps. One command deploys Hermes Agent + Claude OS onto a fresh Linux VPS (hosting.com), hardens it, wires syste"
+agent-stack/route,excluded,-,6,"Token-saving model router. Detects which AI providers and CLIs you have (ChatGPT/Codex, Gemini, Grok, OpenRouter, Hermes, local Ollama), then routes each task t"
+agent-stack/teach,excluded,-,17,"Teach the user a new skill or concept, within this workspace."
+apple/apple-notes,excluded,-,2,"Manage Apple Notes via memo CLI: create, search, edit."
+apple/apple-reminders,excluded,-,3,"Apple Reminders via remindctl: add, list, complete."
+apple/findmy,excluded,-,3,Track Apple devices/AirTags via FindMy.app on macOS.
+apple/imessage,excluded,-,2,Send and receive iMessages/SMS via the imsg CLI on macOS.
+autonomous-ai-agents/agent-merge-conflict-arbiter,excluded,-,7,Neutral arbiter for merge conflicts between two agents.
+autonomous-ai-agents/antigravity-cli,excluded,-,11,"Operate the Antigravity CLI (agy): plugins, auth, sandbox."
+autonomous-ai-agents/blackbox,excluded,-,5,Delegate coding tasks to the Blackbox AI multi-model CLI.
+autonomous-ai-agents/claude-code,excluded,-,35,"Delegate coding to Claude Code CLI (features, PRs)."
+autonomous-ai-agents/codex,excluded,-,5,"Delegate coding to OpenAI Codex CLI (features, PRs)."
+autonomous-ai-agents/computer-use,excluded,-,17,Drive the desktop background-first; escalate on signal.
+autonomous-ai-agents/grok,excluded,-,13,"Delegate coding to xAI Grok Build CLI (features, PRs)."
+autonomous-ai-agents/hermes-agent,excluded,-,140,"Use, configure, theme, extend, and orchestrate Hermes Agent."
+autonomous-ai-agents/honcho,excluded,-,19,Configure and troubleshoot Honcho memory for Hermes.
+autonomous-ai-agents/merge-reconciler,excluded,-,7,Neutral third-party resolution of agent merge conflicts.
+autonomous-ai-agents/opencode,excluded,-,7,"Delegate coding to OpenCode CLI (features, PR review)."
+autonomous-ai-agents/openhands,excluded,-,8,"Delegate coding to OpenHands CLI (model-agnostic, LiteLLM)."
+bangre-neo-lab-xr,excluded,-,48,Use when working on Bangre Neo Lab / CardboardXR XR.
+blender,excluded,-,4,"Avoid common Blender mistakes — transform application, modifier order, UV seams, and export settings for game engines."
+blender-mcp,excluded,-,60,Use when controlling Blender live via MCP on port 9876.
+blockchain/evm,excluded,-,62,"Read-only EVM client: wallets, tokens, gas across 8 chains."
+blockchain/hyperliquid,excluded,-,65,"Hyperliquid market data, account history, trade review."
+blockchain/solana,excluded,-,31,"Query Solana wallets, tokens, txs, and NFTs in USD."
+carte-3d-broadcast,excluded,-,3,'Use when building 3D extruded data-map videos.'
+character-catalog-analyzer,excluded,-,12,Use when matching generated images to a prompt catalog.
+communication/one-three-one-rule,excluded,-,4,"1-3-1 decision briefs: problem, three options, one pick."
+creative/ace-music-mcp,excluded,-,5,Generate and fetch music with the ACE Music MCP server.
+creative/afrofuturist-asset-reference-generation,excluded,-,41,Generate AI reference images for 3D asset modeling using Afro-futuristic African design language (Wend Barka / Bangre Neo-LAB aesthetic). Covers prompt engineer
+creative/anatomy,excluded,-,1574,Explain an idea as an interactive isometric machine figure.
+creative/animate,excluded,-,590010,"Make a short procedural animation in any style — an explainer, a history, a little story — as a single-file canvas video with a synthesized score, rendered to M"
+creative/architecture-diagram,excluded,-,17,Dark-themed SVG architecture/cloud/infra diagrams as HTML.
+creative/auteur,excluded,-,389,"Design and build cinematic, award-level web pages."
+creative/baoyu-article-illustrator,excluded,-,106,Article illustrations: type × style × palette consistency.
+creative/baoyu-comic,excluded,-,116,"Knowledge comics (知识漫画): educational, biography, tutorial."
+creative/baoyu-infographic,excluded,-,69,"Infographics: 21 layouts x 21 styles (信息图, 可视化)."
+creative/brag,excluded,-,2,"Project launch video via Hyperframes, upstream-maintained."
+creative/brag-slim,excluded,-,1,"Launch video from a project or URL, upstream-maintained."
+creative/claude-design,excluded,-,24,"Design one-off HTML artifacts (landing, deck, prototype)."
+creative/cloudflare-workers-ai-image,excluded,-,2,Use when generating images via Cloudflare Workers AI.
+creative/comfyui,excluded,-,338,"Generate images, video, and audio via diffusion workflows."
+creative/concept-diagrams,excluded,-,173,"Generate flat, minimal educational SVG visuals as HTML."
+creative/creative-ideation,excluded,-,132,Generate ideas via named methods from creative practice.
+creative/creative-intelligence-layer1,excluded,-,4,"Use for any creative brief, direction or critique decision."
+creative/creative-intelligence-layer2,excluded,-,5,Use to pick and arbitrate creative disciplines for a brief.
+creative/cultural-design-synthesis,excluded,-,90,"Extract coherent design systems from visual reference corpora that fuse cultural heritage with futuristic/tech aesthetics. Covers afrofuturism, solarpunk, indig"
+creative/davinci-resolve-mcp,excluded,-,47,Control DaVinci Resolve via MCP stdio client from Hermes.
+creative/design-md,excluded,-,10,Author/validate/export Google's DESIGN.md token spec files.
+creative/draw-your-font,excluded,-,9,Turn a handwriting photo into an installable TTF font.
+creative/dream-loop,excluded,-,14,Build stunning 3D scenes via a concept-art fidelity loop.
+creative/heartmula,excluded,-,6,HeartMuLa: Suno-like song generation from lyrics + tags.
+creative/humanizer,excluded,-,34,Humanize text: strip AI-isms and add real voice.
+creative/hyperframes,excluded,-,67,Render MP4/WebM videos from HTML compositions.
+creative/hyperframes-010-upgrade,excluded,-,3,"Upgrade HyperFrames par projet (ligne 0.10.x) sans casser le pipeline — install isolée, A/B `check`, rendu partiel, QC ffprobe. Procédure validée le 2026-12-03 "
+creative/hyperframes-broadcast-promo,excluded,-,57,Build a VO-locked broadcast promo from stills.
+creative/hyperframes-broadcast-promo/excalidraw,excluded,-,28,"Hand-drawn Excalidraw JSON diagrams (arch, flow, seq)."
+creative/immersive-site-design,excluded,-,20,Design an immersive dark site a client must approve.
+creative/impeccable,excluded,-,1,"Frontend design guidance, upstream-maintained (impeccable)."
+creative/ip-as-logo,excluded,-,19,Design minimal cute IP mascot marks readable at 32px.
+creative/layer3-production-studio,excluded,-,34,Use when turning creative briefs into rendered assets.
+creative/minimax-h3-prompting,excluded,-,44,"Write MiniMax H3 video prompts (T2VA, I2VA, FL2VA, Ref2VA)."
+creative/mono-color,excluded,-,50,Generate one- or two-ink editorial print poster images.
+creative/photocraft,excluded,-,19,Use when editing images/posters with PhotoCraft headless.
+creative/pixel-art,excluded,-,36,"Pixel art w/ era palettes (NES, Game Boy, PICO-8)."
+creative/popular-web-designs,excluded,-,855,"54 real design systems (Stripe, Linear, Vercel) as HTML/CSS."
+creative/pretext,excluded,-,79,Build creative browser demos with DOM-free text layout.
+creative/prompt-catalog-management,excluded,-,3,Modify prompt catalogs for AI diversity.
+creative/resolve-scripted-edit-pipeline,excluded,-,27,Montage podcast Resolve par script : pieges et voie fiable
+creative/showreel-production-ffmpeg,excluded,-,5,Use when producing a CGI/VFX showreel or video montage.
+creative/simple-english,excluded,-,26,Rewrite text to ASD-STE100 Simplified Technical English.
+creative/sketch,excluded,-,9,Throwaway HTML mockups: 2-3 design variants to compare.
+creative/social-media-content-calendar,excluded,-,3,Plan multi-platform social campaigns: briefs to posting.
+creative/stable-audio-3-windows,excluded,-,16,Use when running Stable Audio 3 on Windows with CPU/GPU.
+creative/svo-brand-strategy,excluded,-,14,Use when planning SVO content. Find ideas and script.
+creative/svo-documentary-collage,excluded,-,20,Use for tactile African editorial motion documentaries.
+creative/svo-infographics,excluded,-,21,Build Studio Voix d'Or data-driven infographic videos.
+creative/svo-visual-identity,excluded,-,16,Use when producing for SVO. Apply the visual charter.
+creative/system-atlas,excluded,-,68,Build explorable isometric architecture atlases as HTML.
+creative/taste-skill,excluded,-,35868,>-
+creative/tldraw-offline,excluded,-,24,Drive and script tldraw offline canvases with an agent.
+creative/touchdesigner-mcp,excluded,-,248,Control TouchDesigner via twozero MCP.
+creative/unreal-mcp,excluded,-,85,"Automate Unreal Engine editor scenes, actors, and renders."
+creative/unslop,excluded,-,1414,"Turns vibecoded, AI-looking UI into a designed interface with its own character. Finds a direction from the product itself, then fixes spacing, color, icons, co"
+data-science/jupyter-live-kernel,excluded,-,5,Iterative Python via live Jupyter kernel (hamelnb).
+data-science/jupyter-notebook,excluded,-,5,Iterative Python via live Jupyter kernel (hamelnb).
+devops/actual-setup,excluded,-,10,Set up Actual Computer (actual.inc) inference in Hermes.
+devops/docker-management,excluded,-,10,"Manage Docker containers, images, volumes, and Compose."
+devops/hermes-s6-container-supervision,excluded,-,11,Modify or debug s6 services in the Hermes Docker image.
+devops/inference-sh-cli,excluded,-,14,"Run 150+ AI apps (image, video, LLM) via inference.sh CLI."
+devops/kanban-orchestrator,excluded,-,15,"Decomposition playbook + anti-temptation rules for an orchestrator profile routing work through Kanban. The ""don't do the work yourself"" rule and the basic life"
+devops/kanban-worker,excluded,-,10,"Pitfalls, examples, and edge cases for Hermes Kanban workers. The lifecycle itself is auto-injected into every worker's system prompt as KANBAN_GUIDANCE (from a"
+devops/pinggy-tunnel,excluded,-,13,Zero-install localhost tunnels over SSH via Pinggy.
+devops/reference-image-organization-3d-pipeline,excluded,-,29,Organize and classify AI-generated reference images for 3D asset pipelines by visually analyzing images and mapping them to user-defined prompt structures with 
+devops/sdlc-review,excluded,-,8,Review Kanban handoffs and route verified outcomes.
+devops/setup-wizard-generator,excluded,-,13,Generate a bash wizard guiding a human through manual setup.
+devops/watchers,excluded,-,24,"Poll RSS, JSON APIs, and GitHub with watermark dedup."
+devops/windows-disk-cleanup,excluded,-,18,"Class-level skill for auditing and cleaning Windows disk space (C: drive). Covers methodology, common space hogs, safe vs unsafe cleanup targets, PowerShell too"
+devops/windows-disk-space-audit,excluded,-,41,"Audit and free disk space on Windows systems (C: drive). Covers identification of safe-to-delete targets, quick wins, large folder analysis, and automated clean"
+directeur-artistique,excluded,-,5,"Route any motion task: brief, style, QC gate."
+discord,excluded,-,12,"Hermes ↔ Discord integration — how the Discord plugin works, what it can and cannot do from a session, and the correct way to send/post messages."
+dogfood/adversarial-ux-test,excluded,-,8,Roleplay a hostile user to find and triage UX pain points.
+email/agentmail,excluded,-,9,Use when an agent needs AgentMail CLI email inboxes.
+email/email-inbox-triage,excluded,-,5,"Triage an inbox: prioritize threads, draft replies safely."
+email/himalaya,excluded,-,16,Himalaya CLI: IMAP/SMTP email from terminal.
+figma,excluded,-,11,"Bring Figma into a HyperFrames video - rendered assets, brand tokens, components, storyboard frames as reconstructed motion (frames read as states, not slides),"
+film-engine,excluded,-,5,"Build a parametric HyperFrames film: palettes, scenes, shared 3D/2D visual library, render queue."
+finance/3-statement-model,excluded,-,37,Build integrated IS/BS/CF financial workbooks in Excel.
+finance/comps-analysis,excluded,-,30,Build comparable-company valuation workbooks in Excel.
+finance/dcf-model,excluded,-,60,Build discounted cash flow valuation workbooks in Excel.
+finance/excel-author,excluded,-,11,Build auditable financial workbooks headless via openpyxl.
+finance/lbo-model,excluded,-,16,Build leveraged buyout workbooks with IRR/MOIC in Excel.
+finance/merger-model,excluded,-,5,Build M&A accretion/dilution workbooks in Excel.
+finance/polymarket,excluded,-,17,"Query Polymarket: markets, prices, orderbooks, history."
+finance/pptx-author,excluded,-,6,Build PowerPoint decks headless with python-pptx.
+finance/stocks,excluded,-,26,"Stock quotes, history, search, compare, crypto via Yahoo."
+gaming/minecraft-modpack-server,excluded,-,6,"Host modded Minecraft servers (CurseForge, Modrinth)."
+gaming/pokemon-player,excluded,-,8,Play Pokemon via headless emulator + RAM reads.
+github/github-auth,excluded,-,15,"GitHub auth setup: HTTPS tokens, SSH keys, gh CLI login."
+github/github-code-review,excluded,-,15,"Review PRs: diffs, inline comments via gh or REST."
+github/github-issue-to-pr,excluded,-,5,Carry a GitHub issue to a verified PR with honest CI state.
+github/github-issues,excluded,-,10,"Create, triage, label, assign GitHub issues via gh or REST."
+github/github-pr-workflow,excluded,-,17,"GitHub PR lifecycle: branch, commit, open, CI, merge."
+github/github-repo-management,excluded,-,19,"Clone/create/fork repos; manage remotes, releases."
+health/fitness-nutrition,excluded,-,21,"Workout planning, macros, and body metrics via wger/USDA."
+health/neuroskill-bci,excluded,-,49,Use live BCI cognitive and mood state from NeuroSkill.
+hermes-desktop-plugins,excluded,-,11,Write desktop app plugins that add UI panes and commands.
+hermes-profile-configuration,excluded,-,34,"Configure, specialize, and synchronize Hermes Agent profiles — config.yaml, SOUL.md, .env, skill sets, and cross-profile skill synchronization."
+huashu-md-to-pdf,excluded,-,29,|
+hyperframes-studio,excluded,-,11,>
+learn,excluded,-,16,"Build a project the learner chose, handing over small pieces as you go, coached by pointing and showing rather than withheld answers. Use when the user runs /le"
+mcp/fastmcp,excluded,-,17,"Build, test, and deploy Python MCP servers."
+mcp/mcp-oauth-remote-gateway,excluded,-,34,Manual OAuth for remote MCP servers on headless gateways.
+mcp/mcporter,excluded,-,3,"List, auth, and call MCP servers/tools from the terminal."
+media/gif-search,excluded,-,2,Search/download GIFs from Tenor via curl + jq.
+media/voicestudio-tts,excluded,-,12,"Local VoiceStudio/OmniVoice TTS, cloning, dubbing only."
+media/youtube-content,excluded,-,9,"YouTube transcripts to summaries, threads, blogs."
+migration/openclaw-migration,excluded,-,161,"Import an OpenClaw setup (memories, skills) into Hermes."
+mlops/accelerate,excluded,-,43,Run PyTorch training across GPUs with minimal changes.
+mlops/chroma,excluded,-,9,Embedding database for RAG and semantic search.
+mlops/clip,excluded,-,11,Zero-shot image classification and image-text search.
+mlops/evaluation/evaluating-llms-harness,excluded,-,57,"lm-eval-harness: benchmark LLMs (MMLU, GSM8K, etc.)."
+mlops/evaluation/weights-and-biases,excluded,-,58,"W&B: log ML experiments, sweeps, model registry, dashboards."
+mlops/faiss,excluded,-,10,Fast vector similarity search at billion scale.
+mlops/flash-attention,excluded,-,24,Speed up long-sequence transformer training and inference.
+mlops/guidance,excluded,-,61,Constrain LLM output with grammars; guarantee valid JSON.
+mlops/huggingface-tokenizers,excluded,-,73,Fast BPE/WordPiece tokenization and custom vocab training.
+mlops/inference/llama-cpp,excluded,-,43,llama.cpp local GGUF inference + HF Hub model discovery.
+mlops/inference/outlines,excluded,-,66,Outlines: structured JSON/regex/Pydantic LLM generation.
+mlops/inference/serving-llms-vllm,excluded,-,35,"vLLM: high-throughput LLM serving, OpenAI API, quantization."
+mlops/instructor,excluded,-,34,Structured LLM outputs validated with Pydantic.
+mlops/lambda-labs,excluded,-,37,On-demand GPU cloud instances for ML training.
+mlops/llava,excluded,-,12,"Vision-language chat: VQA, captioning, image dialogue."
+mlops/modal,excluded,-,29,Serverless GPU cloud for ML jobs and model APIs.
+mlops/models/huggingface-hub,excluded,-,3,"HuggingFace hf CLI: search/download/upload models, datasets."
+mlops/models/segment-anything-model,excluded,-,40,"SAM: zero-shot image segmentation via points, boxes, masks."
+mlops/nemo-curator,excluded,-,14,"Curate LLM training data: dedupe, filter, PII redaction."
+mlops/obliteratus,excluded,-,31,OBLITERATUS: abliterate LLM refusals (diff-in-means).
+mlops/peft,excluded,-,34,Fine-tune large LLMs with LoRA on limited GPU memory.
+mlops/pinecone,excluded,-,11,Managed vector DB for production RAG and search.
+mlops/pytorch-fsdp,excluded,-,486,Fully sharded data-parallel training for large models.
+mlops/pytorch-lightning,excluded,-,43,Clean training loops with built-in distributed support.
+mlops/qdrant,excluded,-,40,Vector search engine for production RAG systems.
+mlops/research/dspy,excluded,-,60,"DSPy: declarative LM programs, auto-optimize prompts, RAG."
+mlops/saelens,excluded,-,32,Train sparse autoencoders to interpret model features.
+mlops/simpo,excluded,-,31,"Reference-free preference alignment, simpler than DPO."
+mlops/slime,excluded,-,30,RL post-training for LLMs with Megatron and SGLang.
+mlops/stable-diffusion,excluded,-,41,"Text-to-image generation, inpainting, and img2img."
+mlops/tensorrt-llm,excluded,-,26,High-throughput LLM inference on NVIDIA GPUs.
+mlops/torchtitan,excluded,-,29,Pretrain LLMs at scale with PyTorch 4D parallelism.
+mlops/training/axolotl,excluded,-,305,"Axolotl: YAML LLM fine-tuning (LoRA, DPO, GRPO)."
+mlops/training/trl-fine-tuning,excluded,-,46,"TRL: SFT, DPO, GRPO, RLOO reward modeling for LLM RLHF."
+mlops/training/unsloth,excluded,-,1860,"Unsloth: 2-5x faster LoRA/QLoRA fine-tuning, less VRAM."
+mlops/whisper,excluded,-,12,Transcribe and translate speech in 99 languages.
+note-taking/obsidian,excluded,-,3,"Read, search, create, and edit notes in the Obsidian vault."
+optimize-audio,excluded,-,33,"Optimizes audio memory, CPU cost, and playback quality through import settings and mixer configuration. Use when asked to reduce audio memory or Audio Mixer CPU"
+optimize-web,excluded,-,45,"Optimizes Unity WebGL and WebGPU builds for smaller downloads, faster loading, and smoother browser performance. Use when asked to shrink a web build, speed up "
+payments/mpp-agent,excluded,-,5,Pay HTTP 402 APIs via Machine Payments Protocol (MPP).
+payments/stripe-link-cli,excluded,-,6,"Agent payments via Stripe Link — cards, SPT, approvals."
+payments/stripe-projects,excluded,-,4,Provision SaaS services + sync creds via Stripe Projects.
+productivity/airtable,excluded,-,11,"Airtable REST API via curl. Records CRUD, filters, upserts."
+productivity/box,excluded,-,61,"Box manages cloud files, sharing, search, and metadata."
+productivity/canvas,excluded,-,10,Fetch Canvas LMS courses and assignments via API token.
+productivity/decision-questionnaire,excluded,-,4,Turn an unanswerable decision into a questionnaire doc.
+productivity/document-to-action-items,excluded,-,3,"Extract cited obligations, deadlines, tasks from documents."
+productivity/docx,excluded,-,82,"Create, read, edit, template, and review Word .docx files."
+productivity/google-workspace,excluded,-,88,"Gmail, Calendar, Drive, Docs, Sheets via gws CLI or Python."
+productivity/here-now,excluded,-,37,Publish sites to {slug}.here.now and store files in Drives.
+productivity/live-dashboard,excluded,-,8,Build self-updating dashboards from live sources.
+productivity/maps,excluded,-,52,"Geocode, POIs, routes, timezones via OpenStreetMap/OSRM."
+productivity/meeting-action-items,excluded,-,3,"Turn meeting notes into cited decisions, owners, tickets."
+productivity/memento-flashcards,excluded,-,27,"Spaced-repetition flashcards: create, review, quiz, export."
+productivity/microsoft-office,excluded,-,244,"Create, read, and edit Word, PowerPoint, and Excel files."
+productivity/nano-pdf,excluded,-,1,Edit text in existing PDFs via natural-language prompts.
+productivity/notion,excluded,-,17,"Notion API + ntn CLI: pages, databases, markdown, Workers."
+productivity/ocr-and-documents,excluded,-,11,"Extract text from PDFs/scans (pymupdf, marker-pdf)."
+productivity/pdf,excluded,-,108,"PDF files: create, read, merge, fill, OCR, edit text."
+productivity/petdex,excluded,-,3,Install and select animated petdex mascots for Hermes.
+productivity/powerpoint,excluded,-,67,"Create, read, edit .pptx decks with python-pptx."
+productivity/product-price-monitor,excluded,-,4,"Watch product, flight, or listing prices; alert on target."
+productivity/property-listings,excluded,-,4,Present property and rental listings as desktop cards.
+productivity/session-librarian,excluded,-,4,"Organize sessions by prompt: find, rename, archive, prune."
+productivity/shop,excluded,-,37,"Shop catalog search, checkout, order tracking, returns."
+productivity/shopify,excluded,-,14,Query Shopify Admin/Storefront GraphQL APIs via curl.
+productivity/siyuan,excluded,-,9,Query and edit a SiYuan knowledge base via its API.
+productivity/teams-meeting-pipeline,excluded,-,7,"Teams meeting summaries, job replay, Graph subscriptions."
+productivity/telephony,excluded,-,57,"Provision Twilio numbers, SMS/MMS, and AI outbound calls."
+productivity/weekly-review-planning,excluded,-,3,"Weekly reset: commitments, stalled work, next-week plan."
+productivity/xlsx,excluded,-,84,"Create, read, edit Excel .xlsx workbooks and CSVs."
+qwen3-tts,excluded,-,5,"Generate voiceovers via Qwen3-TTS in ComfyUI. Local, free, multilingual, expressive. Control voice, speed, emotion, language. Batch generation for video narrati"
+reference-driven-av-lab-foundation,excluded,-,3,Use when founding an AV lab. Scaffold and validate.
+research/agent-reach,excluded,-,155,"Multi-platform research agent for video production: search across YouTube, Twitter/X, Reddit, TikTok, Instagram, LinkedIn, GitHub, arXiv, news, podcasts, and mo"
+research/arxiv,excluded,-,14,"Search arXiv papers by keyword, author, category, or ID."
+research/bioinformatics,excluded,-,13,Gateway to 400+ genomics and computational biology skills.
+research/blogwatcher,excluded,-,6,Monitor blogs and RSS/Atom feeds via blogwatcher-cli tool.
+research/competitor-news-monitor,excluded,-,4,Watch named companies for material news; cited digests.
+research/creative-rnd-daily-cycle,excluded,-,6,Use for daily creative R&D cycles. Veille tech du projet.
+research/darwinian-evolver,excluded,-,27,Evolve prompts/regex/SQL/code with Imbue's evolution loop.
+research/domain-intel,excluded,-,19,"Passive recon of subdomains, SSL certs, WHOIS, and DNS."
+research/drug-discovery,excluded,-,14,"Drug discovery: ChEMBL search, drug-likeness, interactions."
+research/duckduckgo-search,excluded,-,8,"Free keyless web, news, and image search via ddgs."
+research/gitnexus-explorer,excluded,-,9,Serve an interactive codebase knowledge graph web UI.
+research/grounded-citations,excluded,-,45,"Ground answers and documents in cited, verifiable sources."
+research/llm-wiki,excluded,-,19,Karpathy's LLM Wiki: build/query interlinked markdown KB.
+research/osint-investigation,excluded,-,147,Follow the money via public records and sanctions data.
+research/parallel-cli,excluded,-,10,"Agent-native web search, deep research, and enrichment."
+research/pinecone-research,excluded,-,13,Agent RAG and long-term memory with Pinecone.
+research/qmd,excluded,-,13,"Hybrid local search over notes, docs, and transcripts."
+research/research-paper-writing,excluded,-,1378,Write ML papers for NeurIPS/ICML/ICLR: design→submit.
+research/rss-feeds,excluded,-,14,"Read RSS, Atom, JSON feeds; discover feeds behind a page."
+research/scrapling,excluded,-,8,Scrape sites with stealth browsing and Cloudflare bypass.
+research/searxng-search,excluded,-,7,Free keyless meta-search aggregating 70+ engines.
+security-review,excluded,-,24,"Use this skill when adding authentication, handling user input, working with secrets, creating API endpoints, or implementing payment/sensitive features. Provid"
+security/1password,excluded,-,5,"Set up op CLI, sign in, and read or inject secrets."
+security/godmode,excluded,-,117,"Jailbreak LLMs: Parseltongue, GODMODE, ULTRAPLINIAN."
+security/oss-forensics,excluded,-,59,"GitHub supply-chain forensics: recovery, IOCs, reporting."
+security/sherlock,excluded,-,5,Find accounts for a username across 400+ platforms.
+security/unbroker,excluded,-,650,Autonomously remove your info from data-broker sites.
+security/web-pentest,excluded,-,44,"Authorized web pentest: recon, proof-based exploits, report."
+skill-11,excluded,-,7,>
+skillspector,excluded,-,2,>-
+slideshow,excluded,-,48,"Build a HyperFrames slideshow to present live - slides, fragment reveals, branching hotspots and presenter mode with speaker notes, served by `hyperframes prese"
+smart-home/openhue,excluded,-,2,"Control Philips Hue lights, scenes, rooms via OpenHue CLI."
+social-media/reddit-reading,excluded,-,19,"Read Reddit: subreddits, search, threads, users. No browser."
+social-media/svo-minimalist-carousel,excluded,-,149,Use when building a minimal SVO carousel for IG/TikTok.
+social-media/xurl,excluded,-,16,"X/Twitter via xurl CLI: raw post search, posting, DM, media."
+software-development/3d-asset-generation-pipeline,excluded,-,87,"End-to-end pipeline for preparing 2D reference images for 3D asset generation via AI (Tripo, Meshy, CSM, etc.). Covers grid splitting, file organization, naming"
+software-development/3d-asset-pipeline-for-educational-xr,excluded,-,89,"End-to-end pipeline for organizing, generating, and managing 3D assets for educational XR applications, with focus on African curriculum alignment and offline-f"
+software-development/3d-asset-pipeline-setup,excluded,-,23,"Complete 3D asset pipeline setup for Unreal Engine 5 and real-time engines. Covers directory structure creation, reference image organization, grid splitting, n"
+software-development/ai-asset-production-pipeline,excluded,-,67,"End-to-end pipeline for generating game-ready 3D assets using AI image/video generation tools, from visual reference analysis through UE5 integration."
+software-development/architecture-context-acquisition,excluded,-,11,Build architectural understanding of a new project by discovering extracting and synthesizing technical documentation including PDFs DOCX specs and diagrams
+software-development/ast-grep,excluded,-,120,AST-aware structural code search and rewrite via ast-grep.
+software-development/code-wiki,excluded,-,16,Generate wiki docs + Mermaid diagrams for any codebase.
+software-development/codebase-inspection,excluded,-,3,"Inspect codebases w/ pygount: LOC, languages, ratios."
+software-development/dogfood,excluded,-,13,"Exploratory QA of web apps: find bugs, evidence, reports."
+software-development/game-asset-pipeline,excluded,-,58,"Class-level skill for documenting, planning, and executing game asset production pipelines — from concept art through AI generation to engine integration. Cover"
+software-development/github,excluded,-,85,"GitHub via gh CLI: PRs, issues, reviews, repos, auth."
+software-development/grill-me,excluded,-,4,Adversarial plan interview before implementation.
+software-development/hermes-agent-skill-authoring,excluded,-,14,Author in-repo SKILL.md files: frontmatter and structure.
+software-development/hyperframes-alpha-render,excluded,-,147,Render HyperFrames MOV with alpha in the ACP-ITC project.
+software-development/inspecting-hermes-desktop-dom,excluded,-,6,Read the live Hermes desktop DOM/CSS over CDP.
+software-development/mediapipe-hand-tracking-pipeline,excluded,-,98,"End-to-end pipeline for building real-time hand tracking applications using MediaPipe Tasks (Google AI Edge), covering camera integration (webcam, DroidCam, IP "
+software-development/node-inspect-debugger,excluded,-,10,Debug Node.js via --inspect + Chrome DevTools Protocol CLI.
+software-development/plan,excluded,-,8,Write a markdown plan to .hermes/plans/; no execution.
+software-development/pr-lens,excluded,-,44,Draw code changes as animated architecture/data-flow SVGs.
+software-development/python-debugpy,excluded,-,15,Debug Python: pdb REPL + debugpy remote (DAP).
+software-development/requesting-code-review,excluded,-,8,"Pre-commit review: security scan, quality gates, auto-fix."
+software-development/rest-graphql-debug,excluded,-,15,"Debug REST/GraphQL APIs: status codes, auth, schemas, repro."
+software-development/simplify-code,excluded,-,14,Parallel 4-agent cleanup of recent code changes.
+software-development/spike,excluded,-,8,Throwaway experiments to validate an idea before build.
+software-development/subagent-driven-development,excluded,-,20,Execute plans via delegate_task subagents (2-stage review).
+software-development/systematic-debugging,excluded,-,13,4-phase root cause debugging: understand bugs before fixing.
+software-development/test-driven-development,excluded,-,10,"TDD: enforce RED-GREEN-REFACTOR, tests before code."
+software-development/ue5-hand-tracking-osc,excluded,-,29,MediaPipe + UE5 Vision Pro style hand interactions via OSC
+software-development/ue5-mediapipe-hand-tracking,excluded,-,131,Vision Pro style hand tracking in UE5 via MediaPipe + OSC integration
+software-development/ue5-plugin-osc-integration,excluded,-,48,"Building UE5 plugins that integrate external tracking systems via OSC, including module loading phase management, dependency handling, and Blueprint-exposed int"
+software-development/ue5-python-vision-integration,excluded,-,53,"Class-level skill for integrating Python computer vision pipelines (MediaPipe, OpenCV, etc.) with Unreal Engine 5 via OSC, driving OpenXR hand/face/body trackin"
+ssh-sftp-deployment,excluded,-,10,"Deploy files and directories to remote Linux servers via SSH/SFTP using paramiko. Covers connection management, recursive directory upload, background execution"
+test-skill,excluded,-,0,test description
+third-party-app-install,excluded,-,3,>-
+unreal-holographic-material-creation,excluded,-,6,Create pro holographic UE5 materials via MCP clean graph.
+verification-loop,excluded,-,2,A comprehensive verification system for Claude Code sessions. Use when verifying a Claude Code session's work before claiming it is complete.
+web-development/cloudflare-temporary-deploy,excluded,-,11,"Deploy a Worker live, no account, via wrangler --temporary."
+web-development/har-derived-api-client,excluded,-,22,"Record a site's XHR into a HAR, derive an HTTP client."
+web-development/page-agent,excluded,-,8,Embed an in-page natural-language GUI copilot in web apps.
+web-development/publish-site,excluded,-,8,Versioned site deploys to GitHub/Cloudflare/Netlify Pages.
+web-development/scrollcraft,excluded,-,304,Premium scroll-driven landing pages; scroll = timeline.
+web-perf,excluded,-,11,"Audit, diagnose, or optimize website loading and interaction performance, Core Web Vitals, and Lighthouse performance scores."
+web/blocked-page-recovery,excluded,-,13,"Use when a fetch fails: 403/429, paywall, WAF, bot wall."
+windows-one-click-launchers,excluded,-,3,Use when building Windows double-click .cmd launchers.
+yuanbao,excluded,-,3,"Yuanbao (元宝) groups: @mention users, query info/members."

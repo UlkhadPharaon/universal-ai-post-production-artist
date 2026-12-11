@@ -1,0 +1,30 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "revision-request.schema.json",
+  "title": "Revision Request",
+  "description": "Structured change request from reviewer/approver back to the production agent.",
+  "type": "object",
+  "required": ["brief_id", "revision_id", "target_artifact", "changes"],
+  "properties": {
+    "brief_id": {"type": "string"},
+    "revision_id": {"type": "string"},
+    "requested_by": {"type": "string"},
+    "target_artifact": {"type": "string", "description": "File or stage to revise"},
+    "changes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["element", "issue", "expected"],
+        "properties": {
+          "element": {"type": "string", "description": "e.g. title-card, shot-04, srt-line-12, audio-bed"},
+          "timecode": {"type": "string", "description": "e.g. 00:04.200 or frame number"},
+          "issue": {"type": "string"},
+          "expected": {"type": "string"},
+          "severity": {"type": "string", "enum": ["blocker", "major", "minor", "polish"]}
+        }
+      }
+    },
+    "re_render_scope": {"type": "string", "enum": ["full", "segment", "single-artifact"], "description": "Prefer segment to avoid full re-render"},
+    "deadline": {"type": "string", "format": "date-time"}
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "production-status.schema.json",
+  "title": "Production Status",
+  "description": "Resumable project state. Written after every workflow stage; enables interrupt/resume and rollback.",
+  "type": "object",
+  "required": ["brief_id", "updated_at", "current_stage", "stages"],
+  "properties": {
+    "brief_id": {"type": "string"},
+    "updated_at": {"type": "string", "format": "date-time"},
+    "current_stage": {"type": "string"},
+    "project_dir": {"type": "string"},
+    "stages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "status"],
+        "properties": {
+          "id": {"type": "string", "description": "Stage id from workflows/universal-production-workflow.md"},
+          "status": {"type": "string", "enum": ["pending", "running", "done", "failed", "skipped", "awaiting-approval"]},
+          "started_at": {"type": "string"}, "finished_at": {"type": "string"},
+          "engine": {"type": "string", "description": "Which adapter/engine executed it"},
+          "artifacts": {"type": "array", "items": {"type": "string"}},
+          "error": {"type": "string"},
+          "attempts": {"type": "integer"},
+          "rollback_of": {"type": "string", "description": "Previous artifact version this replaces"}
+        }
+      }
+    },
+    "versions": {
+      "type": "array",
+      "items": {"type": "object", "properties": {"version": {"type": "integer"}, "artifact": {"type": "string"}, "sha256": {"type": "string"}, "created_at": {"type": "string"}}}
+    },
+    "approvals": {"type": "array", "items": {"type": "object", "properties": {"gate": {"type": "string"}, "approved_by": {"type": "string"}, "at": {"type": "string"}, "notes": {"type": "string"}}}}
+  }
+}
