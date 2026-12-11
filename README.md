@@ -6,6 +6,17 @@ artist: brief in, finished deliverable out, with professional QC.
 
 Version 0.1.0 — status: **validation in progress** (see `documentation/validation-report.md`).
 
+## See it in action
+
+Selected work produced with these pipelines ([full showcase → `examples/showcase/`](examples/showcase/README.md)):
+
+| | |
+|---|---|
+| ![Eclipse — raw to graded](examples/showcase/composites/eclipse_raw_vs_graded.jpg) | ![LightBox — raw to graded](examples/showcase/composites/lightbox_raw_vs_graded.jpg) |
+| ![REA reverse-engineering: reference vs produced pilot](examples/showcase/composites/rea_reference_vs_pilot.jpg) | ![Poster — portrait to finished key visual](examples/showcase/composites/poster_source_vs_final.jpg) |
+
+Short version: raw talking-head → graded 9:16 poster cut · reference video → measured Style DNA → original pilot · one portrait → layered artist poster · animated data-viz systems, carousels and key visuals — all QC-gated, all reproducible.
+
 ## What it is
 
 Not a bundle of tools. A three-layer creative operating system:
@@ -79,6 +90,8 @@ bash tests/smoke_test.sh
 | `quality-assurance/` | QA doctrine, check batteries, rubrics |
 | `templates/` | Project folder, status file, brief examples |
 | `tests/` | Smoke test + validation suite |
+| `examples/` | Smoke artifacts + validation suite |
+| `examples/showcase/` | Before/after composites, REA reverse-engineering artifacts, posters, infographics, carousels — see its README |
 | `documentation/` | Install guide, validation report, limitations, maintenance |
 | `environment/` | Audit script + env templates |
 | `installers/` | Reproducible installer |
@@ -90,10 +103,14 @@ else is a design target. `documentation/validation-report.md` records every test
 passed / failed / simulated / not-executed. No capability is certified by documentation
 alone.
 
-## Secrets
+## Secrets & assets
 
 Never bundled. Keys are referenced by NAME (`environment/.env.template`); operators
 supply their own. The installer never prints or commits secrets.
+
+`examples/showcase/` contains real client/brand assets produced by the studio
+(posters, pilot videos, key visuals). Keep this repository **private** unless those
+owners clear public display.
 
 ## License
 

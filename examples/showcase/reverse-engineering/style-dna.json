@@ -1,0 +1,2046 @@
+{
+ "schema": 1,
+ "id": "canva-faceless-kinetic-type",
+ "name": "Canva Faceless Kinetic-Type",
+ "description": "Editing grammar of 9:16 faceless Canva-style kinetic-typography explainers: persistent neutral canvas, three-tier type with one saturated accent, staggered word-by-word reveals, symbol-per-concept props, locked transition mode, motif continuity, argument-funnel narrative and end-card ritual. Distilled from 7 reference videos (3 creators) with frame-level review on anchor + fast-cut sources.",
+ "sources": [
+  "src-fa979d0beb0f207ab8f6",
+  "src-e66859d3416b9c62e7ec",
+  "src-75ef193c4df9be3f5736",
+  "src-3d793f36be1c20c7388f",
+  "src-dc08d205599e7222b447",
+  "src-fd0cd5e0d3a468e0e196",
+  "src-89735ab1cbf02f992efd"
+ ],
+ "family_rationale": "All 7 references share one template genre: vertical faceless motion-graphics explainers built entirely from kinetic type + vector/3D props on a persistent canvas, no faces, no live footage. Despite 3 different creators and divergent palettes (green/gold luxury, white/gold motivational, indigo/orange explainer, monochrome marketing, cream/lime craft essay, black/crimson growth pitch), the structural grammar is identical: one idea per beat, staggered reveals, accent-locked keywords, motif continuity, ritual end card. Anchor ref6 (blur/whip/particle mode) and ref7 (hard-cut/binary-flip mode) bracket the two transition dialects of the same family.",
+ "creative_philosophy": "Type is the narrator, motion is the punctuation, the canvas is the glue. The viewer never sees a face or footage - abstraction is carried by symbol props, emphasis by a single accent color, and continuity by a persistent stage and recurring motif kit. Every animated element has a semantic job; ornament without meaning is cut.",
+ "dominant_discipline": "Motion design and visual effects (kinetic typography) - Layer 2 field 06",
+ "supporting_disciplines": [
+  "Graphic design and visual communication (02): card layouts, type hierarchy, negative space",
+  "Video production and post-production (01): beat structure, pacing, delivery format",
+  "Advertising and marketing strategy (08): argument funnel, CTA placement, open loops"
+ ],
+ "aesthetic_spine": "Persistent neutral canvas (off-white/cream or grey gradient, optional faint grid/dots + corner marks) + exactly one saturated accent color locked to operative words/numbers + three-tier typography (italic/light narration, bold accent keyword, small sans body) + staggered fade/slide/scale/blur-in entrances (60-150ms) + symbol-per-concept props + motif continuity kit + one locked transition mode per piece + ritual end card. Camera posture is deliberate: locked (default), ambient 1-3% push-in (luxury), or camera-move transitions - never shake, never fast.",
+ "style_vs_content": {
+  "intrinsic": [
+   "9:16 vertical format",
+   "persistent neutral canvas across beats",
+   "three-tier type system",
+   "single saturated accent discipline",
+   "staggered word-by-word kinetic reveal",
+   "locked transition mode per piece",
+   "symbol-per-concept faceless props",
+   "motif continuity kit",
+   "end-card ritual",
+   "one-idea-per-beat pacing",
+   "argument-funnel narrative",
+   "hook within first 2s"
+  ],
+  "subject_matter": [
+   "luxury brand storytelling (Rolex)",
+   "time/motivation quotes",
+   "business-skills explainer",
+   "marketing visibility monologue",
+   "LVMH/Arnault profile",
+   "editing-as-craft essay",
+   "Instagram growth pitch"
+  ],
+  "source_footage": [
+   "no live footage anywhere; stock-style product renders, 3D icon renders, silhouette vectors, emoji/stickers, generated gradients - all replaceable per topic"
+  ],
+  "source_narrative": [
+   "specific scripts and beats are content; the funnel structure (hook-problem-mechanism-benefit-reframe-payoff) is style"
+  ],
+  "brand_assets": [
+   "BURZAEV STUDIO wordmark and @burzaev_studio handle (ref6/ref2)",
+   "imran__visuals profile mockup (ref7)",
+   "Mungugen handwritten signature (ref5)",
+   "Rolex crown/watch imagery (ref6) - creator/brand specific, never transfer"
+  ],
+  "context_dependent": [
+   "music/VO bed timing in references (unanalyzed)",
+   "social-platform UI affordances",
+   "creator handle placement"
+  ],
+  "transferable": [
+   "all intrinsic rules and devices",
+   "accent hue is free per topic",
+   "transition mode choice is free per piece",
+   "motif kit contents free per topic",
+   "end-card style free (handle/signature/CTA)"
+  ]
+ },
+ "domains": {
+  "narrative": {
+   "status": "supported",
+   "summary": "Argument funnel: badge/question/stat hook (0-2s) -> authority or problem -> mechanism -> benefit stack -> reframe -> payoff/CTA -> end card. Beats grouped in claim+proof pairs; pacing accelerates toward the CTA; endings may withhold resolution (open-loop DM CTA).",
+   "evidence": [
+    {
+     "source_id": "src-75ef193c4df9be3f5736",
+     "observation_id": "vis-1"
+    },
+    {
+     "source_id": "src-3d793f36be1c20c7388f",
+     "observation_id": "vis-2"
+    },
+    {
+     "source_id": "src-89735ab1cbf02f992efd",
+     "observation_id": "vis-1"
+    },
+    {
+     "source_id": "src-dc08d205599e7222b447",
+     "observation_id": "vis-3"
+    }
+   ]
+  },
+  "editing": {
+   "status": "supported",
+   "summary": "Two transition dialects of one grammar. Mode A (anchor ref6, ref2, ref5): zero hard cuts - zoom-blur, rotational blur, whip slides, particle wipes, blur crossfades carry every scene change. Mode B (ref7, ref4, ref3, ref1): hard cuts on a persistent canvas, optionally punctuated by iris wipes, shape wipes or binary light/dark background flips. Mode is locked per piece; the persistent canvas/motifs glue Mode B cuts.",
+   "evidence": [
+    {
+     "source_id": "src-fa979d0beb0f207ab8f6",
+     "observation_id": "tr-1"
+    },
+    {
+     "source_id": "src-fa979d0beb0f207ab8f6",
+     "observation_id": "tr-2"
+    },
+    {
+     "source_id": "src-fa979d0beb0f207ab8f6",
+     "observation_id": "tr-3"
+    },
+    {
+     "source_id": "src-89735ab1cbf02f992efd",
+     "observation_id": "cut-1"
+    },
+    {
+     "source_id": "src-89735ab1cbf02f992efd",
+     "observation_id": "cut-2"
+    },
+    {
+     "source_id": "src-89735ab1cbf02f992efd",
+     "observation_id": "cut-3"
+    },
+    {
+     "source_id": "src-75ef193c4df9be3f5736",
+     "observation_id": "tr-1"
+    }
+   ]
+  },
+  "pacing": {
+   "status": "provisional",
+   "summary": "One idea per beat. Shorts run ~0.7-2s per beat (ref7 0.7-1.5s, ref4 ~1.4s, ref6 ~3.5s per scene card); long-form runs ~3.5-4s per beat (ref3, 24 beats/83s). Beat durations inferred from overview sampling density, not frame-verified - treat ranges as directional.",
+   "evidence": [
+    {
+     "source_id": "src-89735ab1cbf02f992efd",
+     "observation_id": "vis-1"
+    },
+    {
+     "source_id": "src-dc08d205599e7222b447",
+     "observation_id": "vis-2"
+    },
+    {
+     "source_id": "src-3d793f36be1c20c7388f",
+     "observation_id": "vis-2"
+    },
+    {
+     "source_id": "src-fa979d0beb0f207ab8f6",
+     "observation_id": "vis-2"
+    }
+   ],
+   "parameters": {
+    "short_beat_s": "0.7-2.0",
+    "long_beat_s": "3.5-4.0",
+    "trend": "accelerates toward CTA",
+    "countup_s": "~1.0 ease-out",
+    "benefit_item_spacing_f": "~18",
+    "assembly_s_longform": "2.4-2.8",
+    "word_stagger_f": "4-8"
+   }
+  },
+  "visual_events": {
+   "status": "supported",
+   "summary": "Event density carried by per-word entrances, prop draw-ons/scale-ins, count-ups, sparkle pops, selection-box pops, glow pulses and annotation draws - typically 3-8 discrete visual events per beat, all semantic.",
+   "evidence": [
+    {
+     "source_id": "src-fa979d0beb0f207ab8f6",
+     "observation_id": "vis-1"
+    },
+    {
+     "source_id": "src-e66859d3416b9c62e7ec",
+     "observation_id": "vis-2"
+    },
+    {
+     "source_id": "src-e66859d3416b9c62e7ec",
+     "observation_id": "vis-3"
+    },
+    {
+     "source_id": "src-75ef193c4df9be3f5736",
+     "observation_id": "vis-1"
+    },
+    {
+     "source_id": "src-fd0cd5e0d3a468e0e196",
+     "observation_id": "vis-3"
+    }
+   ]
+  },
+  "cinematography": {
+   "status": "not_applicable",
+   "summary": "No live-action camera anywhere in the family; everything is graphics on a static canvas. Pseudo-camera moves (push-ins, whip pans, zooms) are motion/transition devices, not cinematography.",
+   "evidence": []
+  },
+  "composition": {
+   "status": "supported",
+   "summary": "9:16 with generous negative space; headline block upper-third, hero prop mid-frame, decorative marks in opposite corners for balance; layouts alternate (centered single line / left paragraph block / +list / two-box comparison / circle-platform) to reset attention every beat.",
+   "evidence": [
+    {
+     "source_id": "src-fa979d0beb0f207ab8f6",
+     "observation_id": "vis-1"
+    },
+    {
+     "source_id": "src-89735ab1cbf02f992efd",
+     "observation_id": "vis-1"
+    },
+    {
+     "source_id": "src-75ef193c4df9be3f5736",
+     "observation_id": "vis-1"
+    },
+    {
+     "source_id": "src-3d793f36be1c20c7388f",
+     "observation_id": "vis-2"
+    }
+   ]
+  },
+  "typography": {
+   "status": "supported",
+   "summary": "Three roles: (1) connective narration - italic serif or light lowercase, gray/black; (2) one bold keyword per beat - heavy sans or bold serif caps, accent-colored, largest element; (3) small sans/serif body paragraph fading in last. Script/handwritten reserved exclusively for signatures. Sentences decomposed into word fragments that pop in sequence.",
+   "evidence": [
+    {
+     "source_id": "src-fa979d0beb0f207ab8f6",
+     "observation_id": "vis-1"
+    },
+    {
+     "source_id": "src-3d793f36be1c20c7388f",
+     "observation_id": "vis-2"
+    },
+    {
+     "source_id": "src-fd0cd5e0d3a468e0e196",
+     "observation_id": "vis-2"
+    },
+    {
+     "source_id": "src-89735ab1cbf02f992efd",
+     "observation_id": "vis-1"
+    },
+    {
+     "source_id": "src-e66859d3416b9c62e7ec",
+     "observation_id": "vis-1"
+    }
+   ]
+  },
+  "color": {
+   "status": "supported",
+   "summary": "Neutral base (white/cream/grey gradient, sometimes binary light/dark states) + exactly ONE saturated accent (green, gold, indigo+orange pair, lime, crimson) semantically locked to keywords, numbers and payoff words; grayscale imagery when color accents present; glow/bloom reserved for emphasis moments.",
+   "evidence": [
+    {
+     "source_id": "src-fd0cd5e0d3a468e0e196",
+     "observation_id": "vis-1"
+    },
+    {
+     "source_id": "src-dc08d205599e7222b447",
+     "observation_id": "vis-2"
+    },
+    {
+     "source_id": "src-89735ab1cbf02f992efd",
+     "observation_id": "vis-1"
+    },
+    {
+     "source_id": "src-fa979d0beb0f207ab8f6",
+     "observation_id": "vis-1"
+    },
+    {
+     "source_id": "src-e66859d3416b9c62e7ec",
+     "observation_id": "vis-3"
+    }
+   ]
+  },
+  "motion": {
+   "status": "supported",
+   "summary": "Entrances: fade + slide (10-30px) + scale (0.9->1.0) + blur-in, staggered 60-150ms per word/element, top-to-bottom or lead-in->keyword->body order. Exits: blur-out/fade or slide-off. Props: drop-in, slide-from-edge, draw-on (paths), assemble-from-scatter, slow scale drift. Motion always emphasizes meaning, never decoration alone.",
+   "evidence": [
+    {
+     "source_id": "src-fa979d0beb0f207ab8f6",
+     "observation_id": "vis-1"
+    },
+    {
+     "source_id": "src-fd0cd5e0d3a468e0e196",
+     "observation_id": "vis-2"
+    },
+    {
+     "source_id": "src-75ef193c4df9be3f5736",
+     "observation_id": "vis-1"
+    },
+    {
+     "source_id": "src-e66859d3416b9c62e7ec",
+     "observation_id": "vis-2"
+    }
+   ],
+   "parameters": {
+    "word_stagger_f": "4-8",
+    "word_settle_f": "4-6",
+    "prop_settle_f": "8-16",
+    "text_overshoot": "none (monotonic ease)",
+    "prop_overshoot": "back-out ~5%, settle ~0.2s",
+    "camera_postures": "locked | ambient 1-3% push-in | drift settle | camera-move transition",
+    "entrance_dialects": "clean fade+slide (luxury) | blur-to-sharp (punchy) | char-level (rare accent)"
+   }
+  },
+  "transitions": {
+   "status": "supported",
+   "summary": "Verified vocabulary: zoom-blur/whip-to-white, rotational blur, horizontal whip slide, themed particle wipe (flying money), diagonal whip-pan blur, blur crossfade/scale-through, expanding iris-circle wipe, shape-led ribbon wipe, binary background flip, match-cut on surviving shape, fade-to-blank/black before end card. One mode locked per piece.",
+   "evidence": [
+    {
+     "source_id": "src-fa979d0beb0f207ab8f6",
+     "observation_id": "tr-1"
+    },
+    {
+     "source_id": "src-fa979d0beb0f207ab8f6",
+     "observation_id": "tr-3"
+    },
+    {
+     "source_id": "src-89735ab1cbf02f992efd",
+     "observation_id": "tr-1"
+    },
+    {
+     "source_id": "src-89735ab1cbf02f992efd",
+     "observation_id": "tr-2"
+    },
+    {
+     "source_id": "src-75ef193c4df9be3f5736",
+     "observation_id": "tr-1"
+    }
+   ],
+   "parameters": {
+    "hard_cut_span_f": 1,
+    "blur_whip": "4f in + 7f out (~0.37s)",
+    "blur_pulse_hidden_swap": "~8f in/out, swap at sharpness trough",
+    "particle_wipe_f": "12-14 occlusion over static content",
+    "iris_wipe_f": "2 cover + 6 emerge",
+    "ribbon_wipe_f": "~15 visible",
+    "cross_dissolve_f": "8 out / 6 in",
+    "binary_flip_f": 1,
+    "slowest_family_transition_f": "41 (symmetric dissolve, ref4)"
+   }
+  },
+  "sound": {
+   "status": "not_applicable",
+   "summary": "References carry music/VO beds (HE-AAC stereo) unanalyzed beyond loudness proxies; the pilot brief requires SILENT delivery. Sound grammar explicitly out of scope for this transfer - no music, no SFX in the deliverable.",
+   "evidence": []
+  },
+  "av_sync": {
+   "status": "not_applicable",
+   "summary": "Silent pilot: no VO or music to sync. In reference originals, word pops align to VO cadence; when a voiced version is ever produced, reveals re-time to the narration track.",
+   "evidence": []
+  }
+ },
+ "rules": [
+  {
+   "id": "r-persistent-canvas",
+   "intent": "Keep one neutral canvas across all beats so cuts feel like one continuous piece",
+   "status": "essential",
+   "confidence": "high",
+   "trigger": "Any beat change",
+   "actions": [
+    "Hold a single off-white/cream/grey-gradient background for the whole piece",
+    "Add faint grid, dotted lattice or corner registration marks as texture",
+    "Never swap the base canvas unless using binary-flip logic"
+   ],
+   "constraints": [
+    "Canvas stays behind every element",
+    "Texture at low contrast (<10% luminance deviation)"
+   ],
+   "avoid_when": [
+    "Pieces that deliberately use binary light/dark states (then canvas = the two states)"
+   ],
+   "variation": [
+    "Clean white, graph-paper grid, dotted lattice, radial grey gradient"
+   ],
+   "devices": [
+    "d-binary-flip"
+   ],
+   "evidence": [
+    {
+     "source_id": "src-3d793f36be1c20c7388f",
+     "observation_id": "vis-1"
+    },
+    {
+     "source_id": "src-fd0cd5e0d3a468e0e196",
+     "observation_id": "vis-1"
+    },
+    {
+     "source_id": "src-75ef193c4df9be3f5736",
+     "observation_id": "vis-1"
+    },
+    {
+     "source_id": "src-e66859d3416b9c62e7ec",
+     "observation_id": "vis-1"
+    }
+   ]
+  },
+  {
+   "id": "r-three-tier-type",
+   "intent": "Give every beat a clear reading order through exactly three type roles",
+   "status": "essential",
+   "confidence": "high",
+   "trigger": "Any sentence appearing on screen",
+   "actions": [
+    "Tier 1: connective narration in italic serif or light lowercase (gray/black)",
+    "Tier 2: ONE bold keyword per beat - largest element, accent color or heavy weight",
+    "Tier 3: small sans/serif body paragraph fading in last",
+    "Reserve script/handwritten for signatures only"
+   ],
+   "constraints": [
+    "Max 3-6 words per screen for the hero line",
+    "Keyword visually dominant (>1.5x narration size)"
+   ],
+   "avoid_when": [
+    "More than one bold keyword competing in the same beat"
+   ],
+   "variation": [
+    "Serif or sans keyword face; italic or roman narration"
+   ],
+   "devices": [
+    "d-word-pop",
+    "d-keyword-flip"
+   ],
+   "evidence": [
+    {
+     "source_id": "src-fa979d0beb0f207ab8f6",
+     "observation_id": "vis-1"
+    },
+    {
+     "source_id": "src-3d793f36be1c20c7388f",
+     "observation_id": "vis-2"
+    },
+    {
+     "source_id": "src-fd0cd5e0d3a468e0e196",
+     "observation_id": "vis-2"
+    },
+    {
+     "source_id": "src-89735ab1cbf02f992efd",
+     "observation_id": "vis-1"
+    },
+    {
+     "source_id": "src-e66859d3416b9c62e7ec",
+     "observation_id": "vis-1"
+    }
+   ]
+  },
+  {
+   "id": "r-single-accent",
+   "intent": "Lock viewer attention by reserving one saturated hue for operative words only",
+   "status": "essential",
+   "confidence": "high",
+   "trigger": "Any emphasized word, number or payoff",
+   "actions": [
+    "Pick ONE accent hue per piece",
+    "Apply it only to keywords, stats and payoff words",
+    "Keep everything else neutral (black/white/gray/grayscale imagery)",
+    "Use glow/bloom sparingly on accent moments"
+   ],
+   "constraints": [
+    "One accent per piece",
+    "Neutrals carry all non-emphasis content"
+   ],
+   "avoid_when": [
+    "Multi-color brand palettes; gradient soup"
+   ],
+   "variation": [
+    "Hue free per topic; saturation may vary slightly"
+   ],
+   "devices": [
+    "d-count-up",
+    "d-glow-oval",
+    "d-highlighter"
+   ],
+   "evidence": [
+    {
+     "source_id": "src-fd0cd5e0d3a468e0e196",
+     "observation_id": "vis-1"
+    },
+    {
+     "source_id": "src-dc08d205599e7222b447",
+     "observation_id": "vis-2"
+    },
+    {
+     "source_id": "src-89735ab1cbf02f992efd",
+     "observation_id": "vis-1"
+    },
+    {
+     "source_id": "src-fa979d0beb0f207ab8f6",
+     "observation_id": "vis-1"
+    },
+    {
+     "source_id": "src-e66859d3416b9c62e7ec",
+     "observation_id": "vis-3"
+    }
+   ]
+  },
+  {
+   "id": "r-progressive-reveal",
+   "intent": "Force read-speed pacing by decomposing sentences into staggered word/line reveals",
+   "status": "essential",
+   "confidence": "high",
+   "trigger": "Any text block entering",
+   "actions": [
+    "Reveal word-by-word or line-by-line, never whole sentences at once",
+    "Stagger entrances 4-8 frames (130-270ms at 30fps; measured ref6 6-8f, ref2 4-8f, ref7 4-6f@25fps)",
+    "Entrance = fade + slide (10-30px) + scale (0.9->1) + blur-in",
+    "Order: lead-in -> keyword -> body"
+   ],
+   "constraints": [
+    "Stagger window 4-8 frames",
+    "Per-word settle 4-6 frames",
+    "Text entrances NEVER overshoot/bounce - monotonic ease (props and boxes do overshoot)"
+   ],
+   "avoid_when": [
+    "Static text dumps; simultaneous full-scene fades"
+   ],
+   "variation": [
+    "Slide direction and blur radius per piece",
+    "Punchy dialect adds blur-to-sharp landing; luxury dialect clean fade+slide",
+    "Char-level reveal as rare accent (ref3)"
+   ],
+   "devices": [
+    "d-word-pop",
+    "d-list-stack"
+   ],
+   "evidence": [
+    {
+     "source_id": "src-fa979d0beb0f207ab8f6",
+     "observation_id": "vis-1"
+    },
+    {
+     "source_id": "src-fd0cd5e0d3a468e0e196",
+     "observation_id": "vis-2"
+    },
+    {
+     "source_id": "src-e66859d3416b9c62e7ec",
+     "observation_id": "vis-4"
+    },
+    {
+     "source_id": "src-89735ab1cbf02f992efd",
+     "observation_id": "vis-1"
+    },
+    {
+     "source_id": "src-3d793f36be1c20c7388f",
+     "observation_id": "vis-2"
+    }
+   ]
+  },
+  {
+   "id": "r-one-idea-per-beat",
+   "intent": "Hold attention with one idea per screen at family pacing",
+   "status": "essential",
+   "confidence": "medium",
+   "trigger": "Narrative progression",
+   "actions": [
+    "One claim/idea per beat",
+    "Shorts: 0.7-2s per beat; long-form: 3.5-4s per beat",
+    "Group beats in claim+proof pairs",
+    "Accelerate slightly toward the CTA"
+   ],
+   "constraints": [
+    "Beat durations inferred from overview density - directional, not frame-verified"
+   ],
+   "avoid_when": [
+    "Long-form pieces where reflection beats are intentional"
+   ],
+   "variation": [
+    "Beat length within format range"
+   ],
+   "devices": [
+    "d-list-stack"
+   ],
+   "evidence": [
+    {
+     "source_id": "src-3d793f36be1c20c7388f",
+     "observation_id": "vis-2"
+    },
+    {
+     "source_id": "src-89735ab1cbf02f992efd",
+     "observation_id": "vis-1"
+    },
+    {
+     "source_id": "src-dc08d205599e7222b447",
+     "observation_id": "vis-2"
+    }
+   ]
+  },
+  {
+   "id": "r-symbol-per-concept",
+   "intent": "Carry abstraction facelessly with one concrete metaphor prop per concept",
+   "status": "essential",
+   "confidence": "high",
+   "trigger": "Any abstract noun appearing",
+   "actions": [
+    "Pair each abstract concept with one concrete icon/3D prop (idea->lightbulb, time->hourglass, skill->computer, feeling->heart, growth->chart)",
+    "Props enter via slide-from-edge, drop-in, scale-in or draw-on with soft shadow",
+    "Reuse a small cast so the piece feels like one world",
+    "Never show faces or real people - silhouettes/faceless figures only"
+   ],
+   "constraints": [
+    "Max 1-2 props per beat",
+    "Props support text, never compete with the keyword"
+   ],
+   "avoid_when": [
+    "Literal footage; photorealistic people"
+   ],
+   "variation": [
+    "Prop style: flat vector, 3D render, or silhouette per piece"
+   ],
+   "devices": [
+    "d-symbol-prop"
+   ],
+   "evidence": [
+    {
+     "source_id": "src-fa979d0beb0f207ab8f6",
+     "observation_id": "vis-1"
+    },
+    {
+     "source_id": "src-e66859d3416b9c62e7ec",
+     "observation_id": "vis-2"
+    },
+    {
+     "source_id": "src-75ef193c4df9be3f5736",
+     "observation_id": "vis-1"
+    },
+    {
+     "source_id": "src-fd0cd5e0d3a468e0e196",
+     "observation_id": "vis-3"
+    },
+    {
+     "source_id": "src-89735ab1cbf02f992efd",
+     "observation_id": "vis-1"
+    },
+    {
+     "source_id": "src-dc08d205599e7222b447",
+     "observation_id": "vis-2"
+    }
+   ]
+  },
+  {
+   "id": "r-transition-mode-lock",
+   "intent": "Choose one scene-change dialect and never mix within a piece",
+   "status": "essential",
+   "confidence": "high",
+   "trigger": "Any scene/beat boundary",
+   "actions": [
+    "Mode A: blur/whip/particle transitions, zero hard cuts (zoom-blur, rotational blur, whip slide, particle wipe, blur crossfade)",
+    "Mode B: hard cuts on persistent canvas, optional iris/shape wipes or binary background flips",
+    "Pick one mode at project start and apply to every boundary",
+    "Match-cut on a surviving shape may bridge cuts in either mode"
+   ],
+   "constraints": [
+    "No mixing modes within one piece",
+    "Transition duration 0.2-0.6s"
+   ],
+   "avoid_when": [
+    "None - the rule itself is the lock"
+   ],
+   "variation": [
+    "Mode A for luxury/smooth tones; Mode B for punchy/argumentative tones"
+   ],
+   "devices": [
+    "d-blur-whip",
+    "d-particle-wipe",
+    "d-iris-wipe",
+    "d-shape-wipe",
+    "d-binary-flip"
+   ],
+   "evidence": [
+    {
+     "source_id": "src-fa979d0beb0f207ab8f6",
+     "observation_id": "tr-1"
+    },
+    {
+     "source_id": "src-fa979d0beb0f207ab8f6",
+     "observation_id": "tr-2"
+    },
+    {
+     "source_id": "src-fa979d0beb0f207ab8f6",
+     "observation_id": "tr-3"
+    },
+    {
+     "source_id": "src-89735ab1cbf02f992efd",
+     "observation_id": "cut-1"
+    },
+    {
+     "source_id": "src-89735ab1cbf02f992efd",
+     "observation_id": "tr-1"
+    },
+    {
+     "source_id": "src-75ef193c4df9be3f5736",
+     "observation_id": "tr-1"
+    }
+   ]
+  },
+  {
+   "id": "r-hook-first-two-seconds",
+   "intent": "Stop the scroll with a badge, question or surprising stat in the first 2s",
+   "status": "essential",
+   "confidence": "high",
+   "trigger": "Video start",
+   "actions": [
+    "Open cold on the persistent canvas (no black)",
+    "Introduce a hook element within 0-2s: question badge, surprising stat with count-up, or paradox line",
+    "Hook element scales/pops in with motion blur",
+    "Keep hook text <=4 words"
+   ],
+   "constraints": [
+    "Hook lands by 2s",
+    "No intro logos or slow builds"
+   ],
+   "avoid_when": [
+    "Branded cinematic intros"
+   ],
+   "variation": [
+    "Badge, stat, paradox, or bold thesis cold-open"
+   ],
+   "devices": [
+    "d-badge-hook",
+    "d-count-up",
+    "d-word-pop"
+   ],
+   "evidence": [
+    {
+     "source_id": "src-fa979d0beb0f207ab8f6",
+     "observation_id": "vis-1"
+    },
+    {
+     "source_id": "src-75ef193c4df9be3f5736",
+     "observation_id": "tr-1"
+    },
+    {
+     "source_id": "src-89735ab1cbf02f992efd",
+     "observation_id": "vis-1"
+    },
+    {
+     "source_id": "src-fd0cd5e0d3a468e0e196",
+     "observation_id": "vis-1"
+    }
+   ]
+  },
+  {
+   "id": "r-argument-funnel",
+   "intent": "Structure the script as a persuasion funnel, not a list",
+   "status": "essential",
+   "confidence": "high",
+   "trigger": "Script drafting",
+   "actions": [
+    "Order: hook -> authority/problem -> mechanism -> benefit stack -> reframe -> payoff/CTA -> end card",
+    "One idea per beat inside each funnel stage",
+    "Endings may withhold resolution (open-loop CTA) or land a thesis punchline with accent seal",
+    "Benefits stack as progressive list with per-item emphasis"
+   ],
+   "constraints": [
+    "Funnel stages optional-but-ordered when present",
+    "Payoff is the largest typographic moment before end card"
+   ],
+   "avoid_when": [
+    "Neutral/expository pieces with no argument"
+   ],
+   "variation": [
+    "Stage count varies 4-7 beats per stage group"
+   ],
+   "devices": [
+    "d-list-stack",
+    "d-glow-oval"
+   ],
+   "evidence": [
+    {
+     "source_id": "src-75ef193c4df9be3f5736",
+     "observation_id": "vis-1"
+    },
+    {
+     "source_id": "src-3d793f36be1c20c7388f",
+     "observation_id": "vis-2"
+    },
+    {
+     "source_id": "src-89735ab1cbf02f992efd",
+     "observation_id": "vis-1"
+    },
+    {
+     "source_id": "src-dc08d205599e7222b447",
+     "observation_id": "vis-3"
+    }
+   ]
+  },
+  {
+   "id": "r-end-card-ritual",
+   "intent": "Close every piece with a ritual end card",
+   "status": "essential",
+   "confidence": "high",
+   "trigger": "Final beat",
+   "actions": [
+    "Fade/clear to a clean state (blank canvas, black, or white card)",
+    "Reveal creator handle, studio wordmark, handwritten signature, or CTA line - centered, small, letter-spaced",
+    "Hold 1-2s",
+    "Optionally fade to black after"
+   ],
+   "constraints": [
+    "End card centered and minimal",
+    "No new animation energy on end card"
+   ],
+   "avoid_when": [
+    "Mid-roll branding"
+   ],
+   "variation": [
+    "Handle, wordmark, signature, or CTA-on-black"
+   ],
+   "devices": [
+    "d-end-card",
+    "d-watermark"
+   ],
+   "evidence": [
+    {
+     "source_id": "src-fa979d0beb0f207ab8f6",
+     "observation_id": "vis-3"
+    },
+    {
+     "source_id": "src-e66859d3416b9c62e7ec",
+     "observation_id": "vis-4"
+    },
+    {
+     "source_id": "src-fd0cd5e0d3a468e0e196",
+     "observation_id": "vis-3"
+    },
+    {
+     "source_id": "src-3d793f36be1c20c7388f",
+     "observation_id": "vis-3"
+    },
+    {
+     "source_id": "src-89735ab1cbf02f992efd",
+     "observation_id": "vis-1"
+    }
+   ]
+  },
+  {
+   "id": "r-binary-bg-flip",
+   "intent": "Use light/dark background swaps as emotional punctuation",
+   "status": "situational",
+   "confidence": "high",
+   "trigger": "Statement, pain or CTA beats inside a Mode B piece",
+   "actions": [
+    "Alternate cream/light (explanation) and black/dark (statement) states",
+    "Flip = hard cut between the two states",
+    "Keep all type/accent logic identical across states"
+   ],
+   "constraints": [
+    "Only in Mode B pieces",
+    "Two states only"
+   ],
+   "avoid_when": [
+    "Mode A pieces; pieces with photographic backgrounds"
+   ],
+   "variation": [
+    "Dark state hue: pure black or charcoal-brown"
+   ],
+   "devices": [
+    "d-binary-flip"
+   ],
+   "evidence": [
+    {
+     "source_id": "src-dc08d205599e7222b447",
+     "observation_id": "vis-1"
+    },
+    {
+     "source_id": "src-89735ab1cbf02f992efd",
+     "observation_id": "vis-1"
+    }
+   ]
+  },
+  {
+   "id": "r-motif-kit",
+   "intent": "Bind scenes together with 2-4 recurring decorative marks",
+   "status": "situational",
+   "confidence": "high",
+   "trigger": "Project setup",
+   "actions": [
+    "Choose 2-4 motifs and repeat them across beats: corner watermarks/handles/barcodes, sparkle pops, swoosh arcs, dotted grids, dashed selection boxes, cursor arrows, emoji/sticker pops",
+    "Motifs enter with small pops/fades, never full attention",
+    "Corner placement for balance marks"
+   ],
+   "constraints": [
+    "2-4 motifs max",
+    "Motifs stay low-contrast relative to type"
+   ],
+   "avoid_when": [
+    "Cluttered pieces with >4 competing decorations"
+   ],
+   "variation": [
+    "Motif contents free per topic"
+   ],
+   "devices": [
+    "d-watermark",
+    "d-swoosh",
+    "d-sparkle",
+    "d-dashed-box",
+    "d-selection-box"
+   ],
+   "evidence": [
+    {
+     "source_id": "src-fa979d0beb0f207ab8f6",
+     "observation_id": "vis-1"
+    },
+    {
+     "source_id": "src-75ef193c4df9be3f5736",
+     "observation_id": "vis-1"
+    },
+    {
+     "source_id": "src-3d793f36be1c20c7388f",
+     "observation_id": "vis-2"
+    },
+    {
+     "source_id": "src-89735ab1cbf02f992efd",
+     "observation_id": "vis-1"
+    }
+   ]
+  },
+  {
+   "id": "r-stat-countup",
+   "intent": "Quantify proof beats with glowing count-up numbers and data arcs",
+   "status": "situational",
+   "confidence": "medium",
+   "trigger": "Any statistic or scale claim",
+   "actions": [
+    "Render the number in accent color with soft glow",
+    "Count up from a lower value to the final figure over ~1-2s",
+    "Optional gradient donut/arc for dominance stats",
+    "Pair with a symbol prop (brain, chart)"
+   ],
+   "constraints": [
+    "One stat per beat",
+    "Count-up completes before keyword reveal"
+   ],
+   "avoid_when": [
+    "Multiple stats in one beat"
+   ],
+   "variation": [
+    "Count duration and arc style per piece"
+   ],
+   "devices": [
+    "d-count-up",
+    "d-stat-arc"
+   ],
+   "evidence": [
+    {
+     "source_id": "src-75ef193c4df9be3f5736",
+     "observation_id": "vis-1"
+    },
+    {
+     "source_id": "src-dc08d205599e7222b447",
+     "observation_id": "vis-2"
+    }
+   ]
+  },
+  {
+   "id": "r-hand-annotation",
+   "intent": "Seal payoff moments with hand-drawn annotations and highlights",
+   "status": "situational",
+   "confidence": "medium",
+   "trigger": "Thesis or payoff line",
+   "actions": [
+    "Draw a marker-style ellipse around the payoff words",
+    "Sweep a highlighter box behind key phrases",
+    "Add draw-on underlines for emphasis words",
+    "Annotation stroke = accent color, hand-drawn feel"
+   ],
+   "constraints": [
+    "Annotations only on payoff/emphasis moments",
+    "One annotation device per beat"
+   ],
+   "avoid_when": [
+    "Every line annotated (loses punch)"
+   ],
+   "variation": [
+    "Ellipse, highlighter, or underline"
+   ],
+   "devices": [
+    "d-hand-circle",
+    "d-highlighter"
+   ],
+   "evidence": [
+    {
+     "source_id": "src-e66859d3416b9c62e7ec",
+     "observation_id": "vis-3"
+    },
+    {
+     "source_id": "src-e66859d3416b9c62e7ec",
+     "observation_id": "vis-4"
+    },
+    {
+     "source_id": "src-dc08d205599e7222b447",
+     "observation_id": "vis-3"
+    }
+   ]
+  },
+  {
+   "id": "r-match-cut-anchor",
+   "intent": "Bridge hard cuts with a shape or element surviving the boundary",
+   "status": "situational",
+   "confidence": "low",
+   "trigger": "Mode B beat boundaries needing continuity",
+   "actions": [
+    "Keep one shape/anchor element on screen across the cut (circle platform, seated figure, grid)",
+    "Swap content around the surviving anchor",
+    "Optionally add motion continuity (same direction/speed)"
+   ],
+   "constraints": [
+    "Anchor survives at least 1s around the cut"
+   ],
+   "avoid_when": [
+    "Mode A pieces where blur masks boundaries"
+   ],
+   "variation": [
+    "Anchor type free per piece"
+   ],
+   "devices": [
+    "d-binary-flip",
+    "d-symbol-prop"
+   ],
+   "evidence": [
+    {
+     "source_id": "src-fd0cd5e0d3a468e0e196",
+     "observation_id": "tr-1"
+    },
+    {
+     "source_id": "src-dc08d205599e7222b447",
+     "observation_id": "tr-1"
+    }
+   ]
+  },
+  {
+   "id": "r-camera-posture",
+   "intent": "Choose and hold one camera posture per piece: locked, ambient-drift, or camera-move transitions",
+   "status": "situational",
+   "confidence": "high",
+   "trigger": "Held scenes and scene changes",
+   "actions": [
+    "Locked camera (default): explainer/punchy pieces - all motion is element-level, canvas pixel-static (ref1, ref5, ref6 scene4)",
+    "Ambient drift (luxury/premium): 1-3% slow push-in + slight lateral drift over 1.5-2s holds, or Ken Burns on imagery layers (ref6 scene2, ref4)",
+    "Drift settle (punchy open): global layout shifts + scales up a touch over the first ~0.4s, then static (ref7 f0-12)",
+    "Camera-move transition: whole-frame zoom/tilt can REPLACE a cut as an idea-change (ref2 f28-32)",
+    "Never shake, never fast; camera moves are always subtle and slow"
+   ],
+   "constraints": [
+    "One posture per piece",
+    "Drift applies to whole composition incl. background grid (ghost-verified global)"
+   ],
+   "avoid_when": [
+    "Mode B hard-cut pieces that rely on strobe rhythm (drift softens the punch)"
+   ],
+   "variation": [
+    "Drift direction and % free",
+    "Ken Burns only on imagery/photo layers"
+   ],
+   "devices": [],
+   "evidence": [
+    {
+     "source_id": "src-fa979d0beb0f207ab8f6",
+     "observation_id": "vis-4"
+    },
+    {
+     "source_id": "src-dc08d205599e7222b447",
+     "observation_id": "vis-4"
+    },
+    {
+     "source_id": "src-89735ab1cbf02f992efd",
+     "observation_id": "vis-2"
+    },
+    {
+     "source_id": "src-e66859d3416b9c62e7ec",
+     "observation_id": "vis-5"
+    }
+   ]
+  }
+ ],
+ "devices": [
+  {
+   "id": "d-word-pop",
+   "purpose": "Per-word kinetic entrance - the family's primary reveal",
+   "frequency": "Every beat (3-8 words)",
+   "trigger": "Word/line reaching its slot in the stagger sequence",
+   "spatial": "In place within the headline block; slide origin per design (bottom/right/left)",
+   "temporal": "0.3-0.5s per word, staggered 60-150ms",
+   "animation": "Fade 0->1 + slide 10-30px + scale 0.9->1.0 + blur 8px->0, ease-out",
+   "sound_relationship": "Silent in pilot transfer (brief); references carry unanalyzed music/VO beds - in originals these devices land on vocal beats",
+   "variation": [
+    "Slide direction free per piece",
+    "May add slight rotation for playfulness"
+   ],
+   "constraints": [
+    "Stagger 60-150ms",
+    "Order lead-in -> keyword -> body"
+   ],
+   "implementation_requirements": [
+    "Per-word timeline slots with individual enter tweens",
+    "Blur via filter or layered opacity+scale"
+   ],
+   "parameters": [
+    {
+     "name": "stagger-ms",
+     "unit": "ms",
+     "role": "gap between consecutive word entrances",
+     "range_or_options": "130-270 measured (4-8f @30fps)"
+    },
+    {
+     "name": "slide-px",
+     "unit": "px",
+     "role": "entrance travel distance",
+     "range_or_options": "10-30"
+    },
+    {
+     "name": "scale-from",
+     "unit": "ratio",
+     "role": "start scale",
+     "range_or_options": "0.85-0.95"
+    },
+    {
+     "name": "enter-s",
+     "unit": "s",
+     "role": "per-word entrance duration",
+     "range_or_options": "0.13-0.2 measured (4-6f)"
+    }
+   ],
+   "evidence": [
+    {
+     "source_id": "src-fa979d0beb0f207ab8f6",
+     "observation_id": "vis-1"
+    },
+    {
+     "source_id": "src-fd0cd5e0d3a468e0e196",
+     "observation_id": "vis-2"
+    },
+    {
+     "source_id": "src-e66859d3416b9c62e7ec",
+     "observation_id": "vis-4"
+    }
+   ]
+  },
+  {
+   "id": "d-badge-hook",
+   "purpose": "Scroll-stopping hook badge/question card",
+   "frequency": "Once (opening)",
+   "trigger": "Video start (0-2s)",
+   "spatial": "Upper-third or center, badge-shaped container",
+   "temporal": "Pops in within first 2s, holds 1-2s",
+   "animation": "Scale 0.6->1.0 with motion blur, slight overshoot; may slide across frame",
+   "sound_relationship": "Silent in pilot transfer (brief); references carry unanalyzed music/VO beds - in originals these devices land on vocal beats",
+   "variation": [
+    "Question badge, stat badge, or paradox line"
+   ],
+   "constraints": [
+    "<=4 words",
+    "Lands by 2s"
+   ],
+   "implementation_requirements": [
+    "Badge shape (rounded rect/pill) + scale-in tween"
+   ],
+   "parameters": [
+    {
+     "name": "land-s",
+     "unit": "s",
+     "role": "deadline for hook completion",
+     "range_or_options": "<=2.0"
+    },
+    {
+     "name": "overshoot",
+     "unit": "ratio",
+     "role": "scale overshoot amount",
+     "range_or_options": "1.02-1.08"
+    }
+   ],
+   "evidence": [
+    {
+     "source_id": "src-75ef193c4df9be3f5736",
+     "observation_id": "tr-1"
+    },
+    {
+     "source_id": "src-fa979d0beb0f207ab8f6",
+     "observation_id": "vis-1"
+    }
+   ]
+  },
+  {
+   "id": "d-count-up",
+   "purpose": "Glowing numeric count-up for proof beats",
+   "frequency": "1-2 per piece",
+   "trigger": "Stat/scale claim beat",
+   "spatial": "Center or beside symbol prop, accent color",
+   "temporal": "1-2s count duration",
+   "animation": "Number rolls from low value to final with soft glow pulse; accent-colored",
+   "sound_relationship": "Silent in pilot transfer (brief); references carry unanalyzed music/VO beds - in originals these devices land on vocal beats",
+   "variation": [
+    "Glow intensity free; formatting (commas, %, suffix) free"
+   ],
+   "constraints": [
+    "One stat per beat",
+    "Completes before keyword reveal"
+   ],
+   "implementation_requirements": [
+    "Tween on numeric value + glow filter"
+   ],
+   "parameters": [
+    {
+     "name": "count-s",
+     "unit": "s",
+     "role": "roll duration",
+     "range_or_options": "1.0 measured (30f, ease-out; value-freeze landing, no scale pulse)"
+    },
+    {
+     "name": "glow-px",
+     "unit": "px",
+     "role": "bloom radius",
+     "range_or_options": "4-12"
+    }
+   ],
+   "evidence": [
+    {
+     "source_id": "src-75ef193c4df9be3f5736",
+     "observation_id": "vis-1"
+    }
+   ]
+  },
+  {
+   "id": "d-dashed-box",
+   "purpose": "Dashed-border keyword tag, often in contrast pairs, clicked by cursor",
+   "frequency": "2-4 per piece (pairs)",
+   "trigger": "Proof/claim reinforcement beat",
+   "spatial": "Around key nouns; pairs stacked for contrast (gifted vs recognized)",
+   "temporal": "Boxes pop in sequence; cursor arrow flies in and 'clicks'",
+   "animation": "Border draw-on or scale-pop; cursor pop with slight bounce",
+   "sound_relationship": "Silent in pilot transfer (brief); references carry unanalyzed music/VO beds - in originals these devices land on vocal beats",
+   "variation": [
+    "Pair or single; dash density free"
+   ],
+   "constraints": [
+    "One box per keyword",
+    "Cursor only when clicking matters"
+   ],
+   "implementation_requirements": [
+    "Dashed stroke rect + path cursor sprite"
+   ],
+   "parameters": [
+    {
+     "name": "dash-px",
+     "unit": "px",
+     "role": "dash length",
+     "range_or_options": "6-12"
+    },
+    {
+     "name": "pop-s",
+     "unit": "s",
+     "role": "box entrance",
+     "range_or_options": "0.2-0.4"
+    }
+   ],
+   "evidence": [
+    {
+     "source_id": "src-3d793f36be1c20c7388f",
+     "observation_id": "vis-2"
+    }
+   ]
+  },
+  {
+   "id": "d-selection-box",
+   "purpose": "Canva-style dotted selection rectangle framing benefit words",
+   "frequency": "3 per piece (one per benefit)",
+   "trigger": "Benefit-list beat",
+   "spatial": "Tight around each benefit word, popping one at a time",
+   "temporal": "Sequential pops synced to word reveals",
+   "animation": "Dotted rect scale-pops around word (selection-tool look)",
+   "sound_relationship": "Silent in pilot transfer (brief); references carry unanalyzed music/VO beds - in originals these devices land on vocal beats",
+   "variation": [
+    "Dot density and color free"
+   ],
+   "constraints": [
+    "Only on list/benefit items"
+   ],
+   "implementation_requirements": [
+    "Dotted stroke rect keyed to word slot"
+   ],
+   "parameters": [
+    {
+     "name": "dot-px",
+     "unit": "px",
+     "role": "dot size",
+     "range_or_options": "2-4"
+    },
+    {
+     "name": "pop-s",
+     "unit": "-",
+     "role": "-",
+     "range_or_options": "0.2 measured (scale-pop + slight overshoot; word+box together)"
+    },
+    {
+     "name": "item-spacing-s",
+     "unit": "s",
+     "role": "gap between benefit-item pops",
+     "range_or_options": "0.6 measured (~18f)"
+    }
+   ],
+   "evidence": [
+    {
+     "source_id": "src-75ef193c4df9be3f5736",
+     "observation_id": "vis-1"
+    }
+   ]
+  },
+  {
+   "id": "d-particle-wipe",
+   "purpose": "Themed particle sweep masking a scene change",
+   "frequency": "1-2 per piece (Mode A)",
+   "trigger": "Scene boundary in blur/particle mode",
+   "spatial": "Particles tumble diagonally across full frame (e.g. upper-right to lower-left)",
+   "temporal": "0.4-0.8s sweep",
+   "animation": "Particle layer (themed to topic: money, gears, pixels) sweeps over outgoing scene, clears to incoming",
+   "sound_relationship": "Silent in pilot transfer (brief); references carry unanalyzed music/VO beds - in originals these devices land on vocal beats",
+   "variation": [
+    "Particle theme free per topic"
+   ],
+   "constraints": [
+    "Theme must relate to content",
+    "Sweep covers full frame"
+   ],
+   "implementation_requirements": [
+    "Particle system or sprite layer with directional tween + blur"
+   ],
+   "parameters": [
+    {
+     "name": "sweep-s",
+     "unit": "s",
+     "role": "particle transit duration",
+     "range_or_options": "0.4-0.47 measured (12-14f diagonal crossing)"
+    },
+    {
+     "name": "density",
+     "unit": "count",
+     "role": "particles in flight",
+     "range_or_options": "20-60"
+    }
+   ],
+   "evidence": [
+    {
+     "source_id": "src-fa979d0beb0f207ab8f6",
+     "observation_id": "tr-1"
+    },
+    {
+     "source_id": "src-fa979d0beb0f207ab8f6",
+     "observation_id": "tr-3"
+    }
+   ]
+  },
+  {
+   "id": "d-blur-whip",
+   "purpose": "Full-frame motion-blur scene change",
+   "frequency": "Every boundary (Mode A)",
+   "trigger": "Scene boundary in blur mode",
+   "spatial": "Full frame; direction per transition (zoom, rotate, horizontal, diagonal)",
+   "temporal": "0.2-0.5s",
+   "animation": "Directional blur ramps up then clears on incoming scene; variants: zoom-blur, rotational blur, whip slide, diagonal whip-pan",
+   "sound_relationship": "Silent in pilot transfer (brief); references carry unanalyzed music/VO beds - in originals these devices land on vocal beats",
+   "variation": [
+    "Blur axis and intensity free per boundary",
+    "May combine with particle layer"
+   ],
+   "constraints": [
+    "Blur peak fully masks the swap frame"
+   ],
+   "implementation_requirements": [
+    "Filter blur ramp or directional-blur shader equivalent"
+   ],
+   "parameters": [
+    {
+     "name": "blur-peak-px",
+     "unit": "px",
+     "role": "peak blur radius",
+     "range_or_options": "edge-energy drops ~34% at peak (FIND_EDGES proxy)"
+    },
+    {
+     "name": "trans-s",
+     "unit": "s",
+     "role": "transition duration",
+     "range_or_options": "0.37 total measured: 4f smear-out + 7f resolve-in @30fps"
+    }
+   ],
+   "evidence": [
+    {
+     "source_id": "src-fa979d0beb0f207ab8f6",
+     "observation_id": "tr-2"
+    },
+    {
+     "source_id": "src-fa979d0beb0f207ab8f6",
+     "observation_id": "tr-3"
+    },
+    {
+     "source_id": "src-75ef193c4df9be3f5736",
+     "observation_id": "tr-1"
+    }
+   ]
+  },
+  {
+   "id": "d-iris-wipe",
+   "purpose": "Expanding circle wipe revealing the next card",
+   "frequency": "1-2 per piece (Mode B accent)",
+   "trigger": "Reveal/CTA moment",
+   "spatial": "Circle grows from frame center (or on a keyword)",
+   "temporal": "0.4-0.7s",
+   "animation": "Black/accent dot expands to cover frame, then reveals incoming card (often with zoom-in on reveal)",
+   "sound_relationship": "Silent in pilot transfer (brief); references carry unanalyzed music/VO beds - in originals these devices land on vocal beats",
+   "variation": [
+    "Wipe color free (black default); may fade instead of reveal"
+   ],
+   "constraints": [
+    "Used sparingly - not on every boundary"
+   ],
+   "implementation_requirements": [
+    "Expanding circle mask + incoming scale tween"
+   ],
+   "parameters": [
+    {
+     "name": "expand-s",
+     "unit": "s",
+     "role": "circle expansion duration",
+     "range_or_options": "0.07 measured (2f cover)"
+    },
+    {
+     "name": "emerge-s",
+     "unit": "s",
+     "role": "next-card emergence from black after cover",
+     "range_or_options": "0.2 measured (6f)"
+    }
+   ],
+   "evidence": [
+    {
+     "source_id": "src-89735ab1cbf02f992efd",
+     "observation_id": "tr-1"
+    },
+    {
+     "source_id": "src-89735ab1cbf02f992efd",
+     "observation_id": "tr-2"
+    }
+   ]
+  },
+  {
+   "id": "d-shape-wipe",
+   "purpose": "Ribbon/bezier curve unfurling across frame as a carried wipe",
+   "frequency": "1-3 per piece",
+   "trigger": "Chapter-like boundary in Mode B long-form",
+   "spatial": "Single thick bezier ribbon sweeping diagonally",
+   "temporal": "0.5-1.0s unfurl",
+   "animation": "Path draw-on of a bold curve carrying the eye into the next line",
+   "sound_relationship": "Silent in pilot transfer (brief); references carry unanalyzed music/VO beds - in originals these devices land on vocal beats",
+   "variation": [
+    "Ribbon color/weight free"
+   ],
+   "constraints": [
+    "One ribbon per boundary"
+   ],
+   "implementation_requirements": [
+    "SVG/canvas path draw-on with width"
+   ],
+   "parameters": [
+    {
+     "name": "unfurl-s",
+     "unit": "s",
+     "role": "ribbon transit",
+     "range_or_options": "0.5 measured (~15f) + scale overshoot at apex ~2f past rest, then exits"
+    }
+   ],
+   "evidence": [
+    {
+     "source_id": "src-3d793f36be1c20c7388f",
+     "observation_id": "tr-1"
+    }
+   ]
+  },
+  {
+   "id": "d-binary-flip",
+   "purpose": "Instant light/dark background state swap",
+   "frequency": "4-8 per piece (Mode B statement pieces)",
+   "trigger": "Statement, pain or CTA beat",
+   "spatial": "Full-frame state change: cream <-> black",
+   "temporal": "Instant (hard cut between states)",
+   "animation": "No transition animation - the flip IS the cut; type/accent logic identical across states",
+   "sound_relationship": "Silent in pilot transfer (brief); references carry unanalyzed music/VO beds - in originals these devices land on vocal beats",
+   "variation": [
+    "Dark state hue free (black, charcoal)"
+   ],
+   "constraints": [
+    "Only Mode B",
+    "Two states only"
+   ],
+   "implementation_requirements": [
+    "Background layer state toggle at cut"
+   ],
+   "parameters": [],
+   "evidence": [
+    {
+     "source_id": "src-89735ab1cbf02f992efd",
+     "observation_id": "cut-1"
+    },
+    {
+     "source_id": "src-89735ab1cbf02f992efd",
+     "observation_id": "cut-2"
+    },
+    {
+     "source_id": "src-89735ab1cbf02f992efd",
+     "observation_id": "cut-3"
+    },
+    {
+     "source_id": "src-dc08d205599e7222b447",
+     "observation_id": "vis-1"
+    }
+   ]
+  },
+  {
+   "id": "d-symbol-prop",
+   "purpose": "Metaphor icon/3D prop standing in for an abstract concept",
+   "frequency": "1-2 per beat",
+   "trigger": "Abstract noun in narration",
+   "spatial": "Mid-frame or beside text block; soft drop shadow",
+   "temporal": "Entrance 0.4-0.8s; may hold with slow scale drift",
+   "animation": "Slide-from-edge, drop-in, scale-in, scatter-assemble, or path draw-on",
+   "sound_relationship": "Silent in pilot transfer (brief); references carry unanalyzed music/VO beds - in originals these devices land on vocal beats",
+   "variation": [
+    "Prop style free: flat vector, 3D render, silhouette"
+   ],
+   "constraints": [
+    "Never faces/people",
+    "Prop supports text, never competes"
+   ],
+   "implementation_requirements": [
+    "Asset + entrance tween per concept"
+   ],
+   "parameters": [
+    {
+     "name": "enter-s",
+     "unit": "s",
+     "role": "prop entrance",
+     "range_or_options": "0.27-0.53 measured (8-16f): slide-from-edge continuous no-fade / scale-pop+overshoot / grow+rotate+blur-in"
+    },
+    {
+     "name": "drift-scale",
+     "unit": "ratio",
+     "role": "slow hold drift",
+     "range_or_options": "1.0-1.05"
+    }
+   ],
+   "evidence": [
+    {
+     "source_id": "src-fa979d0beb0f207ab8f6",
+     "observation_id": "vis-1"
+    },
+    {
+     "source_id": "src-e66859d3416b9c62e7ec",
+     "observation_id": "vis-2"
+    },
+    {
+     "source_id": "src-75ef193c4df9be3f5736",
+     "observation_id": "vis-1"
+    },
+    {
+     "source_id": "src-fd0cd5e0d3a468e0e196",
+     "observation_id": "vis-3"
+    }
+   ]
+  },
+  {
+   "id": "d-swoosh",
+   "purpose": "Curved ribbon arc sweeping corners/edges as connective decoration",
+   "frequency": "2-5 per piece",
+   "trigger": "Between beats or behind text",
+   "spatial": "Diagonal sweeps in corners/edges, behind content",
+   "temporal": "0.5-1.0s draw or slide",
+   "animation": "Thin tapered curve draws across or slides through frame",
+   "sound_relationship": "Silent in pilot transfer (brief); references carry unanalyzed music/VO beds - in originals these devices land on vocal beats",
+   "variation": [
+    "Color gray/accent-muted; weight thin"
+   ],
+   "constraints": [
+    "Behind text, never over"
+   ],
+   "implementation_requirements": [
+    "Path draw-on layer"
+   ],
+   "parameters": [
+    {
+     "name": "draw-s",
+     "unit": "s",
+     "role": "path draw-on duration",
+     "range_or_options": "0.5+ measured (16f+ continuous growth)"
+    }
+   ],
+   "evidence": [
+    {
+     "source_id": "src-75ef193c4df9be3f5736",
+     "observation_id": "vis-1"
+    },
+    {
+     "source_id": "src-89735ab1cbf02f992efd",
+     "observation_id": "vis-1"
+    }
+   ]
+  },
+  {
+   "id": "d-sparkle",
+   "purpose": "Four-point star pop as corner punctuation",
+   "frequency": "3-6 per piece",
+   "trigger": "Emphasis moments / beat corners",
+   "spatial": "Corners or beside keywords",
+   "temporal": "0.2-0.3s pop",
+   "animation": "Scale 0->1 pop with slight rotate, fade out",
+   "sound_relationship": "Silent in pilot transfer (brief); references carry unanalyzed music/VO beds - in originals these devices land on vocal beats",
+   "variation": [
+    "Color accent or magenta; count free"
+   ],
+   "constraints": [
+    "Small (<=8% frame width)"
+   ],
+   "implementation_requirements": [
+    "Star sprite + pop tween"
+   ],
+   "parameters": [],
+   "evidence": [
+    {
+     "source_id": "src-75ef193c4df9be3f5736",
+     "observation_id": "vis-1"
+    }
+   ]
+  },
+  {
+   "id": "d-watermark",
+   "purpose": "Corner brand mark: icon watermark, handle, or barcode",
+   "frequency": "Persistent or end-card",
+   "trigger": "Project identity",
+   "spatial": "Opposite corners (balance) or top corner (ID mark); small",
+   "temporal": "Static after fade-in",
+   "animation": "Fade-in at low opacity; survives scene changes",
+   "sound_relationship": "Silent in pilot transfer (brief); references carry unanalyzed music/VO beds - in originals these devices land on vocal beats",
+   "variation": [
+    "Mark type free: icon, @handle, barcode, profile mockup"
+   ],
+   "constraints": [
+    "Low contrast; never competes with type",
+    "Must be topic-appropriate (no reference-brand leakage)"
+   ],
+   "implementation_requirements": [
+    "Static overlay layer"
+   ],
+   "parameters": [],
+   "evidence": [
+    {
+     "source_id": "src-fa979d0beb0f207ab8f6",
+     "observation_id": "vis-1"
+    },
+    {
+     "source_id": "src-89735ab1cbf02f992efd",
+     "observation_id": "vis-1"
+    },
+    {
+     "source_id": "src-e66859d3416b9c62e7ec",
+     "observation_id": "vis-4"
+    }
+   ]
+  },
+  {
+   "id": "d-glow-oval",
+   "purpose": "Glowing accent oval sealing the thesis/punchline",
+   "frequency": "Once (payoff)",
+   "trigger": "Final thesis line",
+   "spatial": "Around payoff words, centered",
+   "temporal": "Pulse/glow builds 0.5-1.0s then holds",
+   "animation": "Oval stroke or filled glow blooms around words; accent color finally applied to the thesis",
+   "sound_relationship": "Silent in pilot transfer (brief); references carry unanalyzed music/VO beds - in originals these devices land on vocal beats",
+   "variation": [
+    "Glow radius free"
+   ],
+   "constraints": [
+    "Payoff moments only"
+   ],
+   "implementation_requirements": [
+    "Ellipse + glow filter keyed to payoff line"
+   ],
+   "parameters": [],
+   "evidence": [
+    {
+     "source_id": "src-dc08d205599e7222b447",
+     "observation_id": "vis-3"
+    }
+   ]
+  },
+  {
+   "id": "d-hand-circle",
+   "purpose": "Hand-drawn marker ellipse annotation",
+   "frequency": "Once (payoff)",
+   "trigger": "Payoff line landing",
+   "spatial": "Loose ellipse around words, marker stroke",
+   "temporal": "0.5-0.8s draw-on",
+   "animation": "Hand-drawn oval path draws around payoff words in accent color",
+   "sound_relationship": "Silent in pilot transfer (brief); references carry unanalyzed music/VO beds - in originals these devices land on vocal beats",
+   "variation": [
+    "Stroke wobble free"
+   ],
+   "constraints": [
+    "One annotation per beat max"
+   ],
+   "implementation_requirements": [
+    "Hand-drawn path draw-on"
+   ],
+   "parameters": [],
+   "evidence": [
+    {
+     "source_id": "src-e66859d3416b9c62e7ec",
+     "observation_id": "vis-4"
+    }
+   ]
+  },
+  {
+   "id": "d-highlighter",
+   "purpose": "Accent highlighter sweep behind a key phrase",
+   "frequency": "1-2 per piece",
+   "trigger": "Key phrase emphasis",
+   "spatial": "Behind text, phrase-width box",
+   "temporal": "0.3-0.5s sweep",
+   "animation": "Solid accent rect sweeps left-to-right behind words (highlighter look)",
+   "sound_relationship": "Silent in pilot transfer (brief); references carry unanalyzed music/VO beds - in originals these devices land on vocal beats",
+   "variation": [
+    "Opacity may be solid or 80%"
+   ],
+   "constraints": [
+    "Behind text only"
+   ],
+   "implementation_requirements": [
+    "Rect layer with width tween behind text"
+   ],
+   "parameters": [],
+   "evidence": [
+    {
+     "source_id": "src-e66859d3416b9c62e7ec",
+     "observation_id": "vis-3"
+    }
+   ]
+  },
+  {
+   "id": "d-end-card",
+   "purpose": "Ritual closing card: handle, wordmark, signature or CTA",
+   "frequency": "Once (end)",
+   "trigger": "Final beat",
+   "spatial": "Centered, small, letter-spaced on clean state",
+   "temporal": "Fade-in 0.5-1.0s, hold 1-2s",
+   "animation": "Gentle fade up (may add letter-spacing settle); optional fade-to-black after",
+   "sound_relationship": "Silent in pilot transfer (brief); references carry unanalyzed music/VO beds - in originals these devices land on vocal beats",
+   "variation": [
+    "Handle, studio wordmark, handwritten signature, or CTA-on-black"
+   ],
+   "constraints": [
+    "No new animation energy"
+   ],
+   "implementation_requirements": [
+    "Clean background state + centered fade-in text"
+   ],
+   "parameters": [
+    {
+     "name": "hold-s",
+     "unit": "s",
+     "role": "end-card hold",
+     "range_or_options": "0.5-0.85+ measured (16f+ static)"
+    },
+    {
+     "name": "dissolve-s",
+     "unit": "s",
+     "role": "cross-dissolve timing",
+     "range_or_options": "out 0.27s (8f) / in 0.2s (6f) overlapping; outgoing fades IN PLACE"
+    }
+   ],
+   "evidence": [
+    {
+     "source_id": "src-fa979d0beb0f207ab8f6",
+     "observation_id": "vis-3"
+    },
+    {
+     "source_id": "src-e66859d3416b9c62e7ec",
+     "observation_id": "vis-4"
+    },
+    {
+     "source_id": "src-fd0cd5e0d3a468e0e196",
+     "observation_id": "vis-3"
+    }
+   ]
+  },
+  {
+   "id": "d-stat-arc",
+   "purpose": "Gradient donut/arc data-viz for dominance stats",
+   "frequency": "0-1 per piece",
+   "trigger": "Market-share/scale stat",
+   "spatial": "Around or beside a figure, arc sweep",
+   "temporal": "0.8-1.5s arc draw",
+   "animation": "Gradient arc/donut draws to final percentage with accent glow",
+   "sound_relationship": "Silent in pilot transfer (brief); references carry unanalyzed music/VO beds - in originals these devices land on vocal beats",
+   "variation": [
+    "Gradient stops free; arc thickness free"
+   ],
+   "constraints": [
+    "One arc per piece"
+   ],
+   "implementation_requirements": [
+    "Arc path draw-on + numeric label"
+   ],
+   "parameters": [],
+   "evidence": [
+    {
+     "source_id": "src-dc08d205599e7222b447",
+     "observation_id": "vis-2"
+    }
+   ]
+  },
+  {
+   "id": "d-list-stack",
+   "purpose": "Progressive line stacking for benefit lists",
+   "frequency": "1-2 beats per piece",
+   "trigger": "Benefit/mechanism beats",
+   "spatial": "Lines stack downward (or + list vertically), each line its own beat",
+   "temporal": "Per-line reveals synced to word-pop",
+   "animation": "Each new line slides/fades in below; earlier lines hold; selection boxes or checkmarks may pop per item",
+   "sound_relationship": "Silent in pilot transfer (brief); references carry unanalyzed music/VO beds - in originals these devices land on vocal beats",
+   "variation": [
+    "List length 3-4 items"
+   ],
+   "constraints": [
+    "One idea per line"
+   ],
+   "implementation_requirements": [
+    "Line slots with sequential enter tweens"
+   ],
+   "parameters": [
+    {
+     "name": "item-grow-s",
+     "unit": "s",
+     "role": "bar/line growth per item",
+     "range_or_options": "0.4 measured (~12f grow from baseline; trend draw-on ~12f)"
+    }
+   ],
+   "evidence": [
+    {
+     "source_id": "src-89735ab1cbf02f992efd",
+     "observation_id": "vis-1"
+    },
+    {
+     "source_id": "src-75ef193c4df9be3f5736",
+     "observation_id": "vis-1"
+    }
+   ]
+  },
+  {
+   "id": "d-keyword-flip",
+   "purpose": "Operative word flips to accent inside a neutral sentence",
+   "frequency": "Every beat",
+   "trigger": "Keyword slot in narration",
+   "spatial": "Inline within the sentence",
+   "temporal": "Flip happens as the word pops in (accent from first frame)",
+   "animation": "Word rendered in accent color while surrounding sentence stays neutral",
+   "sound_relationship": "Silent in pilot transfer (brief); references carry unanalyzed music/VO beds - in originals these devices land on vocal beats",
+   "variation": [
+    "Accent hue free; may add underline or box instead of color"
+   ],
+   "constraints": [
+    "Only the operative word"
+   ],
+   "implementation_requirements": [
+    "Per-word color assignment in text layout"
+   ],
+   "parameters": [],
+   "evidence": [
+    {
+     "source_id": "src-89735ab1cbf02f992efd",
+     "observation_id": "vis-1"
+    },
+    {
+     "source_id": "src-fa979d0beb0f207ab8f6",
+     "observation_id": "vis-1"
+    }
+   ]
+  }
+ ],
+ "rubric": [
+  {
+   "id": "rb-format",
+   "dimension": "technical",
+   "required": true,
+   "criterion": "Deliverable is 9:16 vertical (>=720x1280), 24-30fps, silent (no audio stream) per brief.",
+   "rules": [
+    "r-persistent-canvas"
+   ]
+  },
+  {
+   "id": "rb-canvas-persistence",
+   "dimension": "composition",
+   "required": true,
+   "criterion": "One neutral canvas persists across all beats (or a disciplined two-state binary system); background never changes arbitrarily between beats.",
+   "rules": [
+    "r-persistent-canvas",
+    "r-binary-bg-flip"
+   ]
+  },
+  {
+   "id": "rb-type-system",
+   "dimension": "typography",
+   "required": true,
+   "criterion": "Exactly three type roles present (narration / bold keyword / small body); one dominant keyword per beat; hero line readable in <1s at mobile scale.",
+   "rules": [
+    "r-three-tier-type"
+   ]
+  },
+  {
+   "id": "rb-accent-discipline",
+   "dimension": "color",
+   "required": true,
+   "criterion": "Exactly one saturated accent hue; it appears only on keywords, stats and payoff words; all other content neutral.",
+   "rules": [
+    "r-single-accent"
+   ]
+  },
+  {
+   "id": "rb-reveal-style",
+   "dimension": "motion",
+   "required": true,
+   "criterion": "All text enters via progressive word/line reveals with fade+slide+scale+blur-in and 60-150ms stagger; no whole-sentence dumps.",
+   "rules": [
+    "r-progressive-reveal"
+   ]
+  },
+  {
+   "id": "rb-beat-grammar",
+   "dimension": "pacing",
+   "required": true,
+   "criterion": "One idea per beat; beat lengths inside the short-form family range (~0.7-2.5s for a 15-25s piece); slight acceleration toward CTA.",
+   "rules": [
+    "r-one-idea-per-beat"
+   ]
+  },
+  {
+   "id": "rb-transition-consistency",
+   "dimension": "transitions",
+   "required": true,
+   "criterion": "One transition mode locked for the whole piece (blur/whip/particle OR hard-cut+binary-flip); zero mode mixing.",
+   "rules": [
+    "r-transition-mode-lock"
+   ]
+  },
+  {
+   "id": "rb-hook",
+   "dimension": "narrative",
+   "required": true,
+   "criterion": "A hook (badge, question, stat or paradox) lands within the first 2 seconds; no slow intro.",
+   "rules": [
+    "r-hook-first-two-seconds"
+   ]
+  },
+  {
+   "id": "rb-funnel",
+   "dimension": "narrative",
+   "required": true,
+   "criterion": "Script follows the funnel: hook -> problem/mechanism -> benefit -> reframe -> payoff/CTA -> end card.",
+   "rules": [
+    "r-argument-funnel"
+   ]
+  },
+  {
+   "id": "rb-symbol-cast",
+   "dimension": "visual_events",
+   "required": true,
+   "criterion": "Every abstract concept paired with one concrete metaphor prop; zero faces or live footage.",
+   "rules": [
+    "r-symbol-per-concept"
+   ]
+  },
+  {
+   "id": "rb-end-card",
+   "dimension": "narrative",
+   "required": true,
+   "criterion": "Ritual end card present: centered handle/wordmark/signature/CTA fading in on a clean state, held 1-2s.",
+   "rules": [
+    "r-end-card-ritual"
+   ]
+  },
+  {
+   "id": "rb-silence",
+   "dimension": "sound",
+   "required": true,
+   "criterion": "Delivered silent per brief - no music, no SFX, no audio stream.",
+   "rules": []
+  },
+  {
+   "id": "rb-motif-kit",
+   "dimension": "coherence",
+   "required": false,
+   "criterion": "2-4 recurring decorative motifs persist across beats and bind the piece together.",
+   "rules": [
+    "r-motif-kit"
+   ]
+  },
+  {
+   "id": "rb-generalization",
+   "dimension": "generalization",
+   "required": true,
+   "criterion": "Style transfers to the new topic (AI agents in business) with zero reference subject-matter or brand leakage (no Rolex, crowns, Burzaev/imran/Mungugen marks, luxury copy).",
+   "rules": []
+  }
+ ],
+ "acceptable_variation": [
+  "Accent hue free per topic (must stay single)",
+  "Keyword face: bold serif caps or heavy geometric sans",
+  "Transition mode A (blur/whip/particle) or mode B (hard cut + binary flip) - never mixed",
+  "Motif kit contents free per topic (2-4 recurring marks)",
+  "Beat length within format range; slight acceleration toward CTA",
+  "End-card style: handle, studio wordmark, handwritten signature, or CTA on black",
+  "Hook style: question badge, surprising stat, or paradox line",
+  "Canvas texture: clean, faint grid, dotted lattice, or radial gradient"
+ ],
+ "constraints": [
+  "9:16 vertical, minimum 720x1280, 24-30fps",
+  "No human faces, no live-action footage",
+  "Exactly one saturated accent color per piece",
+  "One transition mode locked per piece",
+  "Every on-screen line readable in <1s at mobile scale",
+  "Silent delivery per brief (no audio stream)",
+  "End card present in every piece",
+  "Text entrances never overshoot or bounce (props and boxes do)"
+ ],
+ "anti_patterns": [
+  "Whole-sentence text dumps appearing at once",
+  "Multiple competing saturated accents",
+  "Mixing blur-whip transitions with hard cuts in one piece",
+  "Real faces or talking-head footage",
+  "Changing the background canvas per beat without binary-flip logic",
+  "Decorative motion without semantic role",
+  "Leaking reference brand assets (crowns, Burzaev/imran/Mungugen marks)",
+  "Slow cinematic pacing (>4s per beat in a short-form piece)"
+ ],
+ "adaptation": [
+  "Pilot topic: AI agents in business - replace luxury palette with a topic-appropriate single accent",
+  "Symbol props swap to AI/business icons: agent bot, gear cluster, growth chart, brain/circuit, clock, inbox",
+  "Keep funnel structure, type system, reveal style, mode lock, end-card ritual unchanged",
+  "Silent delivery per brief; all emphasis carried visually",
+  "Duration target 15-25s short-form at ~1.5-2.5s per beat"
+ ],
+ "limitations": [
+  "Single genre family, 3 creators, 7 references - family-level inference, not industry-wide",
+  "Partial frame coverage: pacing numbers inferred from overview sampling density, not frame-verified",
+  "Cut-zone verification sample-based: ref6 all 3 zones, ref7 5/10 zones, ref1 2/2 zones frame-verified; ref2/3/4/5 zones not frame-level verified",
+  "Audio unanalyzed beyond loudness/peak proxies; no semantic sound study",
+  "Canva template mechanics unknown - grammar reconstructed from output only",
+  "No frame-level pacing metrics published (shots_reviewed=false on all sources due to partial coverage)",
+  "Motion measurements: frame counts at native fps; sharpness/ghost methods are proxies (edge-energy, blend-diff), not calibrated optical flow"
+ ]
+}
