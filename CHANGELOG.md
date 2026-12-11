@@ -35,4 +35,5 @@ Format based on Keep a Changelog; versions follow SemVer.
 
 ## [Unreleased]
 - Showcase upgrade (2026-12-11): before/after now real side-by-side VIDEOS (Eclipse, LightBox, REA) replacing still composites; poster-pipeline composite removed per owner request; added motion-drafts library (17 studies), infographics-v2 style renders, Papercut EP01 preview, Huashu art-motion stills, Lemo Opuscar (Cellab) film package; root README reworked around video proof.
+- README playability (2026-12-11): looping GIF previews embedded in root + showcase READMEs (GitHub strips <video> tags; GIFs autoplay inline); infographics-v2 MP4s downscaled 4K→1080p so GitHub's file preview renders them (owner hit "can't show files that are this big" on the 4K set).
 - Target: Linux VPS validation run; promote 0.1.x → 0.2.0 after installer + audit script executed on target.

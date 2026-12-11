@@ -7,15 +7,20 @@ ffmpeg, the REA style-reverse-engineering lab, and the motion-doctrine system).
 > All assets © their respective clients/studio; shared for capability demonstration.
 > Keep this repository private unless the owners clear public display.
 
-## 1 · Before → After (watch the videos)
+## 1 · Before → After (looping previews below; full-quality videos linked)
 
-Side-by-side clips — raw source on the left, finished result on the right:
+Side-by-side — raw source on the left, finished result on the right. GIFs loop
+inline on GitHub; MP4 links carry full quality + audio.
 
-| Piece | Video | What it demonstrates |
+| Eclipse style | LightBox |
+|---|---|
+| ![Eclipse before/after](previews/eclipse_raw_vs_graded.gif) | ![LightBox before/after](previews/lightbox_raw_vs_graded.gif) |
+| [`before-after/eclipse_raw_vs_graded.mp4`](before-after/eclipse_raw_vs_graded.mp4) — raw upright take → 9:16 graded poster cut with typography and accent motifs | [`before-after/lightbox_raw_vs_graded.mp4`](before-after/lightbox_raw_vs_graded.mp4) — raw take → matte-cut head, word-locked type, film-grade finish (the `lightbox` skill) |
+
+| REA reverse-engineering | Lemo Opuscar film | REA pilot |
 |---|---|---|
-| Eclipse style | [`before-after/eclipse_raw_vs_graded.mp4`](before-after/eclipse_raw_vs_graded.mp4) | Raw upright talking-head take → 9:16 graded poster cut with typography and accent motifs |
-| LightBox | [`before-after/lightbox_raw_vs_graded.mp4`](before-after/lightbox_raw_vs_graded.mp4) | Raw take → matte-cut head, word-locked type, film-grade finish (the `lightbox` skill) |
-| REA reverse-engineering | [`before-after/rea_reference_vs_pilot.mp4`](before-after/rea_reference_vs_pilot.mp4) | Studied reference (left) vs the *original* pilot produced from its measured Style DNA (right) — same visual language, new content |
+| ![REA reference vs pilot](previews/rea_reference_vs_pilot.gif) | ![Cellab explainer](previews/lemo_cellab_explainer.gif) | ![REA produced pilot](previews/rea_pilot_produced.gif) |
+| [`before-after/rea_reference_vs_pilot.mp4`](before-after/rea_reference_vs_pilot.mp4) — studied reference (left) vs the *original* pilot produced from its measured Style DNA (right) | [`lemo-opuscar/cellab-explainer-720p.mp4`](lemo-opuscar/cellab-explainer-720p.mp4) — film directed entirely in code, word-locked to VO | [`reverse-engineering/pilot_produced_from_style_dna.mp4`](reverse-engineering/pilot_produced_from_style_dna.mp4) — silent 9:16 pilot, HyperFrames |
 
 ## 2 · Reverse engineering — the Style DNA pipeline
 

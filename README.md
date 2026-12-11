@@ -8,14 +8,26 @@ Version 0.1.0 — status: **validation in progress** (see `documentation/validat
 
 ## See it in action
 
-Real work produced with these pipelines — watch the before/after videos
-([full showcase → `examples/showcase/`](examples/showcase/README.md)):
+Real work produced with these pipelines — previews below **play on loop right here**
+(GIF; full-quality MP4s linked after each). Full gallery:
+[`examples/showcase/`](examples/showcase/README.md).
 
-- ▶ **[Eclipse — raw take → graded 9:16 poster cut](examples/showcase/before-after/eclipse_raw_vs_graded.mp4)**
-- ▶ **[LightBox — raw take → matte-cut, word-locked, graded](examples/showcase/before-after/lightbox_raw_vs_graded.mp4)**
-- ▶ **[REA reverse-engineering — studied reference vs original pilot from its Style DNA](examples/showcase/before-after/rea_reference_vs_pilot.mp4)**
+| Eclipse — raw take → graded 9:16 poster cut | LightBox — raw take → matte-cut, word-locked, graded |
+|---|---|
+| ![Eclipse before/after loop](examples/showcase/previews/eclipse_raw_vs_graded.gif) | ![LightBox before/after loop](examples/showcase/previews/lightbox_raw_vs_graded.gif) |
+| [▶ full video](examples/showcase/before-after/eclipse_raw_vs_graded.mp4) | [▶ full video](examples/showcase/before-after/lightbox_raw_vs_graded.mp4) |
 
-Plus: [17 motion-graphics drafts](examples/showcase/motion-drafts/), [rendered infographic style system](examples/showcase/infographics-v2/), [Papercut podcast clip](examples/showcase/papercut/), [Huashu art-motion stills](examples/showcase/huashu-art-motion/), [Lemo Opuscar code-directed film](examples/showcase/lemo-opuscar/), [posters & key visuals](examples/showcase/posters/) — all QC-gated, all reproducible.
+| REA reverse-engineering — studied reference vs original pilot from its Style DNA | Papercut — podcast → 9:16 social clip |
+|---|---|
+| ![REA reference vs pilot loop](examples/showcase/previews/rea_reference_vs_pilot.gif) | ![Papercut EP01 loop](examples/showcase/previews/papercut_ep01.gif) |
+| [▶ full video](examples/showcase/before-after/rea_reference_vs_pilot.mp4) | [▶ full video](examples/showcase/papercut/EP01_intro_papercut_9x16_preview.mp4) |
+
+| Lemo Opuscar — code-directed film (Cellab) | REA pilot — produced from Style DNA |
+|---|---|
+| ![Lemo Cellab loop](examples/showcase/previews/lemo_cellab_explainer.gif) | ![REA pilot loop](examples/showcase/previews/rea_pilot_produced.gif) |
+| [▶ full film](examples/showcase/lemo-opuscar/cellab-explainer-720p.mp4) | [▶ full pilot](examples/showcase/reverse-engineering/pilot_produced_from_style_dna.mp4) |
+
+Also inside: [17 motion-graphics drafts](examples/showcase/motion-drafts/), [infographic style system (6 variants)](examples/showcase/infographics-v2/), [Huashu art-motion stills](examples/showcase/huashu-art-motion/), [posters & key visuals](examples/showcase/posters/) — all QC-gated, all reproducible.
 
 ## What it is
 
